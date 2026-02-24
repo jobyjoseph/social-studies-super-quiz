@@ -1,36 +1,138 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Social Studies Super Quiz
+
+An interactive quiz application built with Next.js that allows students to test their knowledge through multiple-choice questions.
+
+## Features
+
+- ✅ Interactive multiple-choice questions
+- ✅ Real-time progress tracking
+- ✅ Instant feedback on submission
+- ✅ Score calculation with percentage
+- ✅ Visual indicators for correct/incorrect answers
+- ✅ Retake quiz functionality
+- ✅ Responsive design with Tailwind CSS
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+
+- Node.js 18+ installed
+- npm or yarn package manager
+
+### Installation
+
+1. Clone the repository:
+
+```bash
+git clone <your-repo-url>
+cd social-studies-super-quiz
+```
+
+2. Install dependencies:
+
+```bash
+npm install
+```
+
+3. Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+4. Open [http://localhost:3000](http://localhost:3000) in your browser
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Project Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+social-studies-super-quiz/
+├── app/
+│   ├── chapter-1/          # Chapter 1 quiz route
+│   │   └── page.tsx
+│   ├── layout.tsx
+│   ├── page.tsx            # Home page
+│   └── globals.css
+├── data/
+│   └── chapter-1.json      # Quiz questions for Chapter 1
+├── pngs/
+│   └── chapter-1/          # Source images for Chapter 1
+└── generate-quiz-from-images.py  # OCR script
+```
 
-## Learn More
+## Quiz Data Format
 
-To learn more about Next.js, take a look at the following resources:
+Questions are stored in JSON format in the `data/` directory:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```json
+[
+  {
+    "id": "ch1_q001",
+    "question": "Your question here?",
+    "options": {
+      "A": "Option A text",
+      "B": "Option B text",
+      "C": "Option C text",
+      "D": "Option D text"
+    },
+    "answer": "B",
+    "sourcePages": [1]
+  }
+]
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Creating New Quizzes
 
-## Deploy on Vercel
+### Method 1: Manual Creation
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. Create a new JSON file in the `data/` directory (e.g., `chapter-2.json`)
+2. Follow the question format shown above
+3. Create a new route: `app/chapter-2/page.tsx`
+4. Copy and modify the quiz component from Chapter 1
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Method 2: Using OCR from Images
+
+If you have images with quiz content:
+
+1. Place images in `pngs/chapter-X/` directory
+2. Run the OCR script:
+
+```bash
+python3 generate-quiz-from-images.py
+```
+
+3. Review the extracted text in `data/chapter-X-extracted-text.txt`
+4. Create questions based on the extracted content
+5. Save questions in `data/chapter-X.json`
+
+## Technologies Used
+
+- **Next.js 16** - React framework with App Router
+- **React 19** - UI library
+- **TypeScript** - Type-safe JavaScript
+- **Tailwind CSS v4** - Utility-first CSS framework
+- **Python** - For OCR processing (optional)
+- **Tesseract** - OCR engine (optional)
+
+## Current Chapters
+
+- **Chapter 1**: ✅ 69 questions available
+- **Chapter 2**: 🚧 Coming soon
+
+## Development
+
+To add a new chapter:
+
+1. Create quiz data in `data/chapter-X.json`
+2. Create route at `app/chapter-X/page.tsx`
+3. Update home page to include link to new chapter
+
+## Building for Production
+
+```bash
+npm run build
+npm start
+```
+
+## License
+
+This project is for educational purposes.

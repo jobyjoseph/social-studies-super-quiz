@@ -1,0 +1,830 @@
+[
+  {
+    "id": "ch1_q001",
+    "question": "Where was the narrator hiding when she watched the bird?",
+    "options": {
+      "A": "In a barn loft",
+      "B": "Inside the chicken house (henhouse)",
+      "C": "Behind a fence outside",
+      "D": "Under a tree near the yard"
+    },
+    "answer": "B",
+    "sourcePages": [1]
+  },
+  {
+    "id": "ch1_q002",
+    "question": "What did the straw do while the narrator crouched?",
+    "options": {
+      "A": "It smelled sweet",
+      "B": "It made her sneeze",
+      "C": "It tickled her legs",
+      "D": "It was wet and cold"
+    },
+    "answer": "C",
+    "sourcePages": [1]
+  },
+  {
+    "id": "ch1_q003",
+    "question": "How much light was there in the narrator’s hiding place?",
+    "options": {
+      "A": "Bright sunlight",
+      "B": "Hardly any light",
+      "C": "Light from a lantern",
+      "D": "Moonlight through a window"
+    },
+    "answer": "B",
+    "sourcePages": [1]
+  },
+  {
+    "id": "ch1_q004",
+    "question": "About how far away was the chicken from the narrator?",
+    "options": {
+      "A": "About five feet",
+      "B": "About fifty feet",
+      "C": "Right next to her",
+      "D": "Across the entire farm"
+    },
+    "answer": "A",
+    "sourcePages": [1]
+  },
+  {
+    "id": "ch1_q005",
+    "question": "Why did the narrator stay completely still?",
+    "options": {
+      "A": "She was afraid of being seen and spoiling the moment",
+      "B": "She was asleep",
+      "C": "She was told to freeze by her mother",
+      "D": "She was too tired to move"
+    },
+    "answer": "A",
+    "sourcePages": [1]
+  },
+  {
+    "id": "ch1_q006",
+    "question": "What did the narrator see gradually protruding from the chicken’s feathers?",
+    "options": {
+      "A": "A feathered wing",
+      "B": "A round white object",
+      "C": "A small stone",
+      "D": "A piece of straw"
+    },
+    "answer": "B",
+    "sourcePages": [1]
+  },
+  {
+    "id": "ch1_q007",
+    "question": "What happened after the chicken gave a small wiggle?",
+    "options": {
+      "A": "The chicken flew away",
+      "B": "An egg landed on the straw",
+      "C": "A chick hatched instantly",
+      "D": "The nest collapsed"
+    },
+    "answer": "B",
+    "sourcePages": [1]
+  },
+  {
+    "id": "ch1_q008",
+    "question": "After laying the egg, what did the chicken do with it?",
+    "options": {
+      "A": "She buried it under dirt",
+      "B": "She moved it with her beak",
+      "C": "She carried it outside",
+      "D": "She broke it open"
+    },
+    "answer": "B",
+    "sourcePages": [1]
+  },
+  {
+    "id": "ch1_q009",
+    "question": "What sound did the chicken make after laying the egg?",
+    "options": {
+      "A": "Loud, pleased clucks",
+      "B": "A long whistle",
+      "C": "A bark",
+      "D": "Complete silence"
+    },
+    "answer": "A",
+    "sourcePages": [1]
+  },
+  {
+    "id": "ch1_q010",
+    "question": "How did the narrator feel when she came out of the henhouse?",
+    "options": {
+      "A": "Angry and upset",
+      "B": "Stiff but excited",
+      "C": "Sleepy and bored",
+      "D": "Sick and dizzy"
+    },
+    "answer": "B",
+    "sourcePages": [1]
+  },
+  {
+    "id": "ch1_q011",
+    "question": "Where did the narrator run after leaving the henhouse?",
+    "options": {
+      "A": "To the river",
+      "B": "To the house",
+      "C": "To school",
+      "D": "To a neighbor’s farm"
+    },
+    "answer": "B",
+    "sourcePages": [1, 2]
+  },
+  {
+    "id": "ch1_q012",
+    "question": "What was the narrator’s mother about to do when the narrator returned?",
+    "options": {
+      "A": "Send her to school",
+      "B": "Put her to bed",
+      "C": "Feed the chickens",
+      "D": "Leave on a trip"
+    },
+    "answer": "B",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch1_q013",
+    "question": "How long had the mother been searching for the narrator?",
+    "options": {
+      "A": "A few minutes",
+      "B": "For hours",
+      "C": "For days",
+      "D": "She hadn’t searched at all"
+    },
+    "answer": "B",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch1_q014",
+    "question": "How old was the narrator during her first serious observation of animal behavior?",
+    "options": {
+      "A": "Three",
+      "B": "Five",
+      "C": "Ten",
+      "D": "Fifteen"
+    },
+    "answer": "B",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch1_q015",
+    "question": "How did the narrator describe her mother’s reaction to the scare?",
+    "options": {
+      "A": "She punished the narrator immediately",
+      "B": "She was understanding and wanted to hear the story",
+      "C": "She ignored the narrator",
+      "D": "She laughed and walked away"
+    },
+    "answer": "B",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch1_q016",
+    "question": "What question was the narrator trying to answer about the chicken?",
+    "options": {
+      "A": "How chickens learn to fly",
+      "B": "Where an opening for an egg to come out was",
+      "C": "Why chickens change color",
+      "D": "How chickens build nests in trees"
+    },
+    "answer": "B",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch1_q017",
+    "question": "What happened when the narrator first squeezed into the henhouse after a hen?",
+    "options": {
+      "A": "The hen calmly stayed inside",
+      "B": "The hen rushed out, squawking in alarm",
+      "C": "The hen laid an egg immediately",
+      "D": "The hen pecked the narrator’s hand"
+    },
+    "answer": "B",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch1_q018",
+    "question": "What did the narrator realize she would have to do to watch a hen lay an egg?",
+    "options": {
+      "A": "Get in first and wait patiently",
+      "B": "Chase the hen into the nest",
+      "C": "Turn on bright lights",
+      "D": "Feed the hen until it lays an egg"
+    },
+    "answer": "A",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch1_q019",
+    "question": "According to the narrator, what do you need if you want to learn about animals?",
+    "options": {
+      "A": "A loud voice",
+      "B": "Patience",
+      "C": "A microscope",
+      "D": "A cage"
+    },
+    "answer": "B",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch1_q020",
+    "question": "What did the narrator become when she grew up?",
+    "options": {
+      "A": "A veterinarian",
+      "B": "An ethologist",
+      "C": "A pilot",
+      "D": "A chef"
+    },
+    "answer": "B",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch1_q021",
+    "question": "In the chapter, an ethologist is described as someone who studies what?",
+    "options": {
+      "A": "Animal behavior",
+      "B": "Animal bones",
+      "C": "Plant growth",
+      "D": "Weather patterns"
+    },
+    "answer": "A",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch1_q022",
+    "question": "Most people, the narrator says, often picture an animal as what kind of creature?",
+    "options": {
+      "A": "A creature with hair",
+      "B": "A creature with wings",
+      "C": "A creature with scales",
+      "D": "A creature with no legs"
+    },
+    "answer": "A",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch1_q023",
+    "question": "In the text, the word 'animal' is said to include which group?",
+    "options": {
+      "A": "Only mammals",
+      "B": "All living things except plants",
+      "C": "Only pets",
+      "D": "Only insects"
+    },
+    "answer": "B",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch1_q024",
+    "question": "Which of the following is an example of an animal according to the text’s broad definition?",
+    "options": {
+      "A": "A pine tree",
+      "B": "A bird",
+      "C": "A fern",
+      "D": "A flower"
+    },
+    "answer": "B",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch1_q025",
+    "question": "Cats, dogs, and horses are described as which special kind of animal?",
+    "options": {
+      "A": "Reptiles",
+      "B": "Mammals",
+      "C": "Amphibians",
+      "D": "Insects"
+    },
+    "answer": "B",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch1_q026",
+    "question": "Humans are classified as what in the chapter?",
+    "options": {
+      "A": "Fish",
+      "B": "Mammals",
+      "C": "Reptiles",
+      "D": "Birds"
+    },
+    "answer": "B",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch1_q027",
+    "question": "What did the narrator’s aunt insist a whale was?",
+    "options": {
+      "A": "A mammal",
+      "B": "A fish",
+      "C": "A reptile",
+      "D": "A bird"
+    },
+    "answer": "B",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch1_q028",
+    "question": "What did the narrator try to explain a whale actually is?",
+    "options": {
+      "A": "A mammal",
+      "B": "A fish",
+      "C": "An insect",
+      "D": "A plant"
+    },
+    "answer": "A",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch1_q029",
+    "question": "Who is identified as the first person to be known as an ethologist?",
+    "options": {
+      "A": "Karl von Frisch",
+      "B": "Konrad Lorenz",
+      "C": "Charles Darwin",
+      "D": "Louis Pasteur"
+    },
+    "answer": "B",
+    "sourcePages": [2, 3]
+  },
+  {
+    "id": "ch1_q030",
+    "question": "Konrad Lorenz is described as the 'Father of' what field?",
+    "options": {
+      "A": "Botany",
+      "B": "Ethology",
+      "C": "Astronomy",
+      "D": "Geology"
+    },
+    "answer": "B",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch1_q031",
+    "question": "Near which city did Konrad Lorenz live with many animals?",
+    "options": {
+      "A": "Vienna",
+      "B": "Paris",
+      "C": "Rome",
+      "D": "London"
+    },
+    "answer": "A",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch1_q032",
+    "question": "As a boy, what did Lorenz find in his garden?",
+    "options": {
+      "A": "A clutch of greylag goose eggs",
+      "B": "A baby chimpanzee",
+      "C": "A beehive",
+      "D": "A snake skin"
+    },
+    "answer": "A",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch1_q033",
+    "question": "What did Lorenz do with the greylag goose eggs he found?",
+    "options": {
+      "A": "He cooked them",
+      "B": "He raised and studied the geese",
+      "C": "He sold them",
+      "D": "He buried them"
+    },
+    "answer": "B",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch1_q034",
+    "question": "Even later in life, Lorenz still sometimes did what with the geese?",
+    "options": {
+      "A": "Raced them",
+      "B": "Studied them",
+      "C": "Hunted them",
+      "D": "Ignored them"
+    },
+    "answer": "B",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch1_q035",
+    "question": "How are greylag geese described in their relationships?",
+    "options": {
+      "A": "They change partners every year",
+      "B": "They are very faithful to each other",
+      "C": "They live alone",
+      "D": "They never form pairs"
+    },
+    "answer": "B",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch1_q036",
+    "question": "What do greylag geese do after they 'fall in love,' according to the text?",
+    "options": {
+      "A": "They migrate separately",
+      "B": "They stay together until one dies",
+      "C": "They abandon their nest",
+      "D": "They fight constantly"
+    },
+    "answer": "B",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch1_q037",
+    "question": "After one mate dies, what does the remaining goose do?",
+    "options": {
+      "A": "It marries again immediately",
+      "B": "It does not marry again",
+      "C": "It becomes a predator",
+      "D": "It moves into the ocean"
+    },
+    "answer": "B",
+    "sourcePages": [3]
+  },
+  {
+    "id": "ch1_q038",
+    "question": "If a goose’s mother is still alive after it loses its mate, what does it do?",
+    "options": {
+      "A": "It goes back to its mother",
+      "B": "It leaves the flock forever",
+      "C": "It builds a new nest alone",
+      "D": "It becomes aggressive toward all geese"
+    },
+    "answer": "A",
+    "sourcePages": [3]
+  },
+  {
+    "id": "ch1_q039",
+    "question": "Why does the text say Lorenz was 'mother' to many geese?",
+    "options": {
+      "A": "He fed adult geese in winter",
+      "B": "He raised them from the time they left their eggs",
+      "C": "He built their nests in trees",
+      "D": "He taught them to swim"
+    },
+    "answer": "B",
+    "sourcePages": [3]
+  },
+  {
+    "id": "ch1_q040",
+    "question": "When Lorenz’s geese became adults, what did they do?",
+    "options": {
+      "A": "They stayed in his house forever",
+      "B": "They flew off with wild geese",
+      "C": "They turned into pets",
+      "D": "They stopped migrating"
+    },
+    "answer": "B",
+    "sourcePages": [3]
+  },
+  {
+    "id": "ch1_q041",
+    "question": "If Lorenz’s geese lost their mates, what did they do?",
+    "options": {
+      "A": "They never returned",
+      "B": "They came back to Lorenz",
+      "C": "They moved to another continent",
+      "D": "They forgot him completely"
+    },
+    "answer": "B",
+    "sourcePages": [3]
+  },
+  {
+    "id": "ch1_q042",
+    "question": "When newly hatched birds learn to follow something, what do they usually follow first?",
+    "options": {
+      "A": "The first moving object they see",
+      "B": "The loudest sound they hear",
+      "C": "The tallest object nearby",
+      "D": "The coldest spot in the nest"
+    },
+    "answer": "A",
+    "sourcePages": [3]
+  },
+  {
+    "id": "ch1_q043",
+    "question": "What is usually the first moving object a newly hatched goose sees?",
+    "options": {
+      "A": "A human",
+      "B": "Its mother",
+      "C": "A dog",
+      "D": "A tree branch"
+    },
+    "answer": "B",
+    "sourcePages": [3]
+  },
+  {
+    "id": "ch1_q044",
+    "question": "In Lorenz’s duck experiment, what made the domestic duck successful at leading the ducklings?",
+    "options": {
+      "A": "She quacked in a way that sounded like a mallard",
+      "B": "She flew above them",
+      "C": "She pushed them with her wings",
+      "D": "She carried food in her beak"
+    },
+    "answer": "A",
+    "sourcePages": [3]
+  },
+  {
+    "id": "ch1_q045",
+    "question": "What did Lorenz think was 'the secret' for getting ducklings to follow?",
+    "options": {
+      "A": "Whistling",
+      "B": "Quacking",
+      "C": "Clapping",
+      "D": "Running fast"
+    },
+    "answer": "B",
+    "sourcePages": [3]
+  },
+  {
+    "id": "ch1_q046",
+    "question": "What happened if Lorenz stood up tall above the ducklings?",
+    "options": {
+      "A": "They laughed",
+      "B": "They stopped following and cried loudly",
+      "C": "They flew away",
+      "D": "They laid eggs"
+    },
+    "answer": "B",
+    "sourcePages": [3]
+  },
+  {
+    "id": "ch1_q047",
+    "question": "What happened if Lorenz stopped quacking for more than a moment?",
+    "options": {
+      "A": "The ducklings slept",
+      "B": "The ducklings stopped following and cried",
+      "C": "The ducklings began hunting",
+      "D": "Nothing changed"
+    },
+    "answer": "B",
+    "sourcePages": [3]
+  },
+  {
+    "id": "ch1_q048",
+    "question": "How did the village people react when they saw Lorenz quacking while walking with ducklings?",
+    "options": {
+      "A": "They applauded",
+      "B": "They stared in horror",
+      "C": "They joined him immediately",
+      "D": "They ignored him"
+    },
+    "answer": "B",
+    "sourcePages": [3]
+  },
+  {
+    "id": "ch1_q049",
+    "question": "According to the chapter, ethologists are always doing what?",
+    "options": {
+      "A": "Selling animals",
+      "B": "Asking questions",
+      "C": "Building cages",
+      "D": "Writing poems"
+    },
+    "answer": "B",
+    "sourcePages": [3]
+  },
+  {
+    "id": "ch1_q050",
+    "question": "Which of these is an example question an ethologist might ask (as mentioned in the text)?",
+    "options": {
+      "A": "Why does a dog go around in a circle before lying down?",
+      "B": "Why do rocks float?",
+      "C": "Why is the sky purple at night?",
+      "D": "Why do pencils grow?"
+    },
+    "answer": "A",
+    "sourcePages": [3]
+  },
+  {
+    "id": "ch1_q051",
+    "question": "Which other example question is mentioned in the text?",
+    "options": {
+      "A": "How does a male moth find his female even from far away?",
+      "B": "How do fish write messages?",
+      "C": "How do trees learn math?",
+      "D": "How do clouds build nests?"
+    },
+    "answer": "A",
+    "sourcePages": [3]
+  },
+  {
+    "id": "ch1_q052",
+    "question": "Which scientist is described as being fascinated by honey bees?",
+    "options": {
+      "A": "Konrad Lorenz",
+      "B": "Karl von Frisch",
+      "C": "Jane Goodall",
+      "D": "Gregor Mendel"
+    },
+    "answer": "B",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch1_q053",
+    "question": "What mystery about bees did Karl von Frisch investigate?",
+    "options": {
+      "A": "How bees make wax",
+      "B": "How a returning bee tells others where to go",
+      "C": "Why bees sleep in winter",
+      "D": "How bees grow fur"
+    },
+    "answer": "B",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch1_q054",
+    "question": "What did Frisch discover a returning bee performs to communicate?",
+    "options": {
+      "A": "A song",
+      "B": "A waggle dance",
+      "C": "A bark",
+      "D": "A color change"
+    },
+    "answer": "B",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch1_q055",
+    "question": "What does the waggle dance tell other bees?",
+    "options": {
+      "A": "Exactly where to go",
+      "B": "How to build a hive",
+      "C": "Which bee is queen",
+      "D": "When to stop collecting nectar"
+    },
+    "answer": "A",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch1_q056",
+    "question": "According to the chapter, the bee gives signals using which body parts?",
+    "options": {
+      "A": "Only her antennae",
+      "B": "Her legs, wings, and tail",
+      "C": "Only her eyes",
+      "D": "Her mouth and teeth"
+    },
+    "answer": "B",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch1_q057",
+    "question": "After learning about the waggle dance, what else did Frisch want to know?",
+    "options": {
+      "A": "Whether bees can see flower colors and how good their sense of smell is",
+      "B": "Whether bees can swim",
+      "C": "Whether bees can count to ten",
+      "D": "Whether bees can fly to the moon"
+    },
+    "answer": "A",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch1_q058",
+    "question": "In the chapter, what happens as Frisch finds answers?",
+    "options": {
+      "A": "He asks fewer questions",
+      "B": "He asks more questions",
+      "C": "He stops studying bees",
+      "D": "He changes to studying rocks"
+    },
+    "answer": "B",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch1_q059",
+    "question": "The text mentions that some ethologists do what, besides watching?",
+    "options": {
+      "A": "Experiments",
+      "B": "Magic tricks",
+      "C": "Cooking contests",
+      "D": "Painting lessons"
+    },
+    "answer": "A",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch1_q060",
+    "question": "In Tinbergen’s experiment, what did a bird do when a giant fake egg was placed near its nest?",
+    "options": {
+      "A": "It ignored the egg and left the nest",
+      "B": "It left its own egg and tried to climb onto the fake egg",
+      "C": "It ate the fake egg",
+      "D": "It buried the fake egg"
+    },
+    "answer": "B",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch1_q061",
+    "question": "Which birds are mentioned in connection with Tinbergen’s fake-egg experiment?",
+    "options": {
+      "A": "Herring gull and oyster catcher",
+      "B": "Eagle and hawk",
+      "C": "Penguin and ostrich",
+      "D": "Swan and flamingo"
+    },
+    "answer": "A",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch1_q062",
+    "question": "What do some ethologists do instead of experiments, according to the text?",
+    "options": {
+      "A": "They watch, wait, and record what they see and hear",
+      "B": "They train animals to perform",
+      "C": "They keep animals in zoos",
+      "D": "They avoid observing animals"
+    },
+    "answer": "A",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch1_q063",
+    "question": "What animal did the narrator begin living among and studying?",
+    "options": {
+      "A": "Dolphins",
+      "B": "Chimpanzees",
+      "C": "Polar bears",
+      "D": "Elephants"
+    },
+    "answer": "B",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch1_q064",
+    "question": "Where did the narrator study chimpanzees (as stated in the chapter)?",
+    "options": {
+      "A": "Brazil",
+      "B": "Tanzania",
+      "C": "Japan",
+      "D": "Canada"
+    },
+    "answer": "B",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch1_q065",
+    "question": "In what year did the narrator begin studying chimpanzees in Tanzania?",
+    "options": {
+      "A": "1900",
+      "B": "1960",
+      "C": "2000",
+      "D": "2020"
+    },
+    "answer": "B",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch1_q066",
+    "question": "What made it difficult at first for the narrator to observe the chimps closely?",
+    "options": {
+      "A": "They were very shy",
+      "B": "They were underwater",
+      "C": "They lived in cages",
+      "D": "They only came out at night"
+    },
+    "answer": "A",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch1_q067",
+    "question": "What took even longer than getting close to the chimps?",
+    "options": {
+      "A": "Understanding their calls, gestures, and society",
+      "B": "Finding a map of Tanzania",
+      "C": "Building a new house",
+      "D": "Learning to quack like a duck"
+    },
+    "answer": "A",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch1_q068",
+    "question": "How does the narrator describe chimpanzees, compared with other animals?",
+    "options": {
+      "A": "The least interesting animals",
+      "B": "The most fascinating animal apart from humans",
+      "C": "No different from insects",
+      "D": "Only important as pets"
+    },
+    "answer": "B",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch1_q069",
+    "question": "At the end of the excerpt, what does the narrator promise?",
+    "options": {
+      "A": "To stop studying animals",
+      "B": "To tell how she got started",
+      "C": "To move to a big city",
+      "D": "To train geese to dance"
+    },
+    "answer": "B",
+    "sourcePages": [4]
+  }
+]
