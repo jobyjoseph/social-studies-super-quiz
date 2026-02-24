@@ -46,19 +46,37 @@ export default function Home() {
             </div>
           </Link>
 
-          <div className="relative overflow-hidden rounded-xl bg-white p-8 shadow-lg opacity-60">
-            <div className="absolute top-0 right-0 w-32 h-32 bg-gray-400 rounded-full -mr-16 -mt-16 opacity-10" />
+          <Link
+            href="/chapter-2"
+            className="group relative overflow-hidden rounded-xl bg-white p-8 shadow-lg transition-all hover:shadow-2xl hover:-translate-y-1"
+          >
+            <div className="absolute top-0 right-0 w-32 h-32 bg-green-500 rounded-full -mr-16 -mt-16 opacity-10 group-hover:opacity-20 transition-opacity" />
             <div className="relative">
-              <div className="text-4xl font-bold text-gray-400 mb-2">02</div>
-              <h2 className="text-2xl font-semibold text-gray-500 mb-3">
+              <div className="text-4xl font-bold text-green-600 mb-2">02</div>
+              <h2 className="text-2xl font-semibold text-gray-900 mb-3">
                 Chapter 2 Quiz
               </h2>
-              <p className="text-gray-400 mb-4">Coming soon...</p>
-              <div className="flex items-center text-gray-400 font-medium">
-                Not Available
+              <p className="text-gray-600 mb-4">
+                90 questions covering all topics from Chapter 2
+              </p>
+              <div className="flex items-center text-green-600 font-medium">
+                Start Quiz
+                <svg
+                  className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth={2}
+                    d="M9 5l7 7-7 7"
+                  />
+                </svg>
               </div>
             </div>
-          </div>
+          </Link>
         </div>
 
         <div className="bg-white rounded-lg shadow-md p-6 max-w-2xl">
