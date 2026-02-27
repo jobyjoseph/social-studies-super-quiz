@@ -1,0 +1,698 @@
+[
+  {
+    "id": "ch8_q001",
+    "question": "When did Jane Goodall first arrive at Gombe?",
+    "options": {
+      "A": "1955",
+      "B": "1960",
+      "C": "1965",
+      "D": "1970"
+    },
+    "answer": "B",
+    "sourcePages": [1]
+  },
+  {
+    "id": "ch8_q002",
+    "question": "What was Flo's rank among the female chimpanzees at Gombe?",
+    "options": {
+      "A": "Lowest-ranking female",
+      "B": "Middle-ranking female",
+      "C": "Top-ranking female",
+      "D": "She had no rank"
+    },
+    "answer": "C",
+    "sourcePages": [1]
+  },
+  {
+    "id": "ch8_q003",
+    "question": "In what year was Flo noted as the top-ranking female?",
+    "options": {
+      "A": "1960",
+      "B": "1962",
+      "C": "1964",
+      "D": "1966"
+    },
+    "answer": "C",
+    "sourcePages": [1]
+  },
+  {
+    "id": "ch8_q004",
+    "question": "Who was Flo's adult son who helped protect the rest of her family?",
+    "options": {
+      "A": "Flint",
+      "B": "Figan",
+      "C": "Freud",
+      "D": "Frodo"
+    },
+    "answer": "B",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch8_q005",
+    "question": "How old was Flint when Flo began trying to wean him?",
+    "options": {
+      "A": "Two years old",
+      "B": "Three years old",
+      "C": "Four years old",
+      "D": "Five years old"
+    },
+    "answer": "C",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch8_q006",
+    "question": "How was Flint described when he threw violent tantrums?",
+    "options": {
+      "A": "A fierce warrior",
+      "B": "A spoiled brat",
+      "C": "A lost cause",
+      "D": "A troubled child"
+    },
+    "answer": "B",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch8_q007",
+    "question": "What did Flint do when Flo tried to push him away during travel?",
+    "options": {
+      "A": "He ran ahead on his own",
+      "B": "He climbed into a tree",
+      "C": "He jumped to suckle and she pushed him away, then he shrugged him off",
+      "D": "He screamed and attacked her"
+    },
+    "answer": "C",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch8_q008",
+    "question": "What was Flint's new baby sister's name?",
+    "options": {
+      "A": "Fifi",
+      "B": "Flossi",
+      "C": "Flame",
+      "D": "Fanni"
+    },
+    "answer": "C",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch8_q009",
+    "question": "How did Flint react when his new baby sister Flame was born?",
+    "options": {
+      "A": "He was curious and gentle",
+      "B": "He became depressed and behaved like a jealous human child",
+      "C": "He ignored the baby completely",
+      "D": "He immediately bonded with the baby"
+    },
+    "answer": "B",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch8_q010",
+    "question": "What happened to baby Flame?",
+    "options": {
+      "A": "She grew up healthy",
+      "B": "She was taken by a predator",
+      "C": "She disappeared when she was six months old",
+      "D": "She died at birth"
+    },
+    "answer": "C",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch8_q011",
+    "question": "What did Flint do when Flo got really sick and too weak to climb?",
+    "options": {
+      "A": "He went off to join other chimps",
+      "B": "He stayed mostly alone, pulled her hand away, and carried her around",
+      "C": "He groomed her constantly",
+      "D": "He brought her food"
+    },
+    "answer": "B",
+    "sourcePages": [3]
+  },
+  {
+    "id": "ch8_q012",
+    "question": "In what year did Flo die?",
+    "options": {
+      "A": "1968",
+      "B": "1970",
+      "C": "1972",
+      "D": "1974"
+    },
+    "answer": "C",
+    "sourcePages": [3]
+  },
+  {
+    "id": "ch8_q013",
+    "question": "Where did Flo die?",
+    "options": {
+      "A": "In the forest near her nest",
+      "B": "Crossing the fast-flowing Kakombe Stream",
+      "C": "On the beach",
+      "D": "At the feeding station"
+    },
+    "answer": "B",
+    "sourcePages": [3]
+  },
+  {
+    "id": "ch8_q014",
+    "question": "How did Flint behave after Flo's death?",
+    "options": {
+      "A": "He quickly joined a new group",
+      "B": "He became the new alpha male",
+      "C": "He fell into a deep depression, became withdrawn, and eventually died",
+      "D": "He adopted a young orphan chimp"
+    },
+    "answer": "C",
+    "sourcePages": [3]
+  },
+  {
+    "id": "ch8_q015",
+    "question": "How long after Flo's death did Flint die?",
+    "options": {
+      "A": "About one week",
+      "B": "About three weeks",
+      "C": "About two months",
+      "D": "About six months"
+    },
+    "answer": "B",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch8_q016",
+    "question": "What did Flint do at the spot where Flo had died, after her death?",
+    "options": {
+      "A": "He built a nest there",
+      "B": "He sat on the bank of the stream and stared at her body, then pulled at her hand",
+      "C": "He avoided the area completely",
+      "D": "He called out loudly for her"
+    },
+    "answer": "B",
+    "sourcePages": [3]
+  },
+  {
+    "id": "ch8_q017",
+    "question": "What happened to Fifi after Flo died?",
+    "options": {
+      "A": "She also died shortly after",
+      "B": "She left the community",
+      "C": "She had a one-year-old son and could feed herself, so she survived",
+      "D": "She was adopted by another female"
+    },
+    "answer": "C",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch8_q018",
+    "question": "What is notable about good chimpanzee mothers according to the chapter?",
+    "options": {
+      "A": "They always stay close to the alpha male",
+      "B": "They are affectionate, tolerant, playful, and protective; behavior that is partly instinctive and partly learned",
+      "C": "They are strict disciplinarians",
+      "D": "They raise their young in isolation"
+    },
+    "answer": "B",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch8_q019",
+    "question": "What was the name of Fifi's first son?",
+    "options": {
+      "A": "Frodo",
+      "B": "Figan",
+      "C": "Freud",
+      "D": "Ferdinand"
+    },
+    "answer": "C",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch8_q020",
+    "question": "How did Freud learn good mothering behavior?",
+    "options": {
+      "A": "From instinct alone",
+      "B": "From watching Flo care for Flint and Flame, and from watching other mothers",
+      "C": "From watching Figan",
+      "D": "From Jane Goodall's team"
+    },
+    "answer": "B",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch8_q021",
+    "question": "When Frodo was born, how old was his brother Freud?",
+    "options": {
+      "A": "Three years old",
+      "B": "Four years old",
+      "C": "Five years old",
+      "D": "Six years old"
+    },
+    "answer": "C",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch8_q022",
+    "question": "How did Freud behave toward baby Frodo?",
+    "options": {
+      "A": "He was jealous and aggressive",
+      "B": "He was absolutely fascinated, groomed him, and carried him",
+      "C": "He ignored him",
+      "D": "He competed with him for food"
+    },
+    "answer": "B",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch8_q023",
+    "question": "What was Fanni's relationship to Freud and Frodo?",
+    "options": {
+      "A": "Their aunt",
+      "B": "Their little sister",
+      "C": "Their cousin",
+      "D": "An unrelated female"
+    },
+    "answer": "B",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch8_q024",
+    "question": "How did Frodo treat his little sister Flossi?",
+    "options": {
+      "A": "He was very gentle and protective",
+      "B": "He was often very rough with her, dragging or dropping her from trees",
+      "C": "He ignored her completely",
+      "D": "He groomed her constantly"
+    },
+    "answer": "B",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch8_q025",
+    "question": "How old was Fanni when she gave birth to her daughter Flossi?",
+    "options": {
+      "A": "Three and a half years old",
+      "B": "Four and a half years old",
+      "C": "Five years old",
+      "D": "Six years old"
+    },
+    "answer": "B",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch8_q026",
+    "question": "What did Fifi love to do when she came along with her family?",
+    "options": {
+      "A": "Hunt for termites",
+      "B": "Play and help care for the baby Freud",
+      "C": "Challenge the alpha male",
+      "D": "Travel alone through the forest"
+    },
+    "answer": "B",
+    "sourcePages": [5]
+  },
+  {
+    "id": "ch8_q027",
+    "question": "What was Fifi doing in the memory that reminded Jane of eighteen-year-old Faben?",
+    "options": {
+      "A": "Hunting in the forest",
+      "B": "Feasting on termites and doing exactly what Flo had done when Flo didn't want to stop",
+      "C": "Playing with Freud near the stream",
+      "D": "Grooming with other females"
+    },
+    "answer": "B",
+    "sourcePages": [5]
+  },
+  {
+    "id": "ch8_q028",
+    "question": "According to Jane, what is the challenge of following chimpanzees through the forest?",
+    "options": {
+      "A": "They move too slowly",
+      "B": "They travel only at night",
+      "C": "The undergrowth is very thick with vines and thorns that catch on clothes and skin",
+      "D": "They are too aggressive toward observers"
+    },
+    "answer": "C",
+    "sourcePages": [5]
+  },
+  {
+    "id": "ch8_q029",
+    "question": "What does Jane say she sees when she emerges from the undergrowth after following chimps?",
+    "options": {
+      "A": "The chimps waiting for her",
+      "B": "The black shapes of chimps feeding peacefully on the ground, grooming one another",
+      "C": "The chimps running away from her",
+      "D": "The chimps building their nests for the night"
+    },
+    "answer": "B",
+    "sourcePages": [5]
+  },
+  {
+    "id": "ch8_q030",
+    "question": "What does Jane say makes all the difficulty of following chimps worthwhile?",
+    "options": {
+      "A": "Finding new species of insects",
+      "B": "Watching the chimps feed peacefully and knowing it was all worthwhile",
+      "C": "Discovering new chimp territories",
+      "D": "Recording new tool-use behaviors"
+    },
+    "answer": "B",
+    "sourcePages": [5]
+  },
+  {
+    "id": "ch8_q031",
+    "question": "What does Hilali especially love to do when following the chimpanzees?",
+    "options": {
+      "A": "Record their vocalizations",
+      "B": "Follow the males on border patrols and go on their hunting excursions",
+      "C": "Study the females and their infants",
+      "D": "Document their tool use"
+    },
+    "answer": "B",
+    "sourcePages": [6]
+  },
+  {
+    "id": "ch8_q032",
+    "question": "What is the challenge the Tanzanian field staff face that Jane's team sometimes cannot follow?",
+    "options": {
+      "A": "Swimming across deep rivers",
+      "B": "Tracking chimps at night",
+      "C": "Swinging from tree to tree and climbing steep-sided valleys and sheer cliff faces",
+      "D": "Running long distances without rest"
+    },
+    "answer": "C",
+    "sourcePages": [6]
+  },
+  {
+    "id": "ch8_q033",
+    "question": "Which of the following was NOT listed as a member of the skilled Tanzanian field staff?",
+    "options": {
+      "A": "Hilali Matama",
+      "B": "Yahaya Alamasi",
+      "C": "Hamisi Mkono",
+      "D": "Anyango"
+    },
+    "answer": "D",
+    "sourcePages": [6]
+  },
+  {
+    "id": "ch8_q034",
+    "question": "How did Mike become the top alpha male despite his small size?",
+    "options": {
+      "A": "By forming a large coalition of allies",
+      "B": "By using empty kerosene tin cans to make terrifying charging displays",
+      "C": "By defeating Figan in a fight",
+      "D": "By outlasting all other males through old age"
+    },
+    "answer": "B",
+    "sourcePages": [6]
+  },
+  {
+    "id": "ch8_q035",
+    "question": "How old was Mike when he was overthrown as alpha male?",
+    "options": {
+      "A": "About twenty-five years old",
+      "B": "About thirty years old",
+      "C": "About thirty-five years old",
+      "D": "About forty years old"
+    },
+    "answer": "C",
+    "sourcePages": [6]
+  },
+  {
+    "id": "ch8_q036",
+    "question": "Who was described as one of the most intelligent chimpanzees Jane had ever known?",
+    "options": {
+      "A": "Mike",
+      "B": "Humphrey",
+      "C": "Figan",
+      "D": "Freud"
+    },
+    "answer": "C",
+    "sourcePages": [6]
+  },
+  {
+    "id": "ch8_q037",
+    "question": "When did Figan die?",
+    "options": {
+      "A": "1989",
+      "B": "1991",
+      "C": "1994",
+      "D": "1996"
+    },
+    "answer": "B",
+    "sourcePages": [6]
+  },
+  {
+    "id": "ch8_q038",
+    "question": "What was Faben's disability?",
+    "options": {
+      "A": "He was blind in one eye",
+      "B": "He had a completely paralyzed arm from a terrible polio epidemic",
+      "C": "He had a broken leg that never healed",
+      "D": "He was deaf"
+    },
+    "answer": "B",
+    "sourcePages": [6]
+  },
+  {
+    "id": "ch8_q039",
+    "question": "Despite his disability, how did Faben help Figan become dominant?",
+    "options": {
+      "A": "By grooming Figan daily",
+      "B": "By attacking rivals from behind",
+      "C": "By performing upright charging displays and coming rushing up when Figan confronted rivals",
+      "D": "By stealing food from competitors"
+    },
+    "answer": "C",
+    "sourcePages": [6]
+  },
+  {
+    "id": "ch8_q040",
+    "question": "How was Humphrey described in terms of size?",
+    "options": {
+      "A": "The smallest male in the community",
+      "B": "Average-sized",
+      "C": "Very big and aggressive",
+      "D": "Moderately large but slow"
+    },
+    "answer": "C",
+    "sourcePages": [6]
+  },
+  {
+    "id": "ch8_q041",
+    "question": "How long did Humphrey last as alpha male after defeating Figan?",
+    "options": {
+      "A": "Only about six months",
+      "B": "Only about eighteen months",
+      "C": "About three years",
+      "D": "About five years"
+    },
+    "answer": "B",
+    "sourcePages": [6]
+  },
+  {
+    "id": "ch8_q042",
+    "question": "In the showdown between Figan, Faben, and Humphrey, where did the fight eventually take place?",
+    "options": {
+      "A": "On the ground near the stream",
+      "B": "In the trees and on the ground as Figan chased Humphrey through the branches",
+      "C": "At the feeding station",
+      "D": "Along the cliff face"
+    },
+    "answer": "B",
+    "sourcePages": [7]
+  },
+  {
+    "id": "ch8_q043",
+    "question": "What was Humphrey doing at the end of the showdown between him and Figan?",
+    "options": {
+      "A": "Attacking Figan again",
+      "B": "Sitting screaming at some distance, leaving Figan and Faben gone to bed",
+      "C": "Fleeing into the forest",
+      "D": "Grooming submissively"
+    },
+    "answer": "B",
+    "sourcePages": [7]
+  },
+  {
+    "id": "ch8_q044",
+    "question": "What was the name of Fifi's eldest son?",
+    "options": {
+      "A": "Frodo",
+      "B": "Freud",
+      "C": "Goblin",
+      "D": "Ferdinand"
+    },
+    "answer": "B",
+    "sourcePages": [7]
+  },
+  {
+    "id": "ch8_q045",
+    "question": "Who became the top male after Figan, according to the chapter?",
+    "options": {
+      "A": "Humphrey",
+      "B": "Frodo",
+      "C": "Freud",
+      "D": "Goblin"
+    },
+    "answer": "C",
+    "sourcePages": [7]
+  },
+  {
+    "id": "ch8_q046",
+    "question": "In what year did Freud become top-ranking male?",
+    "options": {
+      "A": "1990",
+      "B": "1992",
+      "C": "1994",
+      "D": "1996"
+    },
+    "answer": "C",
+    "sourcePages": [7]
+  },
+  {
+    "id": "ch8_q047",
+    "question": "How long did Freud reign as alpha male?",
+    "options": {
+      "A": "About five years",
+      "B": "About eight years",
+      "C": "About ten years",
+      "D": "About twelve years"
+    },
+    "answer": "C",
+    "sourcePages": [7]
+  },
+  {
+    "id": "ch8_q048",
+    "question": "Who eventually took Freud's place as alpha male?",
+    "options": {
+      "A": "Goblin",
+      "B": "Wilkie",
+      "C": "Frodo",
+      "D": "Ferdinand"
+    },
+    "answer": "C",
+    "sourcePages": [7]
+  },
+  {
+    "id": "ch8_q049",
+    "question": "How much did Frodo weigh when he held the top-ranked position?",
+    "options": {
+      "A": "100 pounds",
+      "B": "110 pounds",
+      "C": "115 pounds",
+      "D": "120 pounds"
+    },
+    "answer": "D",
+    "sourcePages": [8]
+  },
+  {
+    "id": "ch8_q050",
+    "question": "How many years after Flo's death was Fifi still alive?",
+    "options": {
+      "A": "Ten years",
+      "B": "Fifteen years",
+      "C": "Twenty years",
+      "D": "Twenty-five years"
+    },
+    "answer": "C",
+    "sourcePages": [8]
+  },
+  {
+    "id": "ch8_q051",
+    "question": "How old was Fifi twenty years after Flo's death?",
+    "options": {
+      "A": "Eighteen years old",
+      "B": "Twenty years old",
+      "C": "Twenty-three years old",
+      "D": "Twenty-five years old"
+    },
+    "answer": "C",
+    "sourcePages": [8]
+  },
+  {
+    "id": "ch8_q052",
+    "question": "What makes Flo's family the most powerful family at Gombe?",
+    "options": {
+      "A": "Fifi is the top-ranking female and her son Frodo is the largest male ever known at Gombe",
+      "B": "They control the best feeding areas",
+      "C": "They have the most members of any family group",
+      "D": "They are the oldest family at Gombe"
+    },
+    "answer": "A",
+    "sourcePages": [8]
+  },
+  {
+    "id": "ch8_q053",
+    "question": "What are the names of Fifi's two additional sons mentioned at the end of the chapter?",
+    "options": {
+      "A": "Freud and Frodo",
+      "B": "Freud and Goblin",
+      "C": "Faustino and Ferdinand",
+      "D": "Frodo and Ferdinand"
+    },
+    "answer": "C",
+    "sourcePages": [8]
+  },
+  {
+    "id": "ch8_q054",
+    "question": "What is the name of Fanni's three-year-old son mentioned in the chapter?",
+    "options": {
+      "A": "Freud",
+      "B": "Frodo",
+      "C": "Ferdinand",
+      "D": "Figan"
+    },
+    "answer": "C",
+    "sourcePages": [8]
+  },
+  {
+    "id": "ch8_q055",
+    "question": "What did Flint insist on doing even after Flame was born?",
+    "options": {
+      "A": "Sleeping alone in his own nest",
+      "B": "Pushing in with Flo and trying to ride on her back and suckle along with Flame",
+      "C": "Grooming baby Flame",
+      "D": "Spending time with adult males"
+    },
+    "answer": "B",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch8_q056",
+    "question": "Why couldn't Fifi force Flint to become independent after Flo died?",
+    "options": {
+      "A": "Because Flint was larger than her",
+      "B": "Because Flint had an infant of her own to care for",
+      "C": "Because Flint had been too old and spoiled by Flo, he simply couldn't face life without her",
+      "D": "Because the other males protected Flint"
+    },
+    "answer": "C",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch8_q057",
+    "question": "What did Faben do with his paralyzed useless arm during charging displays?",
+    "options": {
+      "A": "He dragged it along the ground",
+      "B": "He had learned to perform magnificent upright charging displays with it",
+      "C": "He held it tucked against his body",
+      "D": "He swung it wildly to intimidate rivals"
+    },
+    "answer": "B",
+    "sourcePages": [6]
+  },
+  {
+    "id": "ch8_q058",
+    "question": "What is the name of the Tanzanian field staff member who Bill Wallauer photographed?",
+    "options": {
+      "A": "Hilali Matama",
+      "B": "Yahaya Alamasi",
+      "C": "Hamisi Mkono",
+      "D": "Eslom Mpongo"
+    },
+    "answer": "A",
+    "sourcePages": [6]
+  }
+]

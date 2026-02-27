@@ -205,6 +205,166 @@ export default function Home() {
               </div>
             </div>
           </Link>
+
+          <Link
+            href="/chapter-7"
+            className="group relative overflow-hidden rounded-xl bg-white p-8 shadow-lg transition-all hover:shadow-2xl hover:-translate-y-1"
+          >
+            <div className="absolute top-0 right-0 w-32 h-32 bg-red-500 rounded-full -mr-16 -mt-16 opacity-10 group-hover:opacity-20 transition-opacity" />
+            <div className="relative">
+              <div className="text-4xl font-bold text-red-600 mb-2">07</div>
+              <h2 className="text-2xl font-semibold text-gray-900 mb-3">
+                Chapter 7 Quiz
+              </h2>
+              <p className="text-gray-600 mb-4">
+                30 questions covering all topics from Chapter 7
+              </p>
+              <div className="flex items-center text-red-600 font-medium">
+                Start Quiz
+                <svg
+                  className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth={2}
+                    d="M9 5l7 7-7 7"
+                  />
+                </svg>
+              </div>
+            </div>
+          </Link>
+
+          <Link
+            href="/chapter-8"
+            className="group relative overflow-hidden rounded-xl bg-white p-8 shadow-lg transition-all hover:shadow-2xl hover:-translate-y-1"
+          >
+            <div className="absolute top-0 right-0 w-32 h-32 bg-indigo-500 rounded-full -mr-16 -mt-16 opacity-10 group-hover:opacity-20 transition-opacity" />
+            <div className="relative">
+              <div className="text-4xl font-bold text-indigo-600 mb-2">08</div>
+              <h2 className="text-2xl font-semibold text-gray-900 mb-3">
+                Chapter 8 Quiz
+              </h2>
+              <p className="text-gray-600 mb-4">
+                58 questions covering all topics from Chapter 8
+              </p>
+              <div className="flex items-center text-indigo-600 font-medium">
+                Start Quiz
+                <svg
+                  className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth={2}
+                    d="M9 5l7 7-7 7"
+                  />
+                </svg>
+              </div>
+            </div>
+          </Link>
+
+          <Link
+            href="/chapter-9"
+            className="group relative overflow-hidden rounded-xl bg-white p-8 shadow-lg transition-all hover:shadow-2xl hover:-translate-y-1"
+          >
+            <div className="absolute top-0 right-0 w-32 h-32 bg-amber-500 rounded-full -mr-16 -mt-16 opacity-10 group-hover:opacity-20 transition-opacity" />
+            <div className="relative">
+              <div className="text-4xl font-bold text-amber-600 mb-2">09</div>
+              <h2 className="text-2xl font-semibold text-gray-900 mb-3">
+                Chapter 9 Quiz
+              </h2>
+              <p className="text-gray-600 mb-4">
+                61 questions covering all topics from Chapter 9
+              </p>
+              <div className="flex items-center text-amber-600 font-medium">
+                Start Quiz
+                <svg
+                  className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth={2}
+                    d="M9 5l7 7-7 7"
+                  />
+                </svg>
+              </div>
+            </div>
+          </Link>
+
+          <Link
+            href="/chapter-10"
+            className="group relative overflow-hidden rounded-xl bg-white p-8 shadow-lg transition-all hover:shadow-2xl hover:-translate-y-1"
+          >
+            <div className="absolute top-0 right-0 w-32 h-32 bg-cyan-500 rounded-full -mr-16 -mt-16 opacity-10 group-hover:opacity-20 transition-opacity" />
+            <div className="relative">
+              <div className="text-4xl font-bold text-cyan-600 mb-2">10</div>
+              <h2 className="text-2xl font-semibold text-gray-900 mb-3">
+                Chapter 10 Quiz
+              </h2>
+              <p className="text-gray-600 mb-4">
+                59 questions covering all topics from Chapter 10
+              </p>
+              <div className="flex items-center text-cyan-600 font-medium">
+                Start Quiz
+                <svg
+                  className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth={2}
+                    d="M9 5l7 7-7 7"
+                  />
+                </svg>
+              </div>
+            </div>
+          </Link>
+
+          <Link
+            href="/chapter-11"
+            className="group relative overflow-hidden rounded-xl bg-white p-8 shadow-lg transition-all hover:shadow-2xl hover:-translate-y-1"
+          >
+            <div className="absolute top-0 right-0 w-32 h-32 bg-lime-500 rounded-full -mr-16 -mt-16 opacity-10 group-hover:opacity-20 transition-opacity" />
+            <div className="relative">
+              <div className="text-4xl font-bold text-lime-600 mb-2">11</div>
+              <h2 className="text-2xl font-semibold text-gray-900 mb-3">
+                Chapter 11 Quiz
+              </h2>
+              <p className="text-gray-600 mb-4">
+                65 questions covering all topics from Chapter 11
+              </p>
+              <div className="flex items-center text-lime-600 font-medium">
+                Start Quiz
+                <svg
+                  className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth={2}
+                    d="M9 5l7 7-7 7"
+                  />
+                </svg>
+              </div>
+            </div>
+          </Link>
         </div>
 
         <div className="bg-white rounded-lg shadow-md p-6 max-w-2xl">

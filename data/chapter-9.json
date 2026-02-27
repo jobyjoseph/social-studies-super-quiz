@@ -1,0 +1,734 @@
+[
+  {
+    "id": "ch9_q001",
+    "question": "What does Jane say she wants to do now that the Gombe study has lasted so many years?",
+    "options": {
+      "A": "Retire and write her memoirs",
+      "B": "Share what she has discovered with as many people as possible",
+      "C": "Start a new research center in West Africa",
+      "D": "Train the next generation of field researchers"
+    },
+    "answer": "B",
+    "sourcePages": [1]
+  },
+  {
+    "id": "ch9_q002",
+    "question": "According to Jane, writing scientific papers is just as important as what other activity?",
+    "options": {
+      "A": "Conducting field research",
+      "B": "Writing books for the general public for people of all ages and countries",
+      "C": "Training new scientists",
+      "D": "Fundraising for conservation"
+    },
+    "answer": "B",
+    "sourcePages": [1]
+  },
+  {
+    "id": "ch9_q003",
+    "question": "What does Jane spend most of her time doing these days?",
+    "options": {
+      "A": "Conducting research at Gombe",
+      "B": "Writing scientific papers",
+      "C": "Traveling around the world giving lectures and trying to raise money",
+      "D": "Teaching at a university"
+    },
+    "answer": "C",
+    "sourcePages": [1]
+  },
+  {
+    "id": "ch9_q004",
+    "question": "What is Grub's passion according to the chapter?",
+    "options": {
+      "A": "Wildlife photography",
+      "B": "Sports fishing",
+      "C": "Marine biology",
+      "D": "Chimpanzee research"
+    },
+    "answer": "B",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch9_q005",
+    "question": "What are the names of Grub's two children?",
+    "options": {
+      "A": "Angel and Merlin",
+      "B": "Spoof and Mona Lisa",
+      "C": "Maria and Angel",
+      "D": "Merlin and Angel"
+    },
+    "answer": "D",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch9_q006",
+    "question": "What is the name of Grub's mother (his mother other than Jane)?",
+    "options": {
+      "A": "Ollie",
+      "B": "Judy",
+      "C": "Maria",
+      "D": "Sally"
+    },
+    "answer": "C",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch9_q007",
+    "question": "Where does Grub live with his family?",
+    "options": {
+      "A": "On the shore of the Indian Ocean in Tanzania",
+      "B": "In England",
+      "C": "In California",
+      "D": "In Gombe"
+    },
+    "answer": "A",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch9_q008",
+    "question": "What are the names of Jane's two dogs?",
+    "options": {
+      "A": "Merlin and Angel",
+      "B": "Spoof and Mona Lisa",
+      "C": "Rusty and Sally",
+      "D": "Ollie and Judy"
+    },
+    "answer": "B",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch9_q009",
+    "question": "In what year did Derek die?",
+    "options": {
+      "A": "1978",
+      "B": "1980",
+      "C": "1982",
+      "D": "1984"
+    },
+    "answer": "B",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch9_q010",
+    "question": "What illness did Derek die from?",
+    "options": {
+      "A": "Heart disease",
+      "B": "Malaria",
+      "C": "Cancer",
+      "D": "Pneumonia"
+    },
+    "answer": "C",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch9_q011",
+    "question": "Where does Jane do her writing?",
+    "options": {
+      "A": "At Gombe",
+      "B": "In the dear old Birches in England where she grew up, or in Dar es Salaam",
+      "C": "At a university office",
+      "D": "In California"
+    },
+    "answer": "B",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch9_q012",
+    "question": "What does Jane describe as her sister's name who she went camping with as a child?",
+    "options": {
+      "A": "Ollie",
+      "B": "Maria",
+      "C": "Judy",
+      "D": "Sally"
+    },
+    "answer": "C",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch9_q013",
+    "question": "Where did Jane work when she was making notes about insects and birds as a young person in London?",
+    "options": {
+      "A": "The London Zoo",
+      "B": "The Natural History Museum",
+      "C": "The British Library",
+      "D": "Oxford University"
+    },
+    "answer": "B",
+    "sourcePages": [3]
+  },
+  {
+    "id": "ch9_q014",
+    "question": "What is Jane's key advice to young people who want to learn about animals?",
+    "options": {
+      "A": "Study books and scientific papers first",
+      "B": "Go to university as quickly as possible",
+      "C": "Watch animals and see what they do — you can watch animals and see what they do and ask about the true nature of nonhuman animals",
+      "D": "Work at a zoo or aquarium"
+    },
+    "answer": "C",
+    "sourcePages": [3]
+  },
+  {
+    "id": "ch9_q015",
+    "question": "When Jane was young, what did she do to study a caterpillar she collected?",
+    "options": {
+      "A": "She drew pictures of it",
+      "B": "She kept it in a jar until it turned into a chrysalis, keeping it supplied with fresh food",
+      "C": "She released it back into the garden",
+      "D": "She brought it to a teacher to identify"
+    },
+    "answer": "B",
+    "sourcePages": [3]
+  },
+  {
+    "id": "ch9_q016",
+    "question": "What important precaution does Jane give for keeping a caterpillar in a jar?",
+    "options": {
+      "A": "Keep it in sunlight",
+      "B": "Keep it warm",
+      "C": "Put the stem of a leaf in water in a narrow-necked container so the caterpillar can't fall in and drown",
+      "D": "Change the leaves twice a day"
+    },
+    "answer": "C",
+    "sourcePages": [3]
+  },
+  {
+    "id": "ch9_q017",
+    "question": "What does Jane say happened when she forgot to feed her caterpillar?",
+    "options": {
+      "A": "It escaped from the jar",
+      "B": "It died immediately",
+      "C": "She found it all dried up and dead, and she felt so guilty she hated herself",
+      "D": "It went into early chrysalis"
+    },
+    "answer": "C",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch9_q018",
+    "question": "What does Jane recommend you release a moth into after raising it from a caterpillar?",
+    "options": {
+      "A": "The nearest forest",
+      "B": "A meadow",
+      "C": "The night so it can fly out into the beautiful darkness",
+      "D": "A garden with the right kind of plants"
+    },
+    "answer": "C",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch9_q017b",
+    "question": "What type of bird came to Jane's windowsill when she was sick in bed as a child?",
+    "options": {
+      "A": "A sparrow",
+      "B": "A blackbird",
+      "C": "A robin",
+      "D": "A pigeon"
+    },
+    "answer": "C",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch9_q019",
+    "question": "What does Jane say is the key question to ask when observing animals?",
+    "options": {
+      "A": "Where, when, and how",
+      "B": "Why, how, and what for",
+      "C": "Who, what, and when",
+      "D": "What, where, and why"
+    },
+    "answer": "B",
+    "sourcePages": [3]
+  },
+  {
+    "id": "ch9_q020",
+    "question": "What does Jane say a dog does to communicate that it wants to go for a walk?",
+    "options": {
+      "A": "It barks at the door",
+      "B": "It starts to pant, wags its tail, and whines getting louder and louder",
+      "C": "It brings its leash",
+      "D": "It paws at the owner's leg"
+    },
+    "answer": "B",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch9_q021",
+    "question": "What does Jane say a dog does when humans seem to not understand or care?",
+    "options": {
+      "A": "It gives up and walks away",
+      "B": "It lies down in despair because none of the dumb humans seem to understand",
+      "C": "It starts barking loudly",
+      "D": "It goes to find another family member"
+    },
+    "answer": "B",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch9_q022",
+    "question": "What is the name of the black poodle Jane describes who goes for walks with a woman?",
+    "options": {
+      "A": "Spoof",
+      "B": "Rusty",
+      "C": "Konrad",
+      "D": "Old Man"
+    },
+    "answer": "C",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch9_q023",
+    "question": "What does Doctor Dolittle's parrot, Polynesia, say humans must learn in order to understand animals?",
+    "options": {
+      "A": "Animal body language",
+      "B": "The sounds animals make",
+      "C": "The 'powers of observation' — the small things about birds and animals including whiskers, tails, and how they sniff the air",
+      "D": "How to move quietly in nature"
+    },
+    "answer": "C",
+    "sourcePages": [5]
+  },
+  {
+    "id": "ch9_q024",
+    "question": "What are the types of animal scientists Jane lists as careers young people might pursue?",
+    "options": {
+      "A": "Biologist, veterinarian, and ecologist only",
+      "B": "Ethologist, zoologist, biologist, ecologist, and anthropologist",
+      "C": "Naturalist, marine biologist, and ornithologist",
+      "D": "Primatologist, entomologist, and herpetologist"
+    },
+    "answer": "B",
+    "sourcePages": [5]
+  },
+  {
+    "id": "ch9_q025",
+    "question": "What does Jane say you should do even if you don't want to become an animal scientist?",
+    "options": {
+      "A": "Volunteer at a zoo",
+      "B": "Donate to conservation funds",
+      "C": "Take advantage of an opportunity and never give up — work hard to find a way to work with animals somehow",
+      "D": "Study natural history in school"
+    },
+    "answer": "C",
+    "sourcePages": [5]
+  },
+  {
+    "id": "ch9_q026",
+    "question": "What key point does Jane make about saving wild places even if you don't love animals yourself?",
+    "options": {
+      "A": "It keeps our world beautiful",
+      "B": "Important drugs used to cure human diseases like cancer and AIDS may come from plants or insects in wild areas we may be destroying",
+      "C": "It supports the local economies of developing nations",
+      "D": "It prevents soil erosion and flooding"
+    },
+    "answer": "B",
+    "sourcePages": [5]
+  },
+  {
+    "id": "ch9_q027",
+    "question": "What happened in England when rabbits with myxomatosis were introduced?",
+    "options": {
+      "A": "The rabbit population was wiped out permanently",
+      "B": "The foxes didn't have rabbits to eat, began killing farmers' chickens, then rats and mice multiplied after the foxes were killed, destroying farmers' grain",
+      "C": "The disease spread to other animals",
+      "D": "Farmers had to import food for years"
+    },
+    "answer": "B",
+    "sourcePages": [6]
+  },
+  {
+    "id": "ch9_q028",
+    "question": "What is the problem Jane describes with a farmer spraying insecticide to kill bugs damaging his crops?",
+    "options": {
+      "A": "The insecticide poisons the soil for years",
+      "B": "He also kills thousands of harmless insects including bees that pollinate flowers and give us honey, and poisonous chemicals get distributed through birds",
+      "C": "The bugs develop resistance and come back stronger",
+      "D": "The cost of insecticides makes farming unprofitable"
+    },
+    "answer": "B",
+    "sourcePages": [6]
+  },
+  {
+    "id": "ch9_q029",
+    "question": "What is Jane's alternative to factory farming that she prefers?",
+    "options": {
+      "A": "Vegetarianism",
+      "B": "Importing food from other countries",
+      "C": "Free-range farming, or organic farming without chemical pesticides and fertilizers",
+      "D": "Urban farming and vertical gardens"
+    },
+    "answer": "C",
+    "sourcePages": [6]
+  },
+  {
+    "id": "ch9_q030",
+    "question": "What is Jane's main criticism of factory farming (also called 'intensive farming')?",
+    "options": {
+      "A": "It is too expensive for consumers",
+      "B": "Hens must live in tiny cages, pigs are squashed three or more together with no opportunity to root around, it is especially cruel to animals",
+      "C": "It produces lower quality food",
+      "D": "It uses too much water and land"
+    },
+    "answer": "B",
+    "sourcePages": [6]
+  },
+  {
+    "id": "ch9_q031",
+    "question": "What made Jane stop eating meat?",
+    "options": {
+      "A": "Health reasons",
+      "B": "Learning about factory farming",
+      "C": "Religious beliefs",
+      "D": "A doctor's recommendation"
+    },
+    "answer": "B",
+    "sourcePages": [6]
+  },
+  {
+    "id": "ch9_q032",
+    "question": "What does Jane say about the use of animals in medical research?",
+    "options": {
+      "A": "It is always justified and necessary",
+      "B": "It should be banned completely",
+      "C": "Many animals are kept in tiny cramped cages and suffer a lot, and not only does this research cause pain but much of it is of little or no use",
+      "D": "Only large animals should be used for testing"
+    },
+    "answer": "C",
+    "sourcePages": [7]
+  },
+  {
+    "id": "ch9_q033",
+    "question": "How does Jane say people can help reduce animal testing?",
+    "options": {
+      "A": "By protesting outside laboratories",
+      "B": "By buying products that have not been tested on any animals at all",
+      "C": "By donating to animal welfare organizations",
+      "D": "By petitioning the government"
+    },
+    "answer": "B",
+    "sourcePages": [7]
+  },
+  {
+    "id": "ch9_q034",
+    "question": "What does Jane say about scientists who prefer to kill animals and learn by killing them rather than sitting patiently to watch?",
+    "options": {
+      "A": "They are doing necessary work",
+      "B": "They are simply wrong and should change",
+      "C": "Some scientists prefer to learn by killing rather than patiently watching — but she and others prefer to sit and watch animals and learn by watching",
+      "D": "They should only work with insects"
+    },
+    "answer": "C",
+    "sourcePages": [7]
+  },
+  {
+    "id": "ch9_q035",
+    "question": "What example does Jane give of psychologists teaching animals tasks through punishment?",
+    "options": {
+      "A": "Spraying dogs with water",
+      "B": "Locking animals in small cages",
+      "C": "Punishing mice with electric shocks every time they make a mistake",
+      "D": "Withholding food from animals"
+    },
+    "answer": "C",
+    "sourcePages": [7]
+  },
+  {
+    "id": "ch9_q036",
+    "question": "What does Jane say about wild monkey infants that were surgically deafened in scientists' experiments?",
+    "options": {
+      "A": "They recovered fully in the wild",
+      "B": "They were studied to see if their songs are learned or instinctive, and most of them died",
+      "C": "They developed new ways to communicate",
+      "D": "They were successfully rehabilitated"
+    },
+    "answer": "B",
+    "sourcePages": [7]
+  },
+  {
+    "id": "ch9_q037",
+    "question": "What does Jane say is the worst human sin?",
+    "options": {
+      "A": "Dishonesty",
+      "B": "Cruelty",
+      "C": "Greed",
+      "D": "Ignorance"
+    },
+    "answer": "B",
+    "sourcePages": [7]
+  },
+  {
+    "id": "ch9_q038",
+    "question": "What does Jane say chimpanzees can feel that humans also feel?",
+    "options": {
+      "A": "Love, jealousy, and loyalty only",
+      "B": "Pain, sadness, fear, despair, loneliness, and boredom — feelings like our own",
+      "C": "Grief and happiness only",
+      "D": "Anger and excitement only"
+    },
+    "answer": "B",
+    "sourcePages": [7]
+  },
+  {
+    "id": "ch9_q039",
+    "question": "What incident with crabs did Jane witness as a child that upset her?",
+    "options": {
+      "A": "Boys cooking crabs alive",
+      "B": "Boys pulling the legs off crabs; they said it was 'None of your business' when she protested",
+      "C": "Boys throwing crabs at each other",
+      "D": "Boys selling crabs at a market"
+    },
+    "answer": "B",
+    "sourcePages": [8]
+  },
+  {
+    "id": "ch9_q040",
+    "question": "What did Jane tell the boys who were pulling the legs off crabs?",
+    "options": {
+      "A": "That crabs feel pain too",
+      "B": "That she would tell an adult",
+      "C": "She asked them why they did it; they said 'None of your business' and she said it was cruel",
+      "D": "That it was illegal to harm animals"
+    },
+    "answer": "C",
+    "sourcePages": [8]
+  },
+  {
+    "id": "ch9_q041",
+    "question": "What does Jane advise you to do if your neighbors are mistreating their small dog?",
+    "options": {
+      "A": "Confront them directly",
+      "B": "Ignore it as it's their business",
+      "C": "Report it to some responsible adult and believe you should report it to the local ASPCA",
+      "D": "Offer to adopt the dog yourself"
+    },
+    "answer": "C",
+    "sourcePages": [8]
+  },
+  {
+    "id": "ch9_q042",
+    "question": "What did Grub do when he was five years old at the nursery school and saw a boy pulling a rabbit's ears?",
+    "options": {
+      "A": "He told the teacher",
+      "B": "He cried",
+      "C": "He went up and tried to pull the hose away; Grub wouldn't let go so Grub started a fight",
+      "D": "He walked away"
+    },
+    "answer": "C",
+    "sourcePages": [8]
+  },
+  {
+    "id": "ch9_q043",
+    "question": "How did the teacher respond to Grub's fight over the rabbit?",
+    "options": {
+      "A": "She praised Grub for standing up for the rabbit",
+      "B": "She punished both boys equally",
+      "C": "She was very angry with Grub and punished him but didn't try to get our way through aggression — she shouldn't have punished him",
+      "D": "She called Grub's parents"
+    },
+    "answer": "C",
+    "sourcePages": [8]
+  },
+  {
+    "id": "ch9_q044",
+    "question": "What was the name of the chimpanzee in North America described in the chapter?",
+    "options": {
+      "A": "Marc",
+      "B": "Rusty",
+      "C": "Old Man",
+      "D": "Konrad"
+    },
+    "answer": "C",
+    "sourcePages": [8, 9]
+  },
+  {
+    "id": "ch9_q045",
+    "question": "What was the name of the young man who got a job looking after the chimpanzee called Old Man?",
+    "options": {
+      "A": "Grub",
+      "B": "Konrad",
+      "C": "David",
+      "D": "Marc Cusano"
+    },
+    "answer": "D",
+    "sourcePages": [8, 9]
+  },
+  {
+    "id": "ch9_q046",
+    "question": "Where did Old Man the chimpanzee live?",
+    "options": {
+      "A": "In a large cage at a zoo",
+      "B": "On an island at a zoo in North America",
+      "C": "In a wildlife sanctuary in Africa",
+      "D": "In a research laboratory"
+    },
+    "answer": "B",
+    "sourcePages": [8]
+  },
+  {
+    "id": "ch9_q047",
+    "question": "Why were adult chimpanzees in captivity considered dangerous?",
+    "options": {
+      "A": "Because they have sharp teeth",
+      "B": "Because so many of them have not been well treated in captivity",
+      "C": "Because they are naturally aggressive",
+      "D": "Because they carry diseases"
+    },
+    "answer": "B",
+    "sourcePages": [9]
+  },
+  {
+    "id": "ch9_q048",
+    "question": "How did Marc first feed Old Man and the other chimps when he was afraid to go onto the island?",
+    "options": {
+      "A": "He threw food from a distance",
+      "B": "He paddled a little boat and threw food onto the island from the shore",
+      "C": "He used a long pole to push food onto the island",
+      "D": "He had helpers carry food baskets to the island's edge"
+    },
+    "answer": "B",
+    "sourcePages": [9]
+  },
+  {
+    "id": "ch9_q049",
+    "question": "What did Old Man do that showed he wanted to make friends with Marc?",
+    "options": {
+      "A": "He swam to the boat",
+      "B": "He stopped eating and stared at Marc",
+      "C": "He began to make better relationships with Marc and one day when Marc actually took the boat closer, Greybeard first took a banana from him",
+      "D": "He called out to Marc from the island"
+    },
+    "answer": "C",
+    "sourcePages": [9]
+  },
+  {
+    "id": "ch9_q050",
+    "question": "What did Old Man say (in his own way) to Marc when they became friends?",
+    "options": {
+      "A": "'Come and play with us'",
+      "B": "'Jane, now I know how you felt when David Greybeard first took a banana from you!'",
+      "C": "'I trust you now'",
+      "D": "'Thank you for the food'"
+    },
+    "answer": "B",
+    "sourcePages": [9]
+  },
+  {
+    "id": "ch9_q051",
+    "question": "How did Old Man respond when Marc slipped and fell one day near the chimps?",
+    "options": {
+      "A": "He helped Marc up immediately",
+      "B": "He ignored Marc",
+      "C": "Two females attacked Marc, but Old Man rushed up, seized the females one after another, and pulled them away, saving Marc's life",
+      "D": "He called the other chimps away from Marc"
+    },
+    "answer": "C",
+    "sourcePages": [9]
+  },
+  {
+    "id": "ch9_q052",
+    "question": "What did Old Man do after saving Marc from the two female chimps?",
+    "options": {
+      "A": "He led Marc off the island",
+      "B": "He groomed Marc",
+      "C": "He dragged himself toward the boat threatening the females every close beside Marc",
+      "D": "He held Marc's hand until help arrived"
+    },
+    "answer": "C",
+    "sourcePages": [9]
+  },
+  {
+    "id": "ch9_q053",
+    "question": "What did Marc feel when Old Man stayed close beside him after saving him?",
+    "options": {
+      "A": "Fear that Old Man might also attack",
+      "B": "He felt his hand go numb and thought he could never escape",
+      "C": "Gratitude and amazement at the chimp's loyalty",
+      "D": "Relief that the other chimps had gone away"
+    },
+    "answer": "B",
+    "sourcePages": [9]
+  },
+  {
+    "id": "ch9_q054",
+    "question": "What lesson does Jane say the story of Marc and Old Man taught her?",
+    "options": {
+      "A": "That chimpanzees should not be kept in captivity",
+      "B": "That if a chimpanzee can reach out and try to help a human, then surely we humans can reach out and try to help the chimpanzees and all the other creatures we live with in the world",
+      "C": "That patience is the key to working with animals",
+      "D": "That zoos can be good environments for chimpanzees"
+    },
+    "answer": "B",
+    "sourcePages": [9]
+  },
+  {
+    "id": "ch9_q055",
+    "question": "What is the last sentence of the book — what does Jane say she is trying to do today?",
+    "options": {
+      "A": "Save the forests of Africa",
+      "B": "Help chimpanzees survive in the wild",
+      "C": "Help chimpanzees and all the other creatures she lives with in the world",
+      "D": "Inspire the next generation of scientists"
+    },
+    "answer": "C",
+    "sourcePages": [9]
+  },
+  {
+    "id": "ch9_q056",
+    "question": "What does Jane say about buying free-range animal products?",
+    "options": {
+      "A": "They are too expensive for most people",
+      "B": "They are grown organically without chemical pesticides, tend to be more expensive, but make life much better for millions of animals",
+      "C": "They taste better than factory-farmed products",
+      "D": "They are only available in wealthy countries"
+    },
+    "answer": "B",
+    "sourcePages": [6]
+  },
+  {
+    "id": "ch9_q057",
+    "question": "What is Jane's advice if you feel frustrated because you cannot immediately figure out how to help animals?",
+    "options": {
+      "A": "Give up and focus on other things",
+      "B": "Just be patient and wait",
+      "C": "Partly this is because you just feel right opportunity would somehow come — it just felt like a really long trip while Rusty was still alive, but I waited and learned from Rusty",
+      "D": "Start small by helping one animal at a time"
+    },
+    "answer": "C",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch9_q058",
+    "question": "What is the name of the island or park near the zoo where Old Man the chimpanzee lived?",
+    "options": {
+      "A": "It was a zoo in Florida",
+      "B": "It was a zoo in North America (no specific name given beyond that it was in North America)",
+      "C": "It was a sanctuary in California",
+      "D": "It was a research station in Texas"
+    },
+    "answer": "B",
+    "sourcePages": [8]
+  },
+  {
+    "id": "ch9_q059",
+    "question": "What does Jane say is important about the fact that high school and medical schools use thousands of animals every year?",
+    "options": {
+      "A": "It proves that animal research is necessary",
+      "B": "The fact that some of the best and most respected schools no longer use animals shows it is usually not even necessary",
+      "C": "It means students learn better with hands-on experience",
+      "D": "It creates more awareness about animal welfare among future doctors"
+    },
+    "answer": "B",
+    "sourcePages": [7]
+  },
+  {
+    "id": "ch9_q060",
+    "question": "What does Jane say is the positive message of the story about Marc and Old Man the chimpanzee?",
+    "options": {
+      "A": "That chimpanzees are as intelligent as humans",
+      "B": "That captive chimpanzees can be rehabilitated",
+      "C": "That a chimpanzee that had every reason to hate humans chose to save a human life, showing what wonderful beings they are",
+      "D": "That patience and kindness are always rewarded"
+    },
+    "answer": "C",
+    "sourcePages": [9]
+  }
+]

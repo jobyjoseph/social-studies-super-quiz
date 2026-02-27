@@ -1,0 +1,362 @@
+[
+  {
+    "id": "ch7_q001",
+    "question": "What does the Swahili word 'Simba' mean?",
+    "options": {
+      "A": "Cheetah",
+      "B": "Lion",
+      "C": "Elephant",
+      "D": "Leopard"
+    },
+    "answer": "B",
+    "sourcePages": [1]
+  },
+  {
+    "id": "ch7_q002",
+    "question": "Where was Jane Goodall's son born?",
+    "options": {
+      "A": "Gombe",
+      "B": "Dar es Salaam",
+      "C": "Ngorongoro Crater",
+      "D": "Serengeti"
+    },
+    "answer": "C",
+    "sourcePages": [1]
+  },
+  {
+    "id": "ch7_q003",
+    "question": "What is the Ngorongoro Crater famous for?",
+    "options": {
+      "A": "Its active volcanic eruptions",
+      "B": "Its wildlife, especially beautiful black-maned lions",
+      "C": "Its ancient fossils",
+      "D": "Its deep freshwater lake"
+    },
+    "answer": "B",
+    "sourcePages": [1]
+  },
+  {
+    "id": "ch7_q004",
+    "question": "What interrupted Hugo and Jane's evening while waiting for their cook?",
+    "options": {
+      "A": "A herd of elephants",
+      "B": "A thunderstorm",
+      "C": "Someone throwing pots and pans",
+      "D": "The tent collapsed"
+    },
+    "answer": "C",
+    "sourcePages": [1]
+  },
+  {
+    "id": "ch7_q005",
+    "question": "Who ripped open the kitchen tent?",
+    "options": {
+      "A": "A hyena",
+      "B": "A lion",
+      "C": "A leopard",
+      "D": "A cheetah"
+    },
+    "answer": "B",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch7_q006",
+    "question": "What did Hugo and Jane decide to do when the lion tried to enter their tent?",
+    "options": {
+      "A": "Run to their car immediately",
+      "B": "Light the small gas stove and wave newspapers",
+      "C": "Shout loudly to scare the lion",
+      "D": "Call for help on the radio"
+    },
+    "answer": "B",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch7_q007",
+    "question": "How many lions were there outside the tent that night?",
+    "options": {
+      "A": "One",
+      "B": "Two",
+      "C": "Three",
+      "D": "Four"
+    },
+    "answer": "C",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch7_q008",
+    "question": "What did Thomas do when a lion's head appeared in the tent entrance?",
+    "options": {
+      "A": "He grabbed a knife",
+      "B": "He closed the tent flap",
+      "C": "He threw saucepans at it",
+      "D": "He ran out the back"
+    },
+    "answer": "B",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch7_q009",
+    "question": "What fire safety equipment did they have in the car that helped drive the lions away?",
+    "options": {
+      "A": "A flare gun",
+      "B": "A fire extinguisher",
+      "C": "A torch",
+      "D": "Gasoline"
+    },
+    "answer": "B",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch7_q010",
+    "question": "What did they find when they returned to camp after the lion encounter?",
+    "options": {
+      "A": "Their tents were destroyed",
+      "B": "A male lion and lioness feasting on a freshly caught antelope on the cabin veranda",
+      "C": "The lions had eaten their food supplies",
+      "D": "All the camp staff had fled"
+    },
+    "answer": "B",
+    "sourcePages": [3]
+  },
+  {
+    "id": "ch7_q011",
+    "question": "What is Grub's real full name?",
+    "options": {
+      "A": "Hugo Eric Louis",
+      "B": "Hugo James Louis",
+      "C": "George Eric Louis",
+      "D": "Hugo Eric van Lawick"
+    },
+    "answer": "A",
+    "sourcePages": [3]
+  },
+  {
+    "id": "ch7_q012",
+    "question": "Why were young male hyenas particularly interesting to Jane at Ngorongoro?",
+    "options": {
+      "A": "They hunted alone unlike adults",
+      "B": "They played wonderful games in the moonlight",
+      "C": "They were more aggressive than females",
+      "D": "They were tame enough to approach"
+    },
+    "answer": "B",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch7_q013",
+    "question": "What is the biggest difference between hyena and chimpanzee social behavior according to Jane?",
+    "options": {
+      "A": "Chimps live in larger groups",
+      "B": "Females are dominant in hyena society, whereas males are dominant in chimp society",
+      "C": "Hyenas are more aggressive",
+      "D": "Chimps are more territorial"
+    },
+    "answer": "B",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch7_q014",
+    "question": "What games did young hyenas play in the moonlight?",
+    "options": {
+      "A": "Chasing wildebeest",
+      "B": "Swimming in the lake",
+      "C": "Tag with an ostrich feather or an old bone, wrestling and biting, and mock battles",
+      "D": "Digging dens and hiding bones"
+    },
+    "answer": "C",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch7_q015",
+    "question": "What did the hyena cubs sometimes bring back to the den at night?",
+    "options": {
+      "A": "Small prey they caught",
+      "B": "A large bone or a whole head from a kill",
+      "C": "Stolen food from the campsite",
+      "D": "Grass for bedding"
+    },
+    "answer": "B",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch7_q016",
+    "question": "Why did Jane have to be careful about taking Grub to Gombe?",
+    "options": {
+      "A": "He was allergic to the forest",
+      "B": "Some African tribes in West and Central Africa love to eat chimpanzees",
+      "C": "The chimps were dangerous to small children",
+      "D": "The terrain was too difficult for a toddler"
+    },
+    "answer": "B",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch7_q017",
+    "question": "What kind of structure did Jane build at Gombe to keep Grub safe?",
+    "options": {
+      "A": "A treehouse",
+      "B": "A stone wall enclosure",
+      "C": "A big, caged-in veranda where Grub could play safely",
+      "D": "A fenced yard around the whole house"
+    },
+    "answer": "C",
+    "sourcePages": [5]
+  },
+  {
+    "id": "ch7_q018",
+    "question": "What happened to Hugo and Jane's marriage?",
+    "options": {
+      "A": "Hugo died in an accident",
+      "B": "They separated and divorced",
+      "C": "They moved apart for work reasons but stayed married",
+      "D": "Hugo moved permanently to England"
+    },
+    "answer": "B",
+    "sourcePages": [5]
+  },
+  {
+    "id": "ch7_q019",
+    "question": "Who did Jane marry after Hugo?",
+    "options": {
+      "A": "Thomas",
+      "B": "Anyango",
+      "C": "Derek Bryceson",
+      "D": "Mike Whisky"
+    },
+    "answer": "C",
+    "sourcePages": [5]
+  },
+  {
+    "id": "ch7_q020",
+    "question": "What nationality was Derek Bryceson?",
+    "options": {
+      "A": "American",
+      "B": "Tanzanian national (naturalized), originally English",
+      "C": "South African",
+      "D": "Kenyan"
+    },
+    "answer": "B",
+    "sourcePages": [5, 6]
+  },
+  {
+    "id": "ch7_q021",
+    "question": "What was Derek Bryceson's role during World War II?",
+    "options": {
+      "A": "Navy captain",
+      "B": "Army general",
+      "C": "Fighter pilot",
+      "D": "War correspondent"
+    },
+    "answer": "C",
+    "sourcePages": [6]
+  },
+  {
+    "id": "ch7_q022",
+    "question": "What happened to Derek after he was shot down in WWII?",
+    "options": {
+      "A": "He lost his sight",
+      "B": "He was almost completely paralyzed from the waist down",
+      "C": "He lost both arms",
+      "D": "He suffered severe burns"
+    },
+    "answer": "B",
+    "sourcePages": [6]
+  },
+  {
+    "id": "ch7_q023",
+    "question": "What was the name of Derek's small plane?",
+    "options": {
+      "A": "Safari Star",
+      "B": "Tanzania One",
+      "C": "Mike Whisky",
+      "D": "Ruaha Runner"
+    },
+    "answer": "C",
+    "sourcePages": [6]
+  },
+  {
+    "id": "ch7_q024",
+    "question": "What did Derek and Jane see from the plane before the crash near Ruaha?",
+    "options": {
+      "A": "A herd of elephants",
+      "B": "A wildfire",
+      "C": "A little plume of smoke creeping from the instrument panel",
+      "D": "A broken wing"
+    },
+    "answer": "C",
+    "sourcePages": [6]
+  },
+  {
+    "id": "ch7_q025",
+    "question": "What caused the plane to crash near the Ruaha River?",
+    "options": {
+      "A": "They ran out of fuel",
+      "B": "The pilot lost his nerve and crashed trying to land among trees",
+      "C": "A bird strike disabled the engine",
+      "D": "A sudden storm hit the plane"
+    },
+    "answer": "B",
+    "sourcePages": [6, 7]
+  },
+  {
+    "id": "ch7_q026",
+    "question": "After the crash, what obstacle prevented them from reaching park headquarters easily?",
+    "options": {
+      "A": "A mountain range",
+      "B": "The Ruaha River with large crocodiles",
+      "C": "A pride of lions blocking the road",
+      "D": "Dense impenetrable jungle"
+    },
+    "answer": "B",
+    "sourcePages": [7]
+  },
+  {
+    "id": "ch7_q027",
+    "question": "In 1975, what did African rebels from Zaire do at Gombe?",
+    "options": {
+      "A": "They destroyed the research center",
+      "B": "They crossed the lake in a motorboat and kidnapped four students",
+      "C": "They stole the research equipment",
+      "D": "They attacked the chimpanzees"
+    },
+    "answer": "B",
+    "sourcePages": [7]
+  },
+  {
+    "id": "ch7_q028",
+    "question": "What happened to the students kidnapped by the rebels?",
+    "options": {
+      "A": "They were never found",
+      "B": "They escaped on their own",
+      "C": "A big ransom was paid to the rebels and they were all released",
+      "D": "They were rescued by Tanzanian soldiers"
+    },
+    "answer": "C",
+    "sourcePages": [7]
+  },
+  {
+    "id": "ch7_q029",
+    "question": "What important role did Derek play at Gombe after the kidnapping crisis?",
+    "options": {
+      "A": "He became the head researcher",
+      "B": "He helped negotiate with the rebels",
+      "C": "He helped build a new research center and was liked and respected by Tanzanian officials and staff",
+      "D": "He provided security with armed guards"
+    },
+    "answer": "C",
+    "sourcePages": [8]
+  },
+  {
+    "id": "ch7_q030",
+    "question": "Where did Grub go to school?",
+    "options": {
+      "A": "A school in Dar es Salaam",
+      "B": "A school close by in England",
+      "C": "A school in Nairobi",
+      "D": "He was home-schooled at Gombe"
+    },
+    "answer": "B",
+    "sourcePages": [8]
+  }
+]

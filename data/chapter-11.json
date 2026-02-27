@@ -1,0 +1,782 @@
+[
+  {
+    "id": "ch11_q001",
+    "question": "How many signs of American Sign Language (ASL) can captive chimpanzees be taught?",
+    "options": {
+      "A": "Up to one hundred",
+      "B": "Up to two hundred",
+      "C": "Up to three hundred",
+      "D": "Up to four hundred"
+    },
+    "answer": "C",
+    "sourcePages": [1]
+  },
+  {
+    "id": "ch11_q002",
+    "question": "What did a chimpanzee label as 'Banana Flower' in a famous ASL experiment?",
+    "options": {
+      "A": "A yellow fruit",
+      "B": "A lovely pale red-and-mauve design on a painting",
+      "C": "A yellow flower in a garden",
+      "D": "A bunch of bananas hanging from a tree"
+    },
+    "answer": "B",
+    "sourcePages": [1]
+  },
+  {
+    "id": "ch11_q003",
+    "question": "What did the chimp sign to its human teacher after labeling the painting?",
+    "options": {
+      "A": "More banana",
+      "B": "Pretty flower",
+      "C": "Ice cream",
+      "D": "Give me"
+    },
+    "answer": "C",
+    "sourcePages": [1]
+  },
+  {
+    "id": "ch11_q004",
+    "question": "What is the name of the young chimpanzee in Jane's favorite stories whose mother died?",
+    "options": {
+      "A": "Figan",
+      "B": "Mel",
+      "C": "Spindle",
+      "D": "Grub"
+    },
+    "answer": "B",
+    "sourcePages": [1]
+  },
+  {
+    "id": "ch11_q005",
+    "question": "How old was Mel when his mother died?",
+    "options": {
+      "A": "Two and a quarter years old",
+      "B": "Three and a quarter years old",
+      "C": "Four and a quarter years old",
+      "D": "Five and a quarter years old"
+    },
+    "answer": "B",
+    "sourcePages": [1]
+  },
+  {
+    "id": "ch11_q006",
+    "question": "Who adopted Mel after his mother died?",
+    "options": {
+      "A": "Figan, an adult male",
+      "B": "Spindle, a twelve-year-old adolescent male",
+      "C": "Fifi, an adult female",
+      "D": "An older female named Flo"
+    },
+    "answer": "B",
+    "sourcePages": [1]
+  },
+  {
+    "id": "ch11_q007",
+    "question": "What did Spindle do for Mel during travel?",
+    "options": {
+      "A": "He carried food for Mel",
+      "B": "He held Mel's hand and let Mel ride on his back",
+      "C": "He groomed Mel every evening",
+      "D": "He protected Mel from adult males"
+    },
+    "answer": "B",
+    "sourcePages": [1]
+  },
+  {
+    "id": "ch11_q008",
+    "question": "What did Spindle do when big males hurt an infant Mel?",
+    "options": {
+      "A": "He ran away to get help",
+      "B": "He attacked the big males",
+      "C": "He rushed to rescue his charge and held out his hand when they were sometimes socially excited",
+      "D": "He called out to adult females"
+    },
+    "answer": "C",
+    "sourcePages": [1]
+  },
+  {
+    "id": "ch11_q009",
+    "question": "Why was Spindle's care of Mel so remarkable?",
+    "options": {
+      "A": "Because Spindle was too young to care for anyone",
+      "B": "Because Spindle was not related to Mel, he had no elder brother or sister to care for him, and he was alone in the world",
+      "C": "Because Spindle was sick himself at the time",
+      "D": "Because Spindle had his own infant to care for"
+    },
+    "answer": "B",
+    "sourcePages": [1]
+  },
+  {
+    "id": "ch11_q010",
+    "question": "What does Jane say happened when Mel's mother died — what did Spindle save?",
+    "options": {
+      "A": "Mel's place in the group hierarchy",
+      "B": "Mel's life",
+      "C": "Mel's food supply",
+      "D": "Mel's social bonds with females"
+    },
+    "answer": "B",
+    "sourcePages": [1]
+  },
+  {
+    "id": "ch11_q011",
+    "question": "What disease epidemic caused the death of Mel's mother and Spindle's mother?",
+    "options": {
+      "A": "Malaria",
+      "B": "Cholera",
+      "C": "Pneumonia",
+      "D": "Polio"
+    },
+    "answer": "C",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch11_q012",
+    "question": "What does Jane say we humans have two sides to that the chimps don't?",
+    "options": {
+      "A": "Love and hate",
+      "B": "Our nature — we can be nasty and hateful, but we can also be kind and loving",
+      "C": "Intelligence and emotion",
+      "D": "Reason and instinct"
+    },
+    "answer": "B",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch11_q013",
+    "question": "What advice does Jane give for controlling your feelings of rage?",
+    "options": {
+      "A": "Count to ten before reacting",
+      "B": "Talk to a trusted friend",
+      "C": "You have a choice as to which of these sides wins out — you don't have to yell or hit; you can control your feelings of rage",
+      "D": "Exercise to release the tension"
+    },
+    "answer": "C",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch11_q014",
+    "question": "What activity does Jane suggest to help understand your own behavior and compare it with the chimps?",
+    "options": {
+      "A": "Reading scientific papers about primates",
+      "B": "Watching how you react to things, trying making notes about yourself and other people, and comparing notes",
+      "C": "Keeping a diary of emotional responses",
+      "D": "Discussing feelings with parents or teachers"
+    },
+    "answer": "B",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch11_q015",
+    "question": "What does Jane identify as some of the major environmental problems humans face?",
+    "options": {
+      "A": "Air and water pollution only",
+      "B": "The greenhouse effect, the growing hole in the ozone layer, pollution, deforestation, and global warming",
+      "C": "Overfishing and ocean pollution",
+      "D": "Nuclear waste and toxic chemicals"
+    },
+    "answer": "B",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch11_q016",
+    "question": "According to scientists quoted by Jane, what do they believe there is no hope for?",
+    "options": {
+      "A": "Saving the Amazon rainforest",
+      "B": "Stopping global warming",
+      "C": "Nature recovering from all the damage humans have done — they say humans are selfish and can never change",
+      "D": "Finding cures for diseases without animal testing"
+    },
+    "answer": "C",
+    "sourcePages": [3]
+  },
+  {
+    "id": "ch11_q017",
+    "question": "What does Jane say is the first step on the road to finding solutions to global warming?",
+    "options": {
+      "A": "Reducing carbon emissions immediately",
+      "B": "Finally knowing the kind of problems we have to solve",
+      "C": "Getting governments to sign international treaties",
+      "D": "Developing renewable energy sources"
+    },
+    "answer": "B",
+    "sourcePages": [3]
+  },
+  {
+    "id": "ch11_q018",
+    "question": "What example does Jane give of a furniture company's role in forest destruction?",
+    "options": {
+      "A": "A European company ships cheap furniture from South America",
+      "B": "A big American timber company logs a huge forest in Africa, sells the wood as tropical hardwood to several different countries, and the furniture contributes to the destruction of the forest and the process of global warming",
+      "C": "An Asian company buys and sells illegally logged timber",
+      "D": "A British furniture maker uses African mahogany without replanting"
+    },
+    "answer": "B",
+    "sourcePages": [3]
+  },
+  {
+    "id": "ch11_q019",
+    "question": "What does Jane say makes humans far more clever than even the cleverest chimp?",
+    "options": {
+      "A": "We have larger brains",
+      "B": "We can use tools more effectively",
+      "C": "We are far more clever because we have a spoken language and can tell stories about what happened in the past and plan for the future",
+      "D": "We can solve abstract mathematical problems"
+    },
+    "answer": "C",
+    "sourcePages": [3]
+  },
+  {
+    "id": "ch11_q020",
+    "question": "What is Jane's 'greatest hope' for the future?",
+    "options": {
+      "A": "That governments will finally cooperate on environmental issues",
+      "B": "That it lies in the fact that young people all around the world are not only aware of the problems but actually want to try to solve them",
+      "C": "That new technology will fix environmental damage",
+      "D": "That chimpanzees will be saved by international conservation efforts"
+    },
+    "answer": "B",
+    "sourcePages": [3]
+  },
+  {
+    "id": "ch11_q021",
+    "question": "What is the name of Jane's youth environmental program?",
+    "options": {
+      "A": "Young Conservationists",
+      "B": "Planet Savers",
+      "C": "Roots & Shoots",
+      "D": "Green Futures"
+    },
+    "answer": "C",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch11_q022",
+    "question": "Where and when did Roots & Shoots begin?",
+    "options": {
+      "A": "In London in 1988",
+      "B": "In Gombe in 1989",
+      "C": "In Dar es Salaam in 1991",
+      "D": "In New York in 1992"
+    },
+    "answer": "C",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch11_q023",
+    "question": "When did Roots & Shoots first spread to the United States and Europe?",
+    "options": {
+      "A": "1991",
+      "B": "1992",
+      "C": "1993",
+      "D": "1994"
+    },
+    "answer": "C",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch11_q024",
+    "question": "What do the words 'Roots' and 'Shoots' represent in the Roots & Shoots program?",
+    "options": {
+      "A": "Roots represent the past and shoots represent the future",
+      "B": "Roots move underground to make a firm foundation; shoots seem small and weak but can break open brick walls to reach the light — they can break through problems we have",
+      "C": "Roots represent community and shoots represent individual action",
+      "D": "Roots represent nature and shoots represent human action"
+    },
+    "answer": "B",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch11_q025",
+    "question": "In how many countries did Roots & Shoots clubs or groups exist at the time of writing?",
+    "options": {
+      "A": "More than five countries",
+      "B": "More than ten countries",
+      "C": "More than fifteen countries",
+      "D": "More than twenty countries"
+    },
+    "answer": "C",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch11_q026",
+    "question": "What does Jane call the 'Just-me-ism' attitude?",
+    "options": {
+      "A": "Being selfish and only thinking about yourself",
+      "B": "The attitude of 'it's just me, leaving one little light on, one little piece of litter, one little tap running' — saying that just me doing it won't matter",
+      "C": "Believing that individual actions cannot make a difference",
+      "D": "Only caring about issues that affect you personally"
+    },
+    "answer": "B",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch11_q027",
+    "question": "What is the powerful effect Jane describes when millions of people all say 'It's just me'?",
+    "options": {
+      "A": "Nothing changes because individual actions are too small",
+      "B": "Millions of lights burning, millions of gallons of water wasted, millions of pieces of litter — much of it harmful",
+      "C": "A small but meaningful reduction in waste",
+      "D": "A gradual shift in public awareness over decades"
+    },
+    "answer": "B",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch11_q028",
+    "question": "What is the name of the ex-champion kick-boxer mentioned in the chapter?",
+    "options": {
+      "A": "Gary Haun",
+      "B": "Blinky Rodriguez",
+      "C": "Rick Swope",
+      "D": "Marc Cusano"
+    },
+    "answer": "B",
+    "sourcePages": [5]
+  },
+  {
+    "id": "ch11_q029",
+    "question": "How did Blinky Rodriguez lose his sight?",
+    "options": {
+      "A": "In a car accident",
+      "B": "He was killed in a gang drive-by shooting in Los Angeles — actually he was shot and was one-hundred-percent blind",
+      "C": "From a disease",
+      "D": "From a boxing injury"
+    },
+    "answer": "B",
+    "sourcePages": [5]
+  },
+  {
+    "id": "ch11_q030",
+    "question": "What remarkable things does Blinky Rodriguez do despite being blind?",
+    "options": {
+      "A": "He teaches in a school for blind children",
+      "B": "He skydives, does cross-country skiing, plays golf, and jogs",
+      "C": "He runs marathons and swims competitively",
+      "D": "He climbs mountains and competes in triathlons"
+    },
+    "answer": "B",
+    "sourcePages": [5]
+  },
+  {
+    "id": "ch11_q031",
+    "question": "What does Blinky call his special technique that helps him 'see'?",
+    "options": {
+      "A": "Sound mapping",
+      "B": "Echolocation",
+      "C": "Blindisms",
+      "D": "Touch sensing"
+    },
+    "answer": "C",
+    "sourcePages": [5]
+  },
+  {
+    "id": "ch11_q032",
+    "question": "What did Blinky do before his son was killed in gang violence?",
+    "options": {
+      "A": "He was already working to stop gang violence",
+      "B": "He wanted revenge and went to the courtroom and saw the three young men who had been arrested for the killing",
+      "C": "He moved his family out of Los Angeles",
+      "D": "He started a school for at-risk youth"
+    },
+    "answer": "B",
+    "sourcePages": [5]
+  },
+  {
+    "id": "ch11_q033",
+    "question": "What did Blinky do after he went to the courtroom and saw the killers?",
+    "options": {
+      "A": "He testified against them in court",
+      "B": "He managed to stop wanting to kill his son's murderers and began talking to young people in his city about gang violence",
+      "C": "He confronted them personally",
+      "D": "He started a victims' support group"
+    },
+    "answer": "B",
+    "sourcePages": [5]
+  },
+  {
+    "id": "ch11_q034",
+    "question": "What achievement did Blinky Rodriguez accomplish with seventy-five gang leaders?",
+    "options": {
+      "A": "He got them to attend a rehabilitation program",
+      "B": "He persuaded seventy-five of them to sign a peace treaty, and the young people killed for no good reason went from seventy-five killings to only one murder in two years",
+      "C": "He got them jobs in the community",
+      "D": "He convinced them to testify against drug dealers"
+    },
+    "answer": "B",
+    "sourcePages": [5]
+  },
+  {
+    "id": "ch11_q035",
+    "question": "Who is Gary Haun?",
+    "options": {
+      "A": "A blind marathon runner",
+      "B": "A U.S. Marine who lost his sight flying a helicopter and performs extraordinarily good magic with cards for groups of kids",
+      "C": "A former soldier who became a teacher for disabled children",
+      "D": "A scientist who studies animal behavior despite being blind"
+    },
+    "answer": "B",
+    "sourcePages": [5]
+  },
+  {
+    "id": "ch11_q036",
+    "question": "What is TACARE?",
+    "options": {
+      "A": "A medical research program for chimpanzees",
+      "B": "A Tanzanian reforestation, conservation, and education program funded by the European Union",
+      "C": "A wildlife sanctuary near Gombe",
+      "D": "An international organization for chimp welfare"
+    },
+    "answer": "B",
+    "sourcePages": [7]
+  },
+  {
+    "id": "ch11_q037",
+    "question": "What does TACARE try to do for people near Gombe?",
+    "options": {
+      "A": "Train them as wildlife researchers",
+      "B": "Reforest the hills along the shores of Lake Tanganyika and help people live in better harmony with nature",
+      "C": "Provide education grants for university",
+      "D": "Supply food aid during drought"
+    },
+    "answer": "B",
+    "sourcePages": [7]
+  },
+  {
+    "id": "ch11_q038",
+    "question": "What does TACARE offer to help villagers grow?",
+    "options": {
+      "A": "Cash crops for export",
+      "B": "Their own trees in nurseries so they can replace trees that have been cut down",
+      "C": "Improved varieties of corn and wheat",
+      "D": "Medicinal plants for local health clinics"
+    },
+    "answer": "B",
+    "sourcePages": [7]
+  },
+  {
+    "id": "ch11_q039",
+    "question": "What does Jane describe seeing during her Gombe visit in Chapter 11 regarding the chimpanzees and forests?",
+    "options": {
+      "A": "The forests were almost completely gone",
+      "B": "Along the lake shore, the chimps who used to live in the forests there have gone; but the chimps of Gombe are safe as long as they have money to pay field staff",
+      "C": "New trees were growing and chimps were thriving",
+      "D": "Poachers had reduced the chimp population significantly"
+    },
+    "answer": "B",
+    "sourcePages": [7]
+  },
+  {
+    "id": "ch11_q040",
+    "question": "How does Jane describe the feeling of being in the Gombe forest?",
+    "options": {
+      "A": "Frightening because of dangerous animals",
+      "B": "It's a world of entwined branches, soft colors in shades of brown and green and yellow, and a sense of peace that she gets new strength from",
+      "C": "Lonely and isolated from civilization",
+      "D": "Overwhelming due to the thick undergrowth"
+    },
+    "answer": "B",
+    "sourcePages": [7]
+  },
+  {
+    "id": "ch11_q041",
+    "question": "What was exciting about the Mitumba community of chimps that Jane visited?",
+    "options": {
+      "A": "They had learned to use new tools",
+      "B": "For the first time in thirty-five years of research, the females gave birth to twins for the second time",
+      "C": "They had expanded their territory significantly",
+      "D": "A new alpha male had taken over the group"
+    },
+    "answer": "B",
+    "sourcePages": [8]
+  },
+  {
+    "id": "ch11_q042",
+    "question": "What is the name of the boss chimpanzee of the Mitumba community?",
+    "options": {
+      "A": "Old Man",
+      "B": "Greybeard",
+      "C": "Marc Cusano",
+      "D": "Frodo"
+    },
+    "answer": "C",
+    "sourcePages": [8]
+  },
+  {
+    "id": "ch11_q043",
+    "question": "What are the names of the twin chimpanzees born in the Mitumba community?",
+    "options": {
+      "A": "Roots and Shoots",
+      "B": "Rafiki and Rootsi",
+      "C": "Marc and Cusano",
+      "D": "Melissa and another"
+    },
+    "answer": "B",
+    "sourcePages": [8]
+  },
+  {
+    "id": "ch11_q044",
+    "question": "What does 'Rafiki' mean in Kiswahili?",
+    "options": {
+      "A": "Sister",
+      "B": "Friend",
+      "C": "Brave one",
+      "D": "Little one"
+    },
+    "answer": "B",
+    "sourcePages": [8]
+  },
+  {
+    "id": "ch11_q045",
+    "question": "What happened to the weak twin baby Melissa?",
+    "options": {
+      "A": "She was rejected by her mother",
+      "B": "She seemed to never get enough milk for two babies and died at the age of ten months",
+      "C": "She was adopted by another female",
+      "D": "She recovered slowly but survived"
+    },
+    "answer": "B",
+    "sourcePages": [8]
+  },
+  {
+    "id": "ch11_q046",
+    "question": "Where is the Kigoma refugee camp that Jane describes?",
+    "options": {
+      "A": "In Uganda",
+      "B": "In Tanzania, near Gombe",
+      "C": "In the Congo Republic",
+      "D": "In Rwanda"
+    },
+    "answer": "B",
+    "sourcePages": [9]
+  },
+  {
+    "id": "ch11_q047",
+    "question": "What is the story of Rick Swope about?",
+    "options": {
+      "A": "A zoo director who improved chimp living conditions",
+      "B": "A truck driver who, every year, takes three little girls to the zoo",
+      "C": "A keeper who saved a drowning chimpanzee named Jojo from a moat at a zoo",
+      "D": "A man who rescued chimps from illegal traders"
+    },
+    "answer": "C",
+    "sourcePages": [9]
+  },
+  {
+    "id": "ch11_q048",
+    "question": "What is the name of the chimpanzee that fell into the moat at the zoo?",
+    "options": {
+      "A": "Old Man",
+      "B": "Jojo",
+      "C": "Marc",
+      "D": "Spindle"
+    },
+    "answer": "B",
+    "sourcePages": [9]
+  },
+  {
+    "id": "ch11_q049",
+    "question": "Why couldn't Jojo escape from the moat on his own?",
+    "options": {
+      "A": "He was too badly injured",
+      "B": "Chimpanzees cannot escape because there was a moat and chimps couldn't escape — they can't swim",
+      "C": "The sides were too slippery to climb",
+      "D": "He was too frightened to move"
+    },
+    "answer": "B",
+    "sourcePages": [9]
+  },
+  {
+    "id": "ch11_q050",
+    "question": "How heavy was Jojo, and why was Rick saving him particularly dangerous?",
+    "options": {
+      "A": "Jojo weighed 100 pounds and the water was very deep",
+      "B": "Jojo weighed 130 pounds, and four large adult male chimps were charging and yelling down at him while Rick tried to pull him out",
+      "C": "Jojo weighed 150 pounds and was aggressive",
+      "D": "Jojo weighed 110 pounds and the current was strong"
+    },
+    "answer": "B",
+    "sourcePages": [9]
+  },
+  {
+    "id": "ch11_q051",
+    "question": "What happened when Jojo disappeared under the water twice?",
+    "options": {
+      "A": "The keeper called for reinforcements",
+      "B": "Rick jumped in the water, swam about in the murky heavy water, pulled Jojo out, and pushed him up onto his shoulder",
+      "C": "Zoo staff threw a rope into the moat",
+      "D": "A crowd of visitors helped pull Jojo out"
+    },
+    "answer": "B",
+    "sourcePages": [9]
+  },
+  {
+    "id": "ch11_q052",
+    "question": "What did the four adult male chimps do when Rick pushed Jojo onto the bank?",
+    "options": {
+      "A": "They immediately calmed down and groomed Jojo",
+      "B": "They stopped yelling and charged, but Rick stood there and the four males looked at Jojo vanishing into the water and then stopped and went back",
+      "C": "They attacked Rick viciously",
+      "D": "They fled to the other side of the enclosure"
+    },
+    "answer": "B",
+    "sourcePages": [10]
+  },
+  {
+    "id": "ch11_q053",
+    "question": "What did Rick say when the director asked why he did such a dangerous thing?",
+    "options": {
+      "A": "'I couldn't let the animal drown'",
+      "B": "'That was a very brave thing you did, Mr. Swope. You knew it was dangerous — everyone was telling you so. Whatever made you do it?'— he said he happened to look into Jojo's eyes",
+      "C": "'He was looking at me and I had to help'",
+      "D": "'I just didn't think, I acted on instinct'"
+    },
+    "answer": "C",
+    "sourcePages": [10]
+  },
+  {
+    "id": "ch11_q054",
+    "question": "What was the message Rick said he saw in Jojo's eyes?",
+    "options": {
+      "A": "'Save me please'",
+      "B": "'Won't anybody help me?'",
+      "C": "'I am suffering'",
+      "D": "'Thank you'"
+    },
+    "answer": "B",
+    "sourcePages": [10]
+  },
+  {
+    "id": "ch11_q055",
+    "question": "What did Jane say the message is that she has seen in the eyes of so many suffering chimpanzees?",
+    "options": {
+      "A": "The same look as Jojo's — a look that says 'I have to try to help'",
+      "B": "A look of despair and resignation",
+      "C": "A look of anger and fear",
+      "D": "A look of confusion and sadness"
+    },
+    "answer": "A",
+    "sourcePages": [11]
+  },
+  {
+    "id": "ch11_q056",
+    "question": "What is Jane's final message in the book to the reader?",
+    "options": {
+      "A": "Support conservation organizations with donations",
+      "B": "Once you listen to the message in your heart, you too will want to help — because if we all start listening and helping, together we can make the world a better place for all living things",
+      "C": "Study science to understand and protect nature",
+      "D": "Join a Roots & Shoots club in your community"
+    },
+    "answer": "B",
+    "sourcePages": [11]
+  },
+  {
+    "id": "ch11_q057",
+    "question": "What is the name given for Jane Goodall's institute address mentioned at the end of the book?",
+    "options": {
+      "A": "234 West 42nd Street, New York",
+      "B": "445 North Fairfax Drive, Suite 600, Arlington, VA",
+      "C": "100 Pennsylvania Avenue, Washington DC",
+      "D": "12 Gombe Road, Dar es Salaam"
+    },
+    "answer": "B",
+    "sourcePages": [11]
+  },
+  {
+    "id": "ch11_q058",
+    "question": "According to the author biography at the end, where was Jane Goodall born and when?",
+    "options": {
+      "A": "In Cambridge on March 3, 1934",
+      "B": "In London on April 3, 1934",
+      "C": "In Bournemouth on April 3, 1934",
+      "D": "In London on April 3, 1936"
+    },
+    "answer": "B",
+    "sourcePages": [11]
+  },
+  {
+    "id": "ch11_q059",
+    "question": "Where did Jane Goodall grow up?",
+    "options": {
+      "A": "Cambridge, England",
+      "B": "London, England",
+      "C": "Bournemouth, on the southern coast of England",
+      "D": "Dar es Salaam, Tanzania"
+    },
+    "answer": "C",
+    "sourcePages": [11]
+  },
+  {
+    "id": "ch11_q060",
+    "question": "What famous institution gave Jane Goodall her doctorate in ethology?",
+    "options": {
+      "A": "Oxford University",
+      "B": "Cambridge University",
+      "C": "London University",
+      "D": "Stanford University"
+    },
+    "answer": "B",
+    "sourcePages": [11]
+  },
+  {
+    "id": "ch11_q061",
+    "question": "What prestigious award did Jane Goodall receive from the National Geographic Society?",
+    "options": {
+      "A": "The Explorers Medal",
+      "B": "The Conservation Award",
+      "C": "The Hubbard Award",
+      "D": "The Wildlife Prize"
+    },
+    "answer": "C",
+    "sourcePages": [11]
+  },
+  {
+    "id": "ch11_q062",
+    "question": "What honor did Queen Elizabeth II bestow on Jane Goodall?",
+    "options": {
+      "A": "She was made a Dame",
+      "B": "She was named Commander of the British Empire",
+      "C": "She received an OBE",
+      "D": "She was awarded the Royal Medal"
+    },
+    "answer": "B",
+    "sourcePages": [11]
+  },
+  {
+    "id": "ch11_q063",
+    "question": "What is the name of the book by Jane Goodall co-authored with Philip Berman?",
+    "options": {
+      "A": "In the Shadow of Man",
+      "B": "The Chimpanzees of Gombe",
+      "C": "Reason For Hope: A Spiritual Journey",
+      "D": "Through a Window"
+    },
+    "answer": "C",
+    "sourcePages": [11]
+  },
+  {
+    "id": "ch11_q064",
+    "question": "What does Jane say about the Roots & Shoots Wildlife Awareness Week activity at Gombe?",
+    "options": {
+      "A": "It was held annually for ten years",
+      "B": "During the week there were two days especially for groups of Roots & Shoots, with more than three thousand schoolchildren visiting, and the walls of the exhibition hall were covered with paintings and drawings with environmental and wildlife messages",
+      "C": "It attracted international visitors from twenty countries",
+      "D": "It was primarily focused on tree planting activities"
+    },
+    "answer": "B",
+    "sourcePages": [6]
+  },
+  {
+    "id": "ch11_q065",
+    "question": "What does Jane say she does during her time at Gombe that she loves most?",
+    "options": {
+      "A": "Conducting formal research observations",
+      "B": "Being with wild, free chimpanzees in the forest",
+      "C": "Meeting with local communities",
+      "D": "Training new field researchers"
+    },
+    "answer": "B",
+    "sourcePages": [6]
+  }
+]

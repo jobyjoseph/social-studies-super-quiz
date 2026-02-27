@@ -1,0 +1,710 @@
+[
+  {
+    "id": "ch10_q001",
+    "question": "How many countries did chimpanzees originally live in across Africa?",
+    "options": {
+      "A": "Fifteen countries",
+      "B": "Twenty countries",
+      "C": "Twenty-five countries",
+      "D": "Thirty countries"
+    },
+    "answer": "C",
+    "sourcePages": [1]
+  },
+  {
+    "id": "ch10_q002",
+    "question": "In how many countries do chimpanzees still exist today?",
+    "options": {
+      "A": "Two or three",
+      "B": "Four or five",
+      "C": "Six or seven",
+      "D": "Eight or nine"
+    },
+    "answer": "B",
+    "sourcePages": [1]
+  },
+  {
+    "id": "ch10_q003",
+    "question": "Where are the last of the great African rain forests that still have large numbers of chimpanzees found?",
+    "options": {
+      "A": "Nigeria and Ghana",
+      "B": "Kenya and Tanzania",
+      "C": "Zaire, Cameroon, and Gabon",
+      "D": "Uganda and Rwanda"
+    },
+    "answer": "C",
+    "sourcePages": [1]
+  },
+  {
+    "id": "ch10_q004",
+    "question": "Why are African forests being cut down according to the chapter?",
+    "options": {
+      "A": "To build cities and highways",
+      "B": "Because rich men can get richer by selling the timber, and people living there need wood for cooking or building, or land to graze cattle and goats",
+      "C": "To create farmland for export crops",
+      "D": "Because of government-sponsored development projects"
+    },
+    "answer": "B",
+    "sourcePages": [1]
+  },
+  {
+    "id": "ch10_q005",
+    "question": "Why are chimpanzees being hunted in countries where chimp flesh is not eaten?",
+    "options": {
+      "A": "For their fur",
+      "B": "Because they raid crops",
+      "C": "Because mothers are shot so their babies can be stolen and sold",
+      "D": "Because they are considered pests"
+    },
+    "answer": "C",
+    "sourcePages": [1]
+  },
+  {
+    "id": "ch10_q006",
+    "question": "What is the maximum estimated number of chimpanzees left in the wild?",
+    "options": {
+      "A": "100,000",
+      "B": "150,000",
+      "C": "200,000",
+      "D": "250,000"
+    },
+    "answer": "D",
+    "sourcePages": [1]
+  },
+  {
+    "id": "ch10_q007",
+    "question": "What does Jane say is the problem with chimpanzee populations living in small groups due to deforestation?",
+    "options": {
+      "A": "They cannot find enough food",
+      "B": "They become too aggressive toward humans",
+      "C": "They start inbreeding, making the group gets weak and may get sick from all kinds of diseases, taking only two or three bad epidemics before the group is gone",
+      "D": "They lose their natural behaviors"
+    },
+    "answer": "C",
+    "sourcePages": [1]
+  },
+  {
+    "id": "ch10_q008",
+    "question": "About how long ago did Jane begin visiting African countries to see how chimpanzees were doing?",
+    "options": {
+      "A": "About five years ago",
+      "B": "About ten years ago",
+      "C": "About fifteen years ago",
+      "D": "About twenty years ago"
+    },
+    "answer": "B",
+    "sourcePages": [1]
+  },
+  {
+    "id": "ch10_q009",
+    "question": "What happens to the soil when you cut down a tropical forest?",
+    "options": {
+      "A": "It becomes more fertile over time",
+      "B": "It is rich and fertile for a few years but then the nutrients are gone, crops don't grow well, the earth gets washed away by heavy rain, and it becomes a desert",
+      "C": "It produces crops for about twenty years",
+      "D": "It naturally regenerates into grassland"
+    },
+    "answer": "B",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch10_q010",
+    "question": "What happens to rivers and lakes when forests are cut down?",
+    "options": {
+      "A": "They grow larger from increased rainfall",
+      "B": "They dry up completely",
+      "C": "They get clogged with the soil washed down by the rain, and fish may die",
+      "D": "They become more polluted from farming runoff"
+    },
+    "answer": "C",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch10_q011",
+    "question": "Why don't local people stop cutting down the forests if they know it will make a desert?",
+    "options": {
+      "A": "They don't believe scientists",
+      "B": "They are paid by foreign companies",
+      "C": "They are very poor and can't buy their food or feed their cattle, so they have nowhere else to go",
+      "D": "Their governments force them to clear land"
+    },
+    "answer": "C",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch10_q012",
+    "question": "Who does Jane say often steals money from poor people instead of helping them with forest conservation?",
+    "options": {
+      "A": "Foreign scientists",
+      "B": "International conservation organizations",
+      "C": "Politicians",
+      "D": "Timber company executives"
+    },
+    "answer": "C",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch10_q013",
+    "question": "What does Jane hope will happen when wealthy developed countries stop buying tropical rain forest timber?",
+    "options": {
+      "A": "Prices will fall and forests will regrow naturally",
+      "B": "South American governments could make more money from tourism than from selling timber, so the future would be much brighter",
+      "C": "Local people will be forced to find better farming techniques",
+      "D": "International aid will replace the lost income"
+    },
+    "answer": "B",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch10_q014",
+    "question": "In West and Central Africa, what did hunters traditionally do with the animals they killed for 'bushmeat'?",
+    "options": {
+      "A": "Sold them to foreign markets",
+      "B": "Killed only what they needed to feed their own family",
+      "C": "Traded them with neighboring villages",
+      "D": "Stored them to last through the dry season"
+    },
+    "answer": "B",
+    "sourcePages": [3]
+  },
+  {
+    "id": "ch10_q015",
+    "question": "What has changed about the bushmeat trade today compared to old days?",
+    "options": {
+      "A": "Hunters now use more modern weapons",
+      "B": "Foreign hunters have moved into the area",
+      "C": "Now hunters kill as many animals as they can, dry or smoke the meat, and send it on trucks to towns to sell",
+      "D": "The animals have learned to avoid hunters"
+    },
+    "answer": "C",
+    "sourcePages": [3]
+  },
+  {
+    "id": "ch10_q016",
+    "question": "Why is it illegal to hunt chimpanzees?",
+    "options": {
+      "A": "Because they are culturally important to local people",
+      "B": "Because they are an endangered species",
+      "C": "Because they are too intelligent",
+      "D": "Because they look too similar to humans"
+    },
+    "answer": "B",
+    "sourcePages": [3]
+  },
+  {
+    "id": "ch10_q017",
+    "question": "What is 'the only hope' for wild animal populations disappearing due to bushmeat hunting according to Jane?",
+    "options": {
+      "A": "International hunting bans",
+      "B": "Relocating animals to national parks",
+      "C": "That programs for breeding domestic animals can be introduced so remaining wildlife will have a chance",
+      "D": "Stricter law enforcement"
+    },
+    "answer": "C",
+    "sourcePages": [3]
+  },
+  {
+    "id": "ch10_q018",
+    "question": "What did Jane see in the tourist market of a Central African town that shocked her?",
+    "options": {
+      "A": "Chimpanzee skins being sold",
+      "B": "A baby chimp curled up in a tiny wire cage, with a cord tied around his waist, attached to the top",
+      "C": "Dead chimpanzees being sold as food",
+      "D": "A caged chimpanzee being mistreated by tourists"
+    },
+    "answer": "B",
+    "sourcePages": [3]
+  },
+  {
+    "id": "ch10_q017b",
+    "question": "What did Jane do when she found the sick baby chimpanzee in the market?",
+    "options": {
+      "A": "She called the police immediately",
+      "B": "She photographed it for evidence",
+      "C": "She made the tiny panting gesture chimps use to greet each other, reached out to touch its face, and then called on the American ambassador to help",
+      "D": "She bought it immediately to save it"
+    },
+    "answer": "C",
+    "sourcePages": [3]
+  },
+  {
+    "id": "ch10_q019",
+    "question": "What happened when Jane went to the minister for the environment to help rescue the chimp from the market?",
+    "options": {
+      "A": "The minister confiscated the chimp and released it",
+      "B": "The minister agreed to help; a policeman came back with Jane, confiscated the infant, cut the rope, but the law was never enforced",
+      "C": "The minister refused to get involved",
+      "D": "The minister arrested the seller"
+    },
+    "answer": "B",
+    "sourcePages": [3, 4]
+  },
+  {
+    "id": "ch10_q020",
+    "question": "Who is Graziella Cotman?",
+    "options": {
+      "A": "A Tanzanian wildlife ranger",
+      "B": "A most wonderful woman who agreed to nurse the confiscated infant chimps back to health",
+      "C": "A government minister for the environment",
+      "D": "A Congolese chimpanzee researcher"
+    },
+    "answer": "B",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch10_q021",
+    "question": "What is the name of the chimpanzee sanctuary that Graziella Cotman runs?",
+    "options": {
+      "A": "The Gombe Sanctuary",
+      "B": "The Congo Chimp Reserve",
+      "C": "The Tchimpounga Sanctuary",
+      "D": "The Central African Chimp Refuge"
+    },
+    "answer": "C",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch10_q022",
+    "question": "Where is the Tchimpounga Sanctuary located?",
+    "options": {
+      "A": "Tanzania",
+      "B": "Uganda",
+      "C": "The Congo Republic in Central Africa",
+      "D": "Cameroon"
+    },
+    "answer": "C",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch10_q023",
+    "question": "How many orphan chimpanzees does Graziella care for at the Tchimpounga Sanctuary?",
+    "options": {
+      "A": "Twenty-four",
+      "B": "Thirty-six",
+      "C": "Forty-two",
+      "D": "Forty-eight"
+    },
+    "answer": "D",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch10_q024",
+    "question": "What oil company helped build the Tchimpounga Sanctuary?",
+    "options": {
+      "A": "Shell",
+      "B": "BP",
+      "C": "Conoco",
+      "D": "Exxon"
+    },
+    "answer": "C",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch10_q025",
+    "question": "What is the electric fence around the Tchimpounga Sanctuary named?",
+    "options": {
+      "A": "The Gombe Fence",
+      "B": "The Tchim fence",
+      "C": "The Tchimpounga wall",
+      "D": "The Conoco barrier"
+    },
+    "answer": "B",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch10_q026",
+    "question": "What is one key thing the Tchimpounga keepers teach the chimps in their care?",
+    "options": {
+      "A": "How to use tools",
+      "B": "How to communicate with humans",
+      "C": "How to live in the forest, including teaching mothers to teach them how to climb small safe trees",
+      "D": "How to build nests"
+    },
+    "answer": "C",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch10_q027",
+    "question": "Why can't the Tchimpounga chimps ever be fully set free?",
+    "options": {
+      "A": "They have forgotten how to find food",
+      "B": "They are too old to learn wild behaviors",
+      "C": "Wild chimps would probably kill them, and they have no fear of people so they would wander into villages where they could be dangerous",
+      "D": "The surrounding area is too populated with farms"
+    },
+    "answer": "C",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch10_q028",
+    "question": "How many times a day do the young chimps at Tchimpounga need to be fed?",
+    "options": {
+      "A": "Once a day",
+      "B": "Twice a day",
+      "C": "Three times a day",
+      "D": "Four times a day"
+    },
+    "answer": "C",
+    "sourcePages": [5]
+  },
+  {
+    "id": "ch10_q029",
+    "question": "What do the Congolese staff feed the young chimps at the Tchimpounga Sanctuary in the mornings?",
+    "options": {
+      "A": "Bananas and papaya",
+      "B": "Mugs of milk or mugs of sticky rice",
+      "C": "Cooked vegetables",
+      "D": "Formula milk mixed with fruits"
+    },
+    "answer": "B",
+    "sourcePages": [5]
+  },
+  {
+    "id": "ch10_q030",
+    "question": "What is the hope for the Tchimpounga Sanctuary in terms of its relationship with the surrounding wild area?",
+    "options": {
+      "A": "To expand the sanctuary into a zoo",
+      "B": "The government has agreed it can become a preserved area, with wild chimps there, and the sanctuary employing local staff and paying for wild fruits from villages",
+      "C": "To relocate the chimps to a larger national park",
+      "D": "To partner with international zoos"
+    },
+    "answer": "B",
+    "sourcePages": [5]
+  },
+  {
+    "id": "ch10_q031",
+    "question": "What is the name of the interesting chimp described at the Tchimpounga Sanctuary who was bought by a Congolese man?",
+    "options": {
+      "A": "Little Jay",
+      "B": "Henri",
+      "C": "Rickie",
+      "D": "Old Man"
+    },
+    "answer": "C",
+    "sourcePages": [5]
+  },
+  {
+    "id": "ch10_q032",
+    "question": "How old was Rickie when she came to the Tchimpounga Sanctuary?",
+    "options": {
+      "A": "About one year old",
+      "B": "About two years old",
+      "C": "About three years old",
+      "D": "About four years old"
+    },
+    "answer": "B",
+    "sourcePages": [5]
+  },
+  {
+    "id": "ch10_q033",
+    "question": "What was the name of Rickie's caretaker at the Tchimpounga Sanctuary who she adopted?",
+    "options": {
+      "A": "Graziella",
+      "B": "Henri",
+      "C": "Marc",
+      "D": "Conoco"
+    },
+    "answer": "B",
+    "sourcePages": [5]
+  },
+  {
+    "id": "ch10_q034",
+    "question": "What did Rickie do when Henri went scrounging in the dustbins of Brazzaville?",
+    "options": {
+      "A": "She stayed at the sanctuary",
+      "B": "She went along riding on his dustbins",
+      "C": "She followed him and got into trouble",
+      "D": "She waited for him at the gate"
+    },
+    "answer": "B",
+    "sourcePages": [5]
+  },
+  {
+    "id": "ch10_q035",
+    "question": "Between what ages do chimps typically go from being manageable pets to being dangerous?",
+    "options": {
+      "A": "Between three and five years old",
+      "B": "Between four and six years old",
+      "C": "Between five and seven years old",
+      "D": "Between six and eight years old"
+    },
+    "answer": "C",
+    "sourcePages": [5]
+  },
+  {
+    "id": "ch10_q036",
+    "question": "What happens to most chimps that were kept as pets when they get too big for their owners?",
+    "options": {
+      "A": "They are released into the forest",
+      "B": "They end up in medical research laboratories, which is just not safe",
+      "C": "They are sent to zoos in Africa",
+      "D": "They are euthanized"
+    },
+    "answer": "B",
+    "sourcePages": [6]
+  },
+  {
+    "id": "ch10_q037",
+    "question": "Why are ex-circus and ex-pet chimpanzee bodies particularly valuable to research laboratories?",
+    "options": {
+      "A": "Because they are already trained to follow instructions",
+      "B": "Because their bodies are so like human bodies and because chimpanzee bodies are being used to find cures or vaccines for diseases by scientists",
+      "C": "Because they are healthier than wild-born chimps",
+      "D": "Because they are larger than average chimpanzees"
+    },
+    "answer": "B",
+    "sourcePages": [6]
+  },
+  {
+    "id": "ch10_q038",
+    "question": "What does Jane say is 'almost always' involved when chimps are trained for circuses?",
+    "options": {
+      "A": "Positive reinforcement with food rewards",
+      "B": "Very cruel training involving metal bars and beating",
+      "C": "Separation from their mothers at a young age",
+      "D": "Long periods of isolation in small cages"
+    },
+    "answer": "B",
+    "sourcePages": [6]
+  },
+  {
+    "id": "ch10_q039",
+    "question": "What is particularly cruel about how chimps are used in advertising?",
+    "options": {
+      "A": "They are kept in cages on set",
+      "B": "They are dressed in unsuitable clothes, day after day, night after night",
+      "C": "They are separated from their family groups",
+      "D": "They are transported long distances between shoots"
+    },
+    "answer": "B",
+    "sourcePages": [6]
+  },
+  {
+    "id": "ch10_q040",
+    "question": "What are chimps in our sanctuaries that are captured in Zaire called?",
+    "options": {
+      "A": "Rescued chimps",
+      "B": "Orphan chimps",
+      "C": "Refugees",
+      "D": "Lucky ones"
+    },
+    "answer": "B",
+    "sourcePages": [6]
+  },
+  {
+    "id": "ch10_q041",
+    "question": "Why is it almost impossible for officials in the country of Zaire to enforce wildlife laws?",
+    "options": {
+      "A": "Because there are not enough rangers",
+      "B": "Because the dealers bribe the officials",
+      "C": "Because of political and economic problems that make it almost impossible for officials to enforce any of the wildlife laws and regulations",
+      "D": "Because the country is too large to monitor"
+    },
+    "answer": "C",
+    "sourcePages": [6]
+  },
+  {
+    "id": "ch10_q042",
+    "question": "How do dealers smuggle chimpanzees out of most African countries?",
+    "options": {
+      "A": "By hiding them in large cargo containers",
+      "B": "By bribing airport officials",
+      "C": "By exporting them in tiny boxes with misleading labels",
+      "D": "By using private boats"
+    },
+    "answer": "C",
+    "sourcePages": [6]
+  },
+  {
+    "id": "ch10_q043",
+    "question": "What were the worst conditions Jane saw when she visited her first research lab?",
+    "options": {
+      "A": "Chimps kept in dark rooms",
+      "B": "Little chimps in tiny, tiny steel box cages that looked like microwave ovens — one chimp was infecting another through the bars",
+      "C": "Chimps being subjected to painful experiments",
+      "D": "Chimps being kept without any water"
+    },
+    "answer": "B",
+    "sourcePages": [7]
+  },
+  {
+    "id": "ch10_q044",
+    "question": "What did Jane do to try to improve conditions for chimps in the research labs she visited?",
+    "options": {
+      "A": "She organized public protests",
+      "B": "She talked to the director, showed slides and movies of chimpanzees' life in the wild, and talked about conditions for chimps before — and he listened",
+      "C": "She threatened legal action",
+      "D": "She wrote letters to the government"
+    },
+    "answer": "B",
+    "sourcePages": [7]
+  },
+  {
+    "id": "ch10_q045",
+    "question": "What did the lab director do after Jane's lectures about chimpanzee conditions?",
+    "options": {
+      "A": "He closed the laboratory",
+      "B": "He released all the chimps",
+      "C": "He realized he was not treating the animals well, made the cages much bigger, gave the little chimps toys to play with, and began keeping them in pairs",
+      "D": "He reduced the number of chimps being used"
+    },
+    "answer": "C",
+    "sourcePages": [7]
+  },
+  {
+    "id": "ch10_q046",
+    "question": "What does Jane say about chimp lab conditions today compared to when she first started visiting?",
+    "options": {
+      "A": "They have gotten much worse",
+      "B": "They have stayed about the same",
+      "C": "Things are getting better, but too slowly",
+      "D": "Labs have completely stopped using chimpanzees"
+    },
+    "answer": "C",
+    "sourcePages": [7]
+  },
+  {
+    "id": "ch10_q047",
+    "question": "Why does Jane say it is desperately urgent for scientists to find other ways to test drugs besides using chimpanzees?",
+    "options": {
+      "A": "Because chimpanzees are becoming too expensive to maintain",
+      "B": "Because scientists may not need to use animals for testing drugs if they find other ways, as the animals being used are so clever at finding other ways of learning",
+      "C": "Because results from chimp testing don't apply to humans",
+      "D": "Because international laws are becoming stricter"
+    },
+    "answer": "B",
+    "sourcePages": [7]
+  },
+  {
+    "id": "ch10_q048",
+    "question": "What does Jane say is the reason chimps are particularly valuable for medical research?",
+    "options": {
+      "A": "They are easy to keep in captivity",
+      "B": "They reproduce quickly",
+      "C": "Their bodies are so like human bodies that they can contract human diseases",
+      "D": "They respond well to training"
+    },
+    "answer": "C",
+    "sourcePages": [6, 7]
+  },
+  {
+    "id": "ch10_q049",
+    "question": "What is the name Jane calls the chimp she saw in the tourist market in the Central African town?",
+    "options": {
+      "A": "Graziella",
+      "B": "Little Jay",
+      "C": "Conoco",
+      "D": "Henri"
+    },
+    "answer": "B",
+    "sourcePages": [3]
+  },
+  {
+    "id": "ch10_q050",
+    "question": "What does Jane say happens when chimps are put into tiny cages in labs with nothing soft to sit on and no one to comfort and love them?",
+    "options": {
+      "A": "They become passive and easy to manage",
+      "B": "They become very aggressive",
+      "C": "They often go crazy, doing things like a human being would when they are hurt",
+      "D": "They stop eating and become sick"
+    },
+    "answer": "C",
+    "sourcePages": [7]
+  },
+  {
+    "id": "ch10_q051",
+    "question": "What does Jane say is the best way to try to save the wild animals that remain at the Tchimpounga Sanctuary?",
+    "options": {
+      "A": "Build taller fences to keep them safe",
+      "B": "Drive tourists around the preserve and bring more money into the district",
+      "C": "Create a fully fenced national park",
+      "D": "Train more Congolese wildlife officers"
+    },
+    "answer": "B",
+    "sourcePages": [5]
+  },
+  {
+    "id": "ch10_q052",
+    "question": "What is the sad life history pattern that Jane describes for the forty-eight orphan chimpanzees?",
+    "options": {
+      "A": "They were born in captivity and never knew their mothers",
+      "B": "They were all potentially dangerous, handed over when the chimp got too big, having been bought as pets — all are named and have their own personalities",
+      "C": "They were found injured in the wild",
+      "D": "They were confiscated from illegal traders at airports"
+    },
+    "answer": "B",
+    "sourcePages": [5]
+  },
+  {
+    "id": "ch10_q053",
+    "question": "What does Jane say is the three main groups the Tchimpounga sanctuary chimps are divided into?",
+    "options": {
+      "A": "Infants, juveniles, and adults",
+      "B": "Males, females, and mixed groups",
+      "C": "The biggest group in the sanctuary, a smaller group in a small forest patch, and the youngest group with baby keepers feeding from baby bottles and learning to climb small trees",
+      "D": "Wild-born, pet-raised, and circus chimps"
+    },
+    "answer": "C",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch10_q054",
+    "question": "What is Jane's overall hope for the future of chimpanzees expressed at the end of Chapter 10?",
+    "options": {
+      "A": "That all chimps will eventually be released into the wild",
+      "B": "That the day will come when wealthy developed countries stop buying tropical rain forest timber and African and Asian forests are preserved for tourism",
+      "C": "That genetic engineering will save the species",
+      "D": "That new international laws will stop the bushmeat trade"
+    },
+    "answer": "B",
+    "sourcePages": [2]
+  },
+  {
+    "id": "ch10_q055",
+    "question": "What does Jane say about the Gombe small population of chimps, which numbers about 150?",
+    "options": {
+      "A": "It is a thriving population that is growing",
+      "B": "It is a scary situation because small populations often cannot survive for very long",
+      "C": "It is protected and safe from threats",
+      "D": "It is the largest remaining chimp community in East Africa"
+    },
+    "answer": "B",
+    "sourcePages": [1]
+  },
+  {
+    "id": "ch10_q056",
+    "question": "Who did Jane also meet in the Congo Republic who was also looking after chimpanzee orphans?",
+    "options": {
+      "A": "Henri",
+      "B": "Graziella",
+      "C": "She also met another sanctuary keeper who was working in Uganda and Burundi",
+      "D": "She met the American ambassador"
+    },
+    "answer": "C",
+    "sourcePages": [6]
+  },
+  {
+    "id": "ch10_q057",
+    "question": "What does Jane say the keepers at Tchimpounga do when new chimps arrive that are frightened?",
+    "options": {
+      "A": "They place them in isolation until they calm down",
+      "B": "They introduce them to the worst of their fear and, once they are reasonably healthy, they are introduced to some of the other youngsters",
+      "C": "They immediately place them with older chimps for comfort",
+      "D": "They keep them in pairs with a human keeper constantly"
+    },
+    "answer": "B",
+    "sourcePages": [4]
+  },
+  {
+    "id": "ch10_q058",
+    "question": "What does Jane say about the relationship between conservation and local communities around Tchimpounga?",
+    "options": {
+      "A": "Local people are hostile to the sanctuary",
+      "B": "The sanctuary has no interaction with local people",
+      "C": "The sanctuary employs staff from local villages, pays for wild fruits to be collected, renovates their schoolhouse, and sets up a little clinic — so local people will help them",
+      "D": "Local people are forbidden from entering the preserve"
+    },
+    "answer": "C",
+    "sourcePages": [5]
+  }
+]
