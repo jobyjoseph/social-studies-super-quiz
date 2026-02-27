@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import Link from "next/link";
 import questionsData from "@/data/chapter-1.json";
 
@@ -22,6 +22,10 @@ export default function Chapter1Quiz() {
   const [userAnswers, setUserAnswers] = useState<{ [key: string]: string }>({});
   const [submitted, setSubmitted] = useState(false);
   const [score, setScore] = useState(0);
+
+  useEffect(() => {
+    document.title = "Chapter 1 Quiz - Social Studies Super Quiz";
+  }, []);
 
   const handleAnswerChange = (questionId: string, answerKey: string) => {
     if (!submitted) {

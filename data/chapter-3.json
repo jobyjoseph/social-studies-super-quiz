@@ -1,0 +1,1402 @@
+[
+  {
+    "id": "ch3_q001",
+    "question": "What was the first thing Jane did when she left school?",
+    "options": {
+      "A": "She spent four months with a family in Germany",
+      "B": "She went to work at a film studio",
+      "C": "She enrolled at Oxford University",
+      "D": "She moved to Kenya immediately"
+    },
+    "answer": "A",
+    "sourcePages": [
+      1
+    ]
+  },
+  {
+    "id": "ch3_q002",
+    "question": "How long did Jane spend with a family in Germany?",
+    "options": {
+      "A": "Two years",
+      "B": "One year",
+      "C": "Four weeks",
+      "D": "Four months"
+    },
+    "answer": "D",
+    "sourcePages": [
+      1
+    ]
+  },
+  {
+    "id": "ch3_q003",
+    "question": "Why did Jane\u2019s mother feel Jane should visit Germany after the war?",
+    "options": {
+      "A": "To visit famous museums",
+      "B": "To audition for a theatre role",
+      "C": "To visit a former enemy country and understand its people",
+      "D": "To learn to ride German horses"
+    },
+    "answer": "C",
+    "sourcePages": [
+      1
+    ]
+  },
+  {
+    "id": "ch3_q004",
+    "question": "What did Jane\u2019s mother want her to realize about Germans?",
+    "options": {
+      "A": "Only soldiers lived in Germany",
+      "B": "There were ordinary Germans who did not like Hitler",
+      "C": "All Germans supported Hitler",
+      "D": "Germany was untouched by the war"
+    },
+    "answer": "B",
+    "sourcePages": [
+      1
+    ]
+  },
+  {
+    "id": "ch3_q005",
+    "question": "How did Jane describe the part of Germany she visited?",
+    "options": {
+      "A": "Bleak, flat, and dreary",
+      "B": "Mountainous and green",
+      "C": "Crowded and noisy",
+      "D": "Warm, tropical, and sunny"
+    },
+    "answer": "A",
+    "sourcePages": [
+      1
+    ]
+  },
+  {
+    "id": "ch3_q006",
+    "question": "With whom did Jane especially remember visiting neighboring farms in Germany?",
+    "options": {
+      "A": "Olly",
+      "B": "Judy",
+      "C": "Helga",
+      "D": "Clo"
+    },
+    "answer": "C",
+    "sourcePages": [
+      1
+    ]
+  },
+  {
+    "id": "ch3_q007",
+    "question": "What food does Jane specifically remember eating in farmhouse kitchens in Germany?",
+    "options": {
+      "A": "Spicy curry",
+      "B": "Thick, dark bread",
+      "C": "Sweet cakes",
+      "D": "Fish and chips"
+    },
+    "answer": "B",
+    "sourcePages": [
+      1
+    ]
+  },
+  {
+    "id": "ch3_q008",
+    "question": "What did Jane learn to wear while in Germany?",
+    "options": {
+      "A": "Boots",
+      "B": "Slippers",
+      "C": "Sandals",
+      "D": "Clogs"
+    },
+    "answer": "D",
+    "sourcePages": [
+      1
+    ]
+  },
+  {
+    "id": "ch3_q009",
+    "question": "What did Jane see during early morning walks in frosty German fields?",
+    "options": {
+      "A": "Hares bounding away",
+      "B": "Dolphins swimming",
+      "C": "Lions hunting",
+      "D": "Eagles nesting"
+    },
+    "answer": "A",
+    "sourcePages": [
+      1
+    ]
+  },
+  {
+    "id": "ch3_q010",
+    "question": "Why didn\u2019t Jane learn much German during her stay?",
+    "options": {
+      "A": "German was forbidden",
+      "B": "She only stayed one day",
+      "C": "She refused to study",
+      "D": "The family rarely spoke German to her because they wanted to learn English"
+    },
+    "answer": "D",
+    "sourcePages": [
+      1
+    ]
+  },
+  {
+    "id": "ch3_q011",
+    "question": "How does Jane describe her skill with languages?",
+    "options": {
+      "A": "Perfect\u2014she was fluent in German",
+      "B": "Bad\u2014she only picked up a smattering",
+      "C": "She never tried to learn any language",
+      "D": "Excellent\u2014she learned quickly"
+    },
+    "answer": "B",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch3_q012",
+    "question": "Which German city did Jane visit that she never forgot?",
+    "options": {
+      "A": "Hamburg",
+      "B": "Cologne",
+      "C": "Munich",
+      "D": "Berlin"
+    },
+    "answer": "B",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch3_q013",
+    "question": "During the war, Cologne had been heavily bombed by whom?",
+    "options": {
+      "A": "Earthquakes",
+      "B": "Allied forces",
+      "C": "Local police",
+      "D": "Wildfires"
+    },
+    "answer": "B",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch3_q014",
+    "question": "What could Jane still see rising above the rubble of Cologne?",
+    "options": {
+      "A": "The spire of Cologne Cathedral",
+      "B": "A mountain peak",
+      "C": "A radio mast",
+      "D": "A castle tower"
+    },
+    "answer": "A",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch3_q015",
+    "question": "How was the spire of Cologne Cathedral described compared with the surrounding buildings?",
+    "options": {
+      "A": "It was badly cracked",
+      "B": "It was completely destroyed",
+      "C": "It had been moved to a museum",
+      "D": "It rose quite undamaged"
+    },
+    "answer": "D",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch3_q016",
+    "question": "What did the spire of Cologne Cathedral feel like to Jane?",
+    "options": {
+      "A": "A clue that she should become an architect",
+      "B": "A warning to leave the city",
+      "C": "A sign that cities should be rebuilt taller",
+      "D": "A message from God that goodness will win"
+    },
+    "answer": "D",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch3_q017",
+    "question": "In Jane\u2019s view, what ultimately wins even when things seem bad?",
+    "options": {
+      "A": "Luck",
+      "B": "Money",
+      "C": "Goodness",
+      "D": "Strength"
+    },
+    "answer": "C",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch3_q018",
+    "question": "Jane says the Cologne Cathedral spire meant more to her than what?",
+    "options": {
+      "A": "All the sermons she had listened to",
+      "B": "All the books she had read",
+      "C": "All her school prizes",
+      "D": "All the movies she had watched"
+    },
+    "answer": "A",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch3_q019",
+    "question": "After returning from Germany, what did Jane do in London?",
+    "options": {
+      "A": "Opened a clinic",
+      "B": "Went to secretarial school",
+      "C": "Joined the army",
+      "D": "Started university"
+    },
+    "answer": "B",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch3_q020",
+    "question": "What did Jane\u2019s mother say secretaries could do?",
+    "options": {
+      "A": "Get jobs anywhere in the world",
+      "B": "Become doctors without training",
+      "C": "Fly airplanes",
+      "D": "Train chimpanzees"
+    },
+    "answer": "A",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch3_q021",
+    "question": "Which skill did Jane learn at secretarial school?",
+    "options": {
+      "A": "Animal tracking",
+      "B": "Sailing",
+      "C": "Carpentry",
+      "D": "Typing"
+    },
+    "answer": "D",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch3_q022",
+    "question": "Which additional skill did Jane learn at secretarial school besides typing?",
+    "options": {
+      "A": "Shorthand",
+      "B": "Mountain climbing",
+      "C": "Film directing",
+      "D": "Horse training"
+    },
+    "answer": "A",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch3_q023",
+    "question": "What type of bookkeeping did Jane learn at secretarial school?",
+    "options": {
+      "A": "Simple bookkeeping",
+      "B": "Bank auditing",
+      "C": "No bookkeeping at all",
+      "D": "Complicated accounting"
+    },
+    "answer": "A",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch3_q024",
+    "question": "What cultural activities did Jane enjoy in London?",
+    "options": {
+      "A": "Only farming shows",
+      "B": "Only circus performances",
+      "C": "Only sports matches",
+      "D": "Art galleries and concerts"
+    },
+    "answer": "D",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch3_q025",
+    "question": "What kind of music did Jane love to listen to?",
+    "options": {
+      "A": "Classical music",
+      "B": "Jazz",
+      "C": "Rock",
+      "D": "Hip-hop"
+    },
+    "answer": "A",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch3_q026",
+    "question": "Why did Jane walk everywhere and sit in the cheapest seats?",
+    "options": {
+      "A": "She was afraid of buses",
+      "B": "She disliked concerts",
+      "C": "She was training for a race",
+      "D": "She had little money"
+    },
+    "answer": "D",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch3_q027",
+    "question": "Jane says she had never had time for boys before because she was busy with what?",
+    "options": {
+      "A": "Working at a museum",
+      "B": "Running a hotel",
+      "C": "Studying French and German",
+      "D": "Horses, walking in the country, and Rusty"
+    },
+    "answer": "D",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch3_q028",
+    "question": "After getting her secretary\u2019s diploma, where did Jane get a job?",
+    "options": {
+      "A": "At Olly\u2019s clinic",
+      "B": "At a racecourse",
+      "C": "At a zoo",
+      "D": "At Buckingham Palace"
+    },
+    "answer": "A",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch3_q029",
+    "question": "Who was Olly (as described in the chapter)?",
+    "options": {
+      "A": "A film director",
+      "B": "A physiotherapist who worked with children",
+      "C": "A schoolteacher",
+      "D": "A fashion designer"
+    },
+    "answer": "B",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch3_q030",
+    "question": "Olly was physiotherapist to children in which region?",
+    "options": {
+      "A": "Oxford region",
+      "B": "London region",
+      "C": "The whole Bournemouth region",
+      "D": "Cologne region"
+    },
+    "answer": "C",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch3_q031",
+    "question": "What was one of Jane\u2019s tasks at Olly\u2019s clinic?",
+    "options": {
+      "A": "Train nurses",
+      "B": "Perform surgeries",
+      "C": "Run the cafeteria",
+      "D": "Type doctors\u2019 letters"
+    },
+    "answer": "D",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch3_q032",
+    "question": "How often did different doctors come to the clinic to examine patients?",
+    "options": {
+      "A": "Once a month",
+      "B": "Never",
+      "C": "Once a year",
+      "D": "Several times a week"
+    },
+    "answer": "D",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch3_q033",
+    "question": "Which condition is mentioned among Olly\u2019s patients?",
+    "options": {
+      "A": "Club feet",
+      "B": "Snow blindness",
+      "C": "Seasickness",
+      "D": "Broken wings"
+    },
+    "answer": "A",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch3_q034",
+    "question": "Which illness is mentioned as causing paralyzed limbs in some children?",
+    "options": {
+      "A": "Polio",
+      "B": "Malaria",
+      "C": "Measles",
+      "D": "Influenza"
+    },
+    "answer": "A",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch3_q035",
+    "question": "Which disease is mentioned as causing some adolescents to die?",
+    "options": {
+      "A": "Chickenpox",
+      "B": "Diabetes",
+      "C": "Muscular dystrophy",
+      "D": "Asthma"
+    },
+    "answer": "C",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch3_q036",
+    "question": "Some children who couldn\u2019t walk would spend the rest of their lives in what?",
+    "options": {
+      "A": "Wheelchairs",
+      "B": "Caves",
+      "C": "Treehouses",
+      "D": "Boats"
+    },
+    "answer": "A",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch3_q037",
+    "question": "Some children could move about only by wearing clumsy leg-irons or using what?",
+    "options": {
+      "A": "Crutches",
+      "B": "Skis",
+      "C": "Roller skates",
+      "D": "Ropes"
+    },
+    "answer": "A",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch3_q038",
+    "question": "What term does Jane use for children who could never be able to look after themselves?",
+    "options": {
+      "A": "Spastic children",
+      "B": "Nomad children",
+      "C": "Explorer children",
+      "D": "Pilot children"
+    },
+    "answer": "A",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch3_q039",
+    "question": "What was the little boy called who could not properly control his muscles?",
+    "options": {
+      "A": "An athetoid",
+      "B": "A climber",
+      "C": "A runner",
+      "D": "A sailor"
+    },
+    "answer": "A",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch3_q040",
+    "question": "According to the chapter, what caused athetoid problems in the boy?",
+    "options": {
+      "A": "Too much exercise",
+      "B": "A snake bite",
+      "C": "A winter storm",
+      "D": "Damage to the brain stem during birth"
+    },
+    "answer": "D",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch3_q041",
+    "question": "How are the poor victims described when trying to speak (athetoids)?",
+    "options": {
+      "A": "They speak in multiple languages",
+      "B": "Their faces jerk violently and it\u2019s hard to understand them",
+      "C": "They sing clearly",
+      "D": "They only whisper"
+    },
+    "answer": "B",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch3_q042",
+    "question": "In the old days, what did people think athetoids were?",
+    "options": {
+      "A": "Athletes",
+      "B": "Crazy",
+      "C": "Geniuses",
+      "D": "Royalty"
+    },
+    "answer": "B",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch3_q043",
+    "question": "In Olly\u2019s story, why did rich parents avoid putting their athetoid daughter in an institution?",
+    "options": {
+      "A": "They believed institutions were too far away",
+      "B": "They didn\u2019t want her shut into places for the insane",
+      "C": "They planned to move to Africa",
+      "D": "They wanted her to become a nurse"
+    },
+    "answer": "B",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch3_q044",
+    "question": "Where did the athetoid girl stay instead?",
+    "options": {
+      "A": "In a boarding school",
+      "B": "In a children\u2019s ward of a big hospital",
+      "C": "In a palace",
+      "D": "In a film studio"
+    },
+    "answer": "B",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch3_q045",
+    "question": "What did a famous doctor notice that showed the girl understood his joke?",
+    "options": {
+      "A": "Her eyes were sparkling with fun",
+      "B": "She clapped loudly",
+      "C": "She sang a song",
+      "D": "She wrote him a note"
+    },
+    "answer": "A",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch3_q046",
+    "question": "What did the famous doctor do after realizing the girl understood?",
+    "options": {
+      "A": "He ignored her",
+      "B": "He sent her away",
+      "C": "He asked her to work at the clinic",
+      "D": "He took her home and gave her special lessons"
+    },
+    "answer": "D",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch3_q047",
+    "question": "What did the girl eventually do after receiving special lessons?",
+    "options": {
+      "A": "Learned to fly a plane",
+      "B": "Learned to talk and passed her school exams",
+      "C": "Moved to Germany",
+      "D": "Became a queen"
+    },
+    "answer": "B",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch3_q048",
+    "question": "What does Jane say we now know about athetoids?",
+    "options": {
+      "A": "They cannot learn anything",
+      "B": "They always become doctors",
+      "C": "They are usually unusually bright",
+      "D": "They never understand jokes"
+    },
+    "answer": "C",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch3_q049",
+    "question": "How did Jane feel when thinking about her own health after working at the clinic?",
+    "options": {
+      "A": "Jealous of patients",
+      "B": "Unlucky to be healthy",
+      "C": "Lucky to be healthy and thankful",
+      "D": "Angry at doctors"
+    },
+    "answer": "C",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch3_q050",
+    "question": "What did Jane feel more determined to do after her clinic experience?",
+    "options": {
+      "A": "Solve problems and get over sadness",
+      "B": "Stop working entirely",
+      "C": "Only attend concerts",
+      "D": "Ignore problems"
+    },
+    "answer": "A",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch3_q051",
+    "question": "Jane says she felt a special closeness with people who are what?",
+    "options": {
+      "A": "Politicians",
+      "B": "Crippled or disabled",
+      "C": "Rich",
+      "D": "Famous"
+    },
+    "answer": "B",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch3_q052",
+    "question": "After working at the clinic for six months, where did Jane get a job?",
+    "options": {
+      "A": "Cologne",
+      "B": "Paris",
+      "C": "Kenya",
+      "D": "Oxford"
+    },
+    "answer": "D",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch3_q053",
+    "question": "Why couldn\u2019t Jane\u2019s mother afford to send her to Oxford University?",
+    "options": {
+      "A": "Because Oxford was closed",
+      "B": "Because Jane was too young",
+      "C": "Because Jane refused to go",
+      "D": "Unless Jane won a major scholarship"
+    },
+    "answer": "D",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch3_q054",
+    "question": "For a major scholarship, Jane says she needed what?",
+    "options": {
+      "A": "A horse",
+      "B": "A title",
+      "C": "A film role",
+      "D": "A language"
+    },
+    "answer": "D",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch3_q055",
+    "question": "Where in Oxford did Jane work?",
+    "options": {
+      "A": "In the cathedral",
+      "B": "In the zoology labs",
+      "C": "In the palace gardens",
+      "D": "In the filing department of the administrative building"
+    },
+    "answer": "D",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch3_q056",
+    "question": "How did Jane describe her Oxford job?",
+    "options": {
+      "A": "Very exciting",
+      "B": "A dream job with animals",
+      "C": "Very boring",
+      "D": "Dangerous"
+    },
+    "answer": "C",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch3_q057",
+    "question": "What kind of place did Jane live in while working at Oxford?",
+    "options": {
+      "A": "A palace suite",
+      "B": "A bed sit in a house with Oxford graduate students",
+      "C": "A tent by the river",
+      "D": "A farmhouse outside the city"
+    },
+    "answer": "B",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch3_q058",
+    "question": "Jane felt living with graduate students was almost like what?",
+    "options": {
+      "A": "Being in a hospital ward",
+      "B": "Being in a war zone",
+      "C": "Being on a film set",
+      "D": "Being a student without the work"
+    },
+    "answer": "D",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch3_q059",
+    "question": "What did Jane like best about Oxford (as described)?",
+    "options": {
+      "A": "The football matches",
+      "B": "The shopping streets",
+      "C": "The river",
+      "D": "The filing cabinets"
+    },
+    "answer": "C",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch3_q060",
+    "question": "When did Jane often paddle a canoe on the river?",
+    "options": {
+      "A": "Only in winter storms",
+      "B": "Only at noon",
+      "C": "Only after midnight",
+      "D": "Early morning or late evening"
+    },
+    "answer": "D",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch3_q061",
+    "question": "Which bird is mentioned among those Jane saw on the river?",
+    "options": {
+      "A": "Moorhens",
+      "B": "Ostriches",
+      "C": "Parrots",
+      "D": "Penguins"
+    },
+    "answer": "A",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch3_q062",
+    "question": "Which other bird is specifically listed as seen on the river?",
+    "options": {
+      "A": "Hawks",
+      "B": "Owls",
+      "C": "Kingfishers",
+      "D": "Eagles"
+    },
+    "answer": "C",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch3_q063",
+    "question": "Why were swans described as especially scary sometimes?",
+    "options": {
+      "A": "They became aggressive when they had a nest or babies",
+      "B": "They hunted in packs",
+      "C": "They were poisonous",
+      "D": "They could fly into houses"
+    },
+    "answer": "A",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch3_q064",
+    "question": "What happened to one man Jane knew when an angry swan attacked?",
+    "options": {
+      "A": "He lost his wallet",
+      "B": "He broke his leg",
+      "C": "He won a prize",
+      "D": "He fell asleep"
+    },
+    "answer": "B",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch3_q065",
+    "question": "What activity did Jane learn that was harder than canoeing?",
+    "options": {
+      "A": "Horse racing",
+      "B": "Punting",
+      "C": "Rock climbing",
+      "D": "Ice skating"
+    },
+    "answer": "B",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch3_q066",
+    "question": "In punting, what do you use to push the boat along?",
+    "options": {
+      "A": "A long pole",
+      "B": "A sail",
+      "C": "A paddle",
+      "D": "An engine"
+    },
+    "answer": "A",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch3_q067",
+    "question": "What kind of boat is used for punting (as described)?",
+    "options": {
+      "A": "A round raft",
+      "B": "A submarine",
+      "C": "A flat-bottomed boat",
+      "D": "A speedboat"
+    },
+    "answer": "C",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch3_q068",
+    "question": "What is one of the two problems Jane mentions when learning to punt?",
+    "options": {
+      "A": "Finding gasoline",
+      "B": "Avoiding sharks",
+      "C": "Keeping the sail from tearing",
+      "D": "Keeping the punt straight"
+    },
+    "answer": "D",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch3_q069",
+    "question": "What is the second problem Jane mentions when learning to punt?",
+    "options": {
+      "A": "Pushing the pole too hard into mud at the bottom",
+      "B": "Losing the boat ticket",
+      "C": "Being unable to see at night",
+      "D": "Having no life jackets"
+    },
+    "answer": "A",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch3_q070",
+    "question": "What does Jane say happened to her often while learning to punt?",
+    "options": {
+      "A": "She got a ducking (fell into the water)",
+      "B": "She won races",
+      "C": "She slept on the boat",
+      "D": "She met royalty"
+    },
+    "answer": "A",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch3_q071",
+    "question": "How many famous May balls at Oxford did Jane say she went to?",
+    "options": {
+      "A": "Ten",
+      "B": "A couple",
+      "C": "Fifty",
+      "D": "None"
+    },
+    "answer": "B",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch3_q072",
+    "question": "Jane\u2019s first May ball gown was made of what?",
+    "options": {
+      "A": "White net",
+      "B": "Brown wool",
+      "C": "Blue silk",
+      "D": "Green velvet"
+    },
+    "answer": "A",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch3_q073",
+    "question": "What was scattered over Jane\u2019s first ball gown?",
+    "options": {
+      "A": "Red roses",
+      "B": "Black ribbons",
+      "C": "Pale gray swan feathers",
+      "D": "Gold coins"
+    },
+    "answer": "C",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch3_q074",
+    "question": "How were the swan feathers on the gown kept in place?",
+    "options": {
+      "A": "With buttons",
+      "B": "With glue",
+      "C": "With pins only",
+      "D": "With sequins"
+    },
+    "answer": "D",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch3_q075",
+    "question": "Why was Jane able to get the first gown very cheaply?",
+    "options": {
+      "A": "It was borrowed from a hospital",
+      "B": "It was torn",
+      "C": "It had been worn by a model in a fashion show",
+      "D": "It was homemade from curtains"
+    },
+    "answer": "C",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch3_q076",
+    "question": "How did Jane feel when she wore her first May ball gown?",
+    "options": {
+      "A": "Like a soldier",
+      "B": "Like a waitress",
+      "C": "Like a nurse",
+      "D": "Like a princess"
+    },
+    "answer": "D",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch3_q077",
+    "question": "What was Jane\u2019s other dress made of (as described)?",
+    "options": {
+      "A": "Black leather",
+      "B": "Yellow cotton",
+      "C": "Silver chainmail",
+      "D": "Crimson red lace"
+    },
+    "answer": "D",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch3_q078",
+    "question": "Why did Jane say that dress had to be a good dress?",
+    "options": {
+      "A": "She was going to be presented to Queen Elizabeth at Buckingham Palace",
+      "B": "She was going to ride in a horse race",
+      "C": "She was going to Germany again",
+      "D": "She was entering a cooking contest"
+    },
+    "answer": "A",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch3_q079",
+    "question": "Who were going to present Jane to Queen Elizabeth?",
+    "options": {
+      "A": "Olly and Clo",
+      "B": "Prince Philip and Mortimer Goodall",
+      "C": "Uncle Michael and Auntie Joan",
+      "D": "Helga and Judy"
+    },
+    "answer": "C",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch3_q080",
+    "question": "What did Jane have to learn before being presented at Buckingham Palace?",
+    "options": {
+      "A": "A film editing technique",
+      "B": "A full state curtsy",
+      "C": "A horse jump",
+      "D": "A German speech"
+    },
+    "answer": "B",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch3_q081",
+    "question": "How did Jane practice for the curtsy, according to her lessons?",
+    "options": {
+      "A": "By paddling upstream",
+      "B": "By balancing something on her head",
+      "C": "By carrying fish plates",
+      "D": "By running long distances"
+    },
+    "answer": "B",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch3_q082",
+    "question": "To whom did Jane curtsy at the magnificent occasion?",
+    "options": {
+      "A": "Queen Elizabeth and Prince Philip",
+      "B": "Olly and the doctors",
+      "C": "The Mayor of Cologne and his wife",
+      "D": "Clo and her parents"
+    },
+    "answer": "A",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch3_q083",
+    "question": "After a year at Oxford, where did Jane go back to work?",
+    "options": {
+      "A": "Germany",
+      "B": "Bournemouth",
+      "C": "London",
+      "D": "Kenya"
+    },
+    "answer": "C",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch3_q084",
+    "question": "What kind of studio did Jane work at in London after Oxford?",
+    "options": {
+      "A": "A dance studio",
+      "B": "A music studio that made albums",
+      "C": "A painting studio",
+      "D": "A film studio that made documentary films"
+    },
+    "answer": "D",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch3_q085",
+    "question": "What type of films did the studio specialize in?",
+    "options": {
+      "A": "Horror films",
+      "B": "Cartoons",
+      "C": "Comedy films",
+      "D": "Medical films"
+    },
+    "answer": "D",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch3_q086",
+    "question": "Besides medical films, the studio also made some films about what?",
+    "options": {
+      "A": "Chimpanzees only",
+      "B": "Ancient Rome",
+      "C": "Motor racing",
+      "D": "Underwater cities"
+    },
+    "answer": "C",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch3_q087",
+    "question": "Some of the films the studio made were simply what?",
+    "options": {
+      "A": "Poems",
+      "B": "Advertisements",
+      "C": "Plays",
+      "D": "Novels"
+    },
+    "answer": "B",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch3_q088",
+    "question": "What was Jane\u2019s actual job at the film studio?",
+    "options": {
+      "A": "To choose the music for the film",
+      "B": "To drive the racing cars",
+      "C": "To run the studio cafeteria",
+      "D": "To act in the films"
+    },
+    "answer": "A",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch3_q089",
+    "question": "Which filmmaking skill did Jane say she learned?",
+    "options": {
+      "A": "How to repair cathedrals",
+      "B": "How to train swans",
+      "C": "How to edit",
+      "D": "How to build cameras from wood"
+    },
+    "answer": "C",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch3_q090",
+    "question": "Where did Jane live while working that year in London?",
+    "options": {
+      "A": "In the clinic",
+      "B": "In a bed sit with students",
+      "C": "In Buckingham Palace",
+      "D": "In her father\u2019s flat"
+    },
+    "answer": "D",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch3_q091",
+    "question": "What does Jane say about her parents during this time?",
+    "options": {
+      "A": "They lived in Cologne",
+      "B": "They had divorced but were still good friends",
+      "C": "They worked together at Oxford",
+      "D": "They moved to Kenya"
+    },
+    "answer": "B",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch3_q092",
+    "question": "Where did Jane spend hours wandering because of her dream of Africa?",
+    "options": {
+      "A": "A racecourse",
+      "B": "The clinic ward",
+      "C": "The Cologne Cathedral",
+      "D": "The Natural History Museum"
+    },
+    "answer": "D",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch3_q093",
+    "question": "What kinds of animals did Jane especially read about?",
+    "options": {
+      "A": "Only sea animals",
+      "B": "African animals",
+      "C": "Arctic animals",
+      "D": "Only farm animals"
+    },
+    "answer": "B",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch3_q094",
+    "question": "How did Jane feel about her film studio job in relation to her dream?",
+    "options": {
+      "A": "It was her final goal",
+      "B": "It made her forget Africa",
+      "C": "It forced her to return to Germany",
+      "D": "It was just filling in time while she waited for a lucky break"
+    },
+    "answer": "D",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch3_q095",
+    "question": "When did Jane say her lucky break happened?",
+    "options": {
+      "A": "One Friday night",
+      "B": "On New Year\u2019s Eve",
+      "C": "On Christmas Day",
+      "D": "One Wednesday morning"
+    },
+    "answer": "D",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch3_q096",
+    "question": "Who wrote Jane the letter that became her lucky break?",
+    "options": {
+      "A": "Clo",
+      "B": "Helga",
+      "C": "Olly",
+      "D": "Uncle Michael"
+    },
+    "answer": "A",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch3_q097",
+    "question": "Where did Clo invite Jane to visit?",
+    "options": {
+      "A": "Kenya, Africa",
+      "B": "Paris, France",
+      "C": "Cologne, Germany",
+      "D": "Oxford, England"
+    },
+    "answer": "A",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch3_q098",
+    "question": "Why was Clo living in Kenya (as stated)?",
+    "options": {
+      "A": "She was studying cathedral architecture",
+      "B": "She became queen",
+      "C": "She ran a hospital ward",
+      "D": "Her parents had just bought a farm there"
+    },
+    "answer": "D",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch3_q099",
+    "question": "What did Jane say she had to do first before going to Kenya?",
+    "options": {
+      "A": "Buy a canoe",
+      "B": "Earn the money",
+      "C": "Win a scholarship",
+      "D": "Learn German fluently"
+    },
+    "answer": "B",
+    "sourcePages": [
+      5
+    ]
+  },
+  {
+    "id": "ch3_q100",
+    "question": "What job did Jane take after leaving the film studio to earn money?",
+    "options": {
+      "A": "Physiotherapist",
+      "B": "University professor",
+      "C": "Museum curator",
+      "D": "Waitress"
+    },
+    "answer": "D",
+    "sourcePages": [
+      5
+    ]
+  }
+]

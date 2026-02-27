@@ -1,0 +1,2326 @@
+[
+  {
+    "id": "ch4_q001",
+    "question": "How did Jane Goodall travel on her first journey to Africa?",
+    "options": {
+      "A": "By airplane",
+      "B": "By sea on a passenger liner",
+      "C": "By train",
+      "D": "By car across Europe"
+    },
+    "answer": "B",
+    "sourcePages": [
+      1
+    ]
+  },
+  {
+    "id": "ch4_q002",
+    "question": "What was the name of the passenger liner Jane traveled on?",
+    "options": {
+      "A": "Mombasa Express",
+      "B": "Kenya Castle",
+      "C": "Tarzan Star",
+      "D": "Africa Queen"
+    },
+    "answer": "B",
+    "sourcePages": [
+      1
+    ]
+  },
+  {
+    "id": "ch4_q003",
+    "question": "How old was Jane on her first journey to Africa (as stated in the chapter)?",
+    "options": {
+      "A": "Nineteen years old",
+      "B": "Twenty-five years old",
+      "C": "Twenty-three years old",
+      "D": "Twenty-one years old"
+    },
+    "answer": "C",
+    "sourcePages": [
+      1
+    ]
+  },
+  {
+    "id": "ch4_q004",
+    "question": "Along which coast did the ship sail at first?",
+    "options": {
+      "A": "The east coast of Africa",
+      "B": "Only the Red Sea coast",
+      "C": "Only the Mediterranean coast",
+      "D": "The west coast of Africa"
+    },
+    "answer": "D",
+    "sourcePages": [
+      1
+    ]
+  },
+  {
+    "id": "ch4_q005",
+    "question": "At which islands did the ship call early in the voyage?",
+    "options": {
+      "A": "Madagascar",
+      "B": "The Seychelles",
+      "C": "The Falkland Islands",
+      "D": "The Canary Isles"
+    },
+    "answer": "D",
+    "sourcePages": [
+      1
+    ]
+  },
+  {
+    "id": "ch4_q006",
+    "question": "Which book character’s adventures did Jane think of at the Canary Isles?",
+    "options": {
+      "A": "Doctor Dolittle",
+      "B": "Mowgli",
+      "C": "Sherlock Holmes",
+      "D": "Alice"
+    },
+    "answer": "A",
+    "sourcePages": [
+      1
+    ]
+  },
+  {
+    "id": "ch4_q007",
+    "question": "Which major landmark did the ship round on the voyage?",
+    "options": {
+      "A": "The Suez Canal",
+      "B": "The Cape of Good Hope",
+      "C": "Cape Horn",
+      "D": "The Strait of Gibraltar"
+    },
+    "answer": "B",
+    "sourcePages": [
+      1
+    ]
+  },
+  {
+    "id": "ch4_q008",
+    "question": "Which two South African towns did the ship call at?",
+    "options": {
+      "A": "Seronera and Ngorongoro",
+      "B": "Cape Town and Durban",
+      "C": "Nairobi and Mombasa",
+      "D": "Aden and Barcelona"
+    },
+    "answer": "B",
+    "sourcePages": [
+      1
+    ]
+  },
+  {
+    "id": "ch4_q009",
+    "question": "Which port did the ship call at after Cape Town and Durban (as mentioned)?",
+    "options": {
+      "A": "Mombasa",
+      "B": "Aden",
+      "C": "Zanzibar",
+      "D": "Beira"
+    },
+    "answer": "D",
+    "sourcePages": [
+      1
+    ]
+  },
+  {
+    "id": "ch4_q010",
+    "question": "Where did Jane most enjoy being during the voyage?",
+    "options": {
+      "A": "In the dining room",
+      "B": "In her cabin",
+      "C": "In the engine room",
+      "D": "Up on deck"
+    },
+    "answer": "D",
+    "sourcePages": [
+      1
+    ]
+  },
+  {
+    "id": "ch4_q011",
+    "question": "Which animals did Jane say she glimpsed from the deck?",
+    "options": {
+      "A": "Monkeys and apes",
+      "B": "Elephants and lions",
+      "C": "Rhinos and giraffes",
+      "D": "Dolphins and sharks"
+    },
+    "answer": "D",
+    "sourcePages": [
+      1
+    ]
+  },
+  {
+    "id": "ch4_q012",
+    "question": "Which unusual sight did Jane also mention seeing from the deck?",
+    "options": {
+      "A": "Flying snakes",
+      "B": "Flying frogs",
+      "C": "Flying squirrels",
+      "D": "Flying fish"
+    },
+    "answer": "D",
+    "sourcePages": [
+      1
+    ]
+  },
+  {
+    "id": "ch4_q013",
+    "question": "What kind of sea did Jane especially love on the voyage?",
+    "options": {
+      "A": "Only frozen seas",
+      "B": "Only foggy seas",
+      "C": "Only perfectly calm seas",
+      "D": "Rough seas (when most passengers stayed in their cabins)"
+    },
+    "answer": "D",
+    "sourcePages": [
+      1
+    ]
+  },
+  {
+    "id": "ch4_q014",
+    "question": "What did Jane say about seasickness on the trip?",
+    "options": {
+      "A": "She avoided the deck to prevent seasickness",
+      "B": "She was seasick only once",
+      "C": "She never felt seasick",
+      "D": "She was seasick most days"
+    },
+    "answer": "C",
+    "sourcePages": [
+      1
+    ]
+  },
+  {
+    "id": "ch4_q015",
+    "question": "What practice in South Africa did Jane say she hated?",
+    "options": {
+      "A": "Punting",
+      "B": "Apartheid",
+      "C": "Secretarial work",
+      "D": "Fossil hunting"
+    },
+    "answer": "B",
+    "sourcePages": [
+      1
+    ]
+  },
+  {
+    "id": "ch4_q016",
+    "question": "What did the sign “Slegs Blancs” mean (as explained)?",
+    "options": {
+      "A": "Danger",
+      "B": "No entry",
+      "C": "Children Only",
+      "D": "Whites Only"
+    },
+    "answer": "D",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch4_q017",
+    "question": "Where did Jane see the same ‘Whites Only’ signs besides a bus stop?",
+    "options": {
+      "A": "Only in private homes",
+      "B": "Only in schools",
+      "C": "Only in hospitals",
+      "D": "On beaches and in restaurants"
+    },
+    "answer": "D",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch4_q018",
+    "question": "How many days after leaving London did Jane say they steamed into Mombasa?",
+    "options": {
+      "A": "Twenty-one days",
+      "B": "Thirty days",
+      "C": "Seven days",
+      "D": "Fourteen days"
+    },
+    "answer": "A",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch4_q019",
+    "question": "Mombasa is described as what kind of place?",
+    "options": {
+      "A": "A mountain village",
+      "B": "A desert outpost",
+      "C": "The coastal port of Kenya",
+      "D": "The capital city of Kenya"
+    },
+    "answer": "C",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch4_q020",
+    "question": "How did Jane travel from Mombasa to Nairobi?",
+    "options": {
+      "A": "By train",
+      "B": "By airplane",
+      "C": "By ship",
+      "D": "By bicycle"
+    },
+    "answer": "A",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch4_q021",
+    "question": "Nairobi is described as the ________ of Kenya.",
+    "options": {
+      "A": "southernmost port",
+      "B": "only national park",
+      "C": "largest island",
+      "D": "capital city"
+    },
+    "answer": "D",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch4_q022",
+    "question": "How long was the train ride to Nairobi?",
+    "options": {
+      "A": "Two hours",
+      "B": "Two weeks",
+      "C": "One month",
+      "D": "Two days"
+    },
+    "answer": "D",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch4_q023",
+    "question": "From the train at first, the landscape and animals seemed like what to Jane?",
+    "options": {
+      "A": "An empty desert",
+      "B": "A movie landscape",
+      "C": "A crowded city",
+      "D": "A silent library"
+    },
+    "answer": "B",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch4_q024",
+    "question": "Who met Jane in Nairobi?",
+    "options": {
+      "A": "Gillian",
+      "B": "Mary Leakey",
+      "C": "Clo",
+      "D": "Sally"
+    },
+    "answer": "C",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch4_q025",
+    "question": "What was the first large wild animal Jane saw close up on the way to Clo’s farm?",
+    "options": {
+      "A": "A rhinoceros",
+      "B": "A leopard",
+      "C": "A giraffe",
+      "D": "A lion"
+    },
+    "answer": "C",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch4_q026",
+    "question": "What was the giraffe chewing when Jane saw it?",
+    "options": {
+      "A": "Banana leaves",
+      "B": "Grass only",
+      "C": "Bamboo",
+      "D": "Acacia thorns"
+    },
+    "answer": "D",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch4_q027",
+    "question": "How did Jane describe the giraffe’s tongue?",
+    "options": {
+      "A": "Bright red",
+      "B": "Blue",
+      "C": "Almost black",
+      "D": "Spotted yellow"
+    },
+    "answer": "C",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch4_q028",
+    "question": "Seeing the giraffe made Jane feel she had reached the Africa of whose stories?",
+    "options": {
+      "A": "Harry Potter and Hagrid",
+      "B": "Doctor Dolittle and Tarzan",
+      "C": "Winnie-the-Pooh and Piglet",
+      "D": "Sherlock Holmes and Watson"
+    },
+    "answer": "B",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch4_q029",
+    "question": "How long did Jane spend on Clo’s farm (as stated)?",
+    "options": {
+      "A": "Three days",
+      "B": "Three weeks",
+      "C": "Three years",
+      "D": "Three months"
+    },
+    "answer": "B",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch4_q030",
+    "question": "Clo’s farm was in what part of Kenya (as stated)?",
+    "options": {
+      "A": "The Sahara",
+      "B": "The Congo Basin",
+      "C": "The Kinankop (White Highlands)",
+      "D": "The Serengeti"
+    },
+    "answer": "C",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch4_q031",
+    "question": "Why did Jane feel she should not stay too long on friends’ hospitality?",
+    "options": {
+      "A": "She wanted to sail back immediately",
+      "B": "She felt it was unforgivable to sponge on friends",
+      "C": "She disliked people",
+      "D": "She feared animals near the farm"
+    },
+    "answer": "B",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch4_q032",
+    "question": "Jane’s temporary job in Kenya had been arranged by whom?",
+    "options": {
+      "A": "A school",
+      "B": "A film studio",
+      "C": "A big company with a branch in Kenya",
+      "D": "A zoo"
+    },
+    "answer": "C",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch4_q033",
+    "question": "How did Jane describe the temporary job?",
+    "options": {
+      "A": "Luxurious and easy",
+      "B": "Very boring, but it paid and let her be independent",
+      "C": "Exciting and dangerous",
+      "D": "Unpaid volunteer work"
+    },
+    "answer": "B",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch4_q034",
+    "question": "After how long in Kenya did Jane meet the man who made her dreams come true?",
+    "options": {
+      "A": "Two months",
+      "B": "Two weeks",
+      "C": "Ten years",
+      "D": "Two years"
+    },
+    "answer": "A",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch4_q035",
+    "question": "Who did someone tell Jane she ‘must meet’ if she was interested in animals?",
+    "options": {
+      "A": "Niko Tinbergen",
+      "B": "Karl von Frisch",
+      "C": "Konrad Lorenz",
+      "D": "Louis Leakey"
+    },
+    "answer": "D",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch4_q036",
+    "question": "Louis Leakey is described as which combination of scientists?",
+    "options": {
+      "A": "An anthropologist and a paleontologist",
+      "B": "A geologist and a meteorologist",
+      "C": "A botanist and a chemist",
+      "D": "An astronomer and a physicist"
+    },
+    "answer": "A",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch4_q037",
+    "question": "Besides animals, Louis Leakey was especially interested in what (as stated)?",
+    "options": {
+      "A": "Early Man",
+      "B": "Deep-sea fish",
+      "C": "Ancient castles",
+      "D": "Space travel"
+    },
+    "answer": "A",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch4_q038",
+    "question": "What was Louis Leakey’s office like (as described)?",
+    "options": {
+      "A": "Filled only with paintings",
+      "B": "Underground and dark",
+      "C": "Neat and empty",
+      "D": "Big and untidy, strewn with papers and fossils"
+    },
+    "answer": "D",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch4_q039",
+    "question": "What living creature did Jane mention in Leakey’s office?",
+    "options": {
+      "A": "A chimpanzee",
+      "B": "A parrot",
+      "C": "A minute mouse with six babies",
+      "D": "A leopard cub"
+    },
+    "answer": "C",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch4_q040",
+    "question": "What job did Louis Leakey offer Jane immediately?",
+    "options": {
+      "A": "Zoo veterinarian",
+      "B": "Horse trainer",
+      "C": "Film editor",
+      "D": "His secretary"
+    },
+    "answer": "D",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch4_q041",
+    "question": "Why did Jane think Louis would have found work for her anyway?",
+    "options": {
+      "A": "She owned a large farm",
+      "B": "He was impressed by how much she knew about African animals",
+      "C": "She had a university degree",
+      "D": "She spoke many languages fluently"
+    },
+    "answer": "B",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch4_q042",
+    "question": "Where did Louis take Jane for a tour soon after she began working with him?",
+    "options": {
+      "A": "Olduvai Gorge",
+      "B": "Nairobi National Park",
+      "C": "Cologne Cathedral",
+      "D": "Cape Town"
+    },
+    "answer": "B",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch4_q043",
+    "question": "Who went with Jane and the Leakeys on the Olduvai expedition (as mentioned)?",
+    "options": {
+      "A": "Gillian",
+      "B": "Clo",
+      "C": "Judy",
+      "D": "Sally"
+    },
+    "answer": "A",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch4_q044",
+    "question": "Where did the expedition go (as stated)?",
+    "options": {
+      "A": "The Canary Isles",
+      "B": "Bournemouth in England",
+      "C": "Olduvai Gorge in Tanganyika",
+      "D": "Langata Forest in Kenya"
+    },
+    "answer": "C",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch4_q045",
+    "question": "In what year does Jane say Olduvai Gorge was known to very few white people?",
+    "options": {
+      "A": "1960",
+      "B": "1934",
+      "C": "1957",
+      "D": "1975"
+    },
+    "answer": "C",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch4_q046",
+    "question": "At the time Jane visited, Olduvai Gorge was known to how many white people (as stated)?",
+    "options": {
+      "A": "Almost everyone",
+      "B": "Very few",
+      "C": "Only schoolchildren",
+      "D": "No one at all"
+    },
+    "answer": "B",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch4_q047",
+    "question": "What did Jane say about roads leading to Olduvai Gorge at that time?",
+    "options": {
+      "A": "There was a railway line",
+      "B": "There was no road—not even a track",
+      "C": "There was a paved highway",
+      "D": "There were city streets"
+    },
+    "answer": "B",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch4_q048",
+    "question": "From where did they leave the trail on their way across the Serengeti plains?",
+    "options": {
+      "A": "Ngorongoro Crater",
+      "B": "Aden Port",
+      "C": "Cape of Good Hope",
+      "D": "Mombasa Harbor"
+    },
+    "answer": "A",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch4_q049",
+    "question": "To what place did the trail lead (as mentioned)?",
+    "options": {
+      "A": "Barcelona",
+      "B": "Durban",
+      "C": "Beira",
+      "D": "Seronera"
+    },
+    "answer": "D",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch4_q050",
+    "question": "What vehicle did Jane and Gillian ride on (as described) while looking for faint tire marks?",
+    "options": {
+      "A": "A passenger liner",
+      "B": "A city bus",
+      "C": "An overloaded Land Rover",
+      "D": "A train"
+    },
+    "answer": "C",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch4_q051",
+    "question": "Where did Jane and Gillian sit on the Land Rover to look for tire marks?",
+    "options": {
+      "A": "In a trailer behind it",
+      "B": "Under the vehicle",
+      "C": "Inside the trunk",
+      "D": "On the roof"
+    },
+    "answer": "D",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch4_q052",
+    "question": "How long did the Leakeys spend each summer looking for fossils (as stated)?",
+    "options": {
+      "A": "Three or four months",
+      "B": "Three or four days",
+      "C": "One week",
+      "D": "One year"
+    },
+    "answer": "A",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch4_q053",
+    "question": "What kind of tools had they found many of at Olduvai (as stated)?",
+    "options": {
+      "A": "Paper maps",
+      "B": "Glass beads",
+      "C": "Simple stone tools",
+      "D": "Metal swords"
+    },
+    "answer": "C",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch4_q054",
+    "question": "At that time, what had NOT yet been discovered at Olduvai (as stated)?",
+    "options": {
+      "A": "Acacia trees",
+      "B": "Bones of the apelike men",
+      "C": "Animal fossils",
+      "D": "Stone tools"
+    },
+    "answer": "B",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch4_q055",
+    "question": "How many times did they stop to set up camp on the journey to the gorge (as stated)?",
+    "options": {
+      "A": "Ten times",
+      "B": "Twice",
+      "C": "Once",
+      "D": "Three times"
+    },
+    "answer": "B",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch4_q056",
+    "question": "Under what trees did they set up tents at the gorge?",
+    "options": {
+      "A": "Oak trees",
+      "B": "Acacia trees",
+      "C": "Palm trees",
+      "D": "Pine trees"
+    },
+    "answer": "B",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch4_q057",
+    "question": "For how long would the tents be home (as stated)?",
+    "options": {
+      "A": "Three years",
+      "B": "Three weeks",
+      "C": "Three months",
+      "D": "Three days"
+    },
+    "answer": "C",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch4_q058",
+    "question": "Who arrived loaded with more equipment and staff?",
+    "options": {
+      "A": "A passenger train",
+      "B": "A small canoe",
+      "C": "A bicycle cart",
+      "D": "A big truck"
+    },
+    "answer": "D",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch4_q059",
+    "question": "Who would help with the digging (as stated)?",
+    "options": {
+      "A": "A school class",
+      "B": "An African field staff team",
+      "C": "A film crew",
+      "D": "A marching band"
+    },
+    "answer": "B",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch4_q060",
+    "question": "Where did Louis and Mary sleep once the truck was empty?",
+    "options": {
+      "A": "In the Land Rover",
+      "B": "In the truck",
+      "C": "In a hotel",
+      "D": "In a cave"
+    },
+    "answer": "B",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch4_q061",
+    "question": "What did they put into the truck to make it like a camper?",
+    "options": {
+      "A": "A piano and chairs",
+      "B": "Two beds and boxes used as tables/storage",
+      "C": "A kitchen stove",
+      "D": "A swimming pool"
+    },
+    "answer": "B",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch4_q062",
+    "question": "At camp that evening, what did Jane hear in the distance?",
+    "options": {
+      "A": "Ocean waves",
+      "B": "A church bell",
+      "C": "A train whistle",
+      "D": "A grunting roar of a lion"
+    },
+    "answer": "D",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch4_q063",
+    "question": "Later at night, what sound did Jane learn was the 'giggling' of hyenas?",
+    "options": {
+      "A": "A deep drumbeat",
+      "B": "A loud trumpet blast",
+      "C": "A strange, high-pitched sound",
+      "D": "A low humming sound"
+    },
+    "answer": "C",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch4_q064",
+    "question": "How did Jane feel about being far from human dwellings with animals around her at night?",
+    "options": {
+      "A": "She missed city life",
+      "B": "She wanted to leave immediately",
+      "C": "She had never been so happy",
+      "D": "She was bored"
+    },
+    "answer": "C",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch4_q065",
+    "question": "Digging for fossils under the hot tropical sun was described as what?",
+    "options": {
+      "A": "A relaxing holiday",
+      "B": "A quick easy task",
+      "C": "A game for children",
+      "D": "Very hard work"
+    },
+    "answer": "D",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch4_q066",
+    "question": "What did the African team use to remove the topsoil at the site (as mentioned)?",
+    "options": {
+      "A": "Paintbrushes only",
+      "B": "Picks and shovels",
+      "C": "Needles and thread",
+      "D": "Feathers and fans"
+    },
+    "answer": "B",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch4_q067",
+    "question": "Near the fossil layer, who insisted on doing the last of the heavy work herself?",
+    "options": {
+      "A": "Mary Leakey",
+      "B": "Clo",
+      "C": "Gillian",
+      "D": "Jane Goodall"
+    },
+    "answer": "A",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch4_q068",
+    "question": "Why did Mary prefer doing the last heavy work herself (as stated)?",
+    "options": {
+      "A": "Because she disliked the site",
+      "B": "To reduce the chance an important fossil would be broken by a pick",
+      "C": "To finish faster for dinner",
+      "D": "Because she wanted to leave early"
+    },
+    "answer": "B",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch4_q069",
+    "question": "Once they reached the fossil ‘bed,’ what did they chip away at the hard soil with?",
+    "options": {
+      "A": "Scissors",
+      "B": "Spoons",
+      "C": "Hunting knives",
+      "D": "Hammers only"
+    },
+    "answer": "C",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch4_q070",
+    "question": "When they found a bone, what tool did they use to free it carefully?",
+    "options": {
+      "A": "Metal saws",
+      "B": "Dental picks",
+      "C": "Garden rakes",
+      "D": "Kitchen forks"
+    },
+    "answer": "B",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch4_q071",
+    "question": "Where was the final cleaning of fossils done (as stated)?",
+    "options": {
+      "A": "In Cape Town",
+      "B": "Back in Nairobi",
+      "C": "In Barcelona",
+      "D": "At sea on the ship"
+    },
+    "answer": "B",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch4_q072",
+    "question": "How did Jane feel when she first held a bone millions of years old that she had dug up herself?",
+    "options": {
+      "A": "A feeling of awe crept over her",
+      "B": "She felt embarrassed",
+      "C": "She felt angry",
+      "D": "She felt nothing at all"
+    },
+    "answer": "A",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch4_q073",
+    "question": "In the afternoon, where did the group gather to sort their morning finds?",
+    "options": {
+      "A": "Under a grass roof with criss-crossed poles",
+      "B": "Inside a train station",
+      "C": "Inside a stone castle",
+      "D": "On the ship’s deck"
+    },
+    "answer": "A",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch4_q074",
+    "question": "After sorting finds, what did they do with each item?",
+    "options": {
+      "A": "Gave it a number and stored it carefully away",
+      "B": "Sold it immediately",
+      "C": "Threw it away",
+      "D": "Painted it bright colors"
+    },
+    "answer": "A",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch4_q075",
+    "question": "Two years later, what did the Leakeys find at Olduvai (as highlighted)?",
+    "options": {
+      "A": "A new ship",
+      "B": "The skull of an apelike creature",
+      "C": "A live chimpanzee",
+      "D": "A hidden city"
+    },
+    "answer": "B",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch4_q076",
+    "question": "What name did the skull’s owner become known as?",
+    "options": {
+      "A": "Tarzan",
+      "B": "Dear Boy (or George)",
+      "C": "Mowgli",
+      "D": "Doctor Dolittle"
+    },
+    "answer": "B",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch4_q077",
+    "question": "Why was the creature also called the ‘Nutcracker Man’?",
+    "options": {
+      "A": "He ate only nuts",
+      "B": "He cracked coconuts with tools",
+      "C": "He had large teeth and thick, strong jaws",
+      "D": "He lived in a nut tree"
+    },
+    "answer": "C",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch4_q078",
+    "question": "What is the official scientific name given for ‘Nutcracker Man’?",
+    "options": {
+      "A": "Pan troglodytes",
+      "B": "Australopithecus robustus",
+      "C": "Australopithecus afarensis",
+      "D": "Homo sapiens"
+    },
+    "answer": "B",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch4_q079",
+    "question": "Before that skull was dug up, what had NOT been discovered at Olduvai (as stated)?",
+    "options": {
+      "A": "Animal tracks",
+      "B": "Stone tools",
+      "C": "Remains of any humanlike creature",
+      "D": "Acacia trees"
+    },
+    "answer": "C",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch4_q080",
+    "question": "After work finished each day at Olduvai, what were Jane and Gillian allowed to do?",
+    "options": {
+      "A": "Hold concerts",
+      "B": "Wander off on their own",
+      "C": "Fly back to Nairobi",
+      "D": "Swim in the ocean"
+    },
+    "answer": "B",
+    "sourcePages": [
+      5
+    ]
+  },
+  {
+    "id": "ch4_q081",
+    "question": "Which animal did Jane say they almost bumped into?",
+    "options": {
+      "A": "A black rhino",
+      "B": "A dolphin",
+      "C": "A kangaroo",
+      "D": "A crocodile"
+    },
+    "answer": "A",
+    "sourcePages": [
+      5
+    ]
+  },
+  {
+    "id": "ch4_q082",
+    "question": "How did Jane describe rhinos’ eyesight?",
+    "options": {
+      "A": "Perfectly sharp",
+      "B": "Able to see in the dark",
+      "C": "Completely blind",
+      "D": "Very short-sighted"
+    },
+    "answer": "D",
+    "sourcePages": [
+      5
+    ]
+  },
+  {
+    "id": "ch4_q083",
+    "question": "What did the rhino do before trotting off (as described)?",
+    "options": {
+      "A": "Sang loudly",
+      "B": "Jumped into water",
+      "C": "Snorted and pawed the ground",
+      "D": "Climbed a tree"
+    },
+    "answer": "C",
+    "sourcePages": [
+      5
+    ]
+  },
+  {
+    "id": "ch4_q084",
+    "question": "What did the rhino do with its tail as it trotted off?",
+    "options": {
+      "A": "Held it high in the air",
+      "B": "Waved it like a flag",
+      "C": "Lost it",
+      "D": "Tucked it under"
+    },
+    "answer": "A",
+    "sourcePages": [
+      5
+    ]
+  },
+  {
+    "id": "ch4_q085",
+    "question": "What animal did Jane turn and see about ninety feet away?",
+    "options": {
+      "A": "A young male lion",
+      "B": "A monkey",
+      "C": "A hedgehog",
+      "D": "A giraffe"
+    },
+    "answer": "A",
+    "sourcePages": [
+      5
+    ]
+  },
+  {
+    "id": "ch4_q086",
+    "question": "About how far away was the young male lion (as stated)?",
+    "options": {
+      "A": "About nine feet",
+      "B": "About nine miles",
+      "C": "About nine hundred feet",
+      "D": "About ninety feet"
+    },
+    "answer": "D",
+    "sourcePages": [
+      5
+    ]
+  },
+  {
+    "id": "ch4_q087",
+    "question": "What did Jane tell Gillian to do when they saw the lion?",
+    "options": {
+      "A": "Run into the thicket",
+      "B": "Throw stones",
+      "C": "Walk calmly across the gorge and climb up onto the plain",
+      "D": "Shout loudly"
+    },
+    "answer": "C",
+    "sourcePages": [
+      5
+    ]
+  },
+  {
+    "id": "ch4_q088",
+    "question": "How far did the lion follow them (as stated)?",
+    "options": {
+      "A": "About thirty feet",
+      "B": "About three hundred feet",
+      "C": "He did not follow at all",
+      "D": "About three miles"
+    },
+    "answer": "B",
+    "sourcePages": [
+      5
+    ]
+  },
+  {
+    "id": "ch4_q089",
+    "question": "What did Louis later tell Jane about their choice?",
+    "options": {
+      "A": "They should have hidden",
+      "B": "They should have stayed still",
+      "C": "They had done the right thing",
+      "D": "They should have chased the lion"
+    },
+    "answer": "C",
+    "sourcePages": [
+      5
+    ]
+  },
+  {
+    "id": "ch4_q090",
+    "question": "How did Jane feel about leaving when the three months were up?",
+    "options": {
+      "A": "She was relieved",
+      "B": "She felt indifferent",
+      "C": "She hated leaving",
+      "D": "She celebrated immediately"
+    },
+    "answer": "C",
+    "sourcePages": [
+      5
+    ]
+  },
+  {
+    "id": "ch4_q091",
+    "question": "After returning to Nairobi, where did Jane work all day?",
+    "options": {
+      "A": "In a beach restaurant",
+      "B": "At a desk in Louis’s cluttered office",
+      "C": "On a ship’s deck",
+      "D": "In a school classroom"
+    },
+    "answer": "B",
+    "sourcePages": [
+      5
+    ]
+  },
+  {
+    "id": "ch4_q092",
+    "question": "Where did Jane move to live in Nairobi (as stated)?",
+    "options": {
+      "A": "One of the museum staff flats",
+      "B": "A cabin on the Kenya Castle",
+      "C": "A hotel in Cape Town",
+      "D": "A tent at Olduvai"
+    },
+    "answer": "A",
+    "sourcePages": [
+      5
+    ]
+  },
+  {
+    "id": "ch4_q093",
+    "question": "Jane lived among people knowledgeable about what kinds of animals?",
+    "options": {
+      "A": "Only sea animals",
+      "B": "Only farm animals",
+      "C": "Only birds of Europe",
+      "D": "African mammals, birds, reptiles, and insects"
+    },
+    "answer": "D",
+    "sourcePages": [
+      5
+    ]
+  },
+  {
+    "id": "ch4_q094",
+    "question": "Who came out from England to share the flat with Jane?",
+    "options": {
+      "A": "Clo",
+      "B": "Gillian",
+      "C": "Sally",
+      "D": "Mary"
+    },
+    "answer": "C",
+    "sourcePages": [
+      5
+    ]
+  },
+  {
+    "id": "ch4_q095",
+    "question": "What job had Sally become (as stated)?",
+    "options": {
+      "A": "A ship captain",
+      "B": "A paleontologist",
+      "C": "A nurse",
+      "D": "A teacher"
+    },
+    "answer": "D",
+    "sourcePages": [
+      5
+    ]
+  },
+  {
+    "id": "ch4_q096",
+    "question": "What ages did Sally teach (as stated)?",
+    "options": {
+      "A": "Ten- to twelve-year-old children",
+      "B": "Two- to three-year-old children",
+      "C": "Five- to six-year-old children",
+      "D": "University students"
+    },
+    "answer": "C",
+    "sourcePages": [
+      5
+    ]
+  },
+  {
+    "id": "ch4_q097",
+    "question": "What kind of animals did people keep bringing to Jane (as described)?",
+    "options": {
+      "A": "Only zoo animals with keepers",
+      "B": "Only trained pets",
+      "C": "Orphaned or rescued animals needing a home",
+      "D": "Only farm animals"
+    },
+    "answer": "C",
+    "sourcePages": [
+      5
+    ]
+  },
+  {
+    "id": "ch4_q098",
+    "question": "What animal came first (as highlighted)?",
+    "options": {
+      "A": "A leopard named George",
+      "B": "A rhino named Kobi",
+      "C": "A lion named Kip",
+      "D": "A bush baby named Levi"
+    },
+    "answer": "D",
+    "sourcePages": [
+      5
+    ]
+  },
+  {
+    "id": "ch4_q099",
+    "question": "A bush baby is also called what (as stated)?",
+    "options": {
+      "A": "A mongoose",
+      "B": "A wolfhound",
+      "C": "A galago",
+      "D": "A cocker spaniel"
+    },
+    "answer": "C",
+    "sourcePages": [
+      5
+    ]
+  },
+  {
+    "id": "ch4_q100",
+    "question": "How is a bush baby described (as stated)?",
+    "options": {
+      "A": "A large cat related to lions",
+      "B": "A reptile related to snakes",
+      "C": "A bird related to eagles",
+      "D": "A small squirrel-like animal related to a monkey"
+    },
+    "answer": "D",
+    "sourcePages": [
+      5
+    ]
+  },
+  {
+    "id": "ch4_q101",
+    "question": "Which features are mentioned for bush babies?",
+    "options": {
+      "A": "Scales and horns",
+      "B": "Huge ears and large, round eyes",
+      "C": "Hooves and antlers",
+      "D": "Feathers and beaks"
+    },
+    "answer": "B",
+    "sourcePages": [
+      5
+    ]
+  },
+  {
+    "id": "ch4_q102",
+    "question": "What kind of sound do bush babies make at night (as described)?",
+    "options": {
+      "A": "A deep roaring sound",
+      "B": "A loud wailing sound like crying babies",
+      "C": "A soft purring sound",
+      "D": "A clicking sound"
+    },
+    "answer": "B",
+    "sourcePages": [
+      5
+    ]
+  },
+  {
+    "id": "ch4_q103",
+    "question": "Where did Levi mostly sleep during the daytime (as described)?",
+    "options": {
+      "A": "In a cage at the zoo",
+      "B": "In a nest in acacia trees",
+      "C": "Under the ship’s stairs",
+      "D": "In a large gourd on top of a cupboard in Louis’s office"
+    },
+    "answer": "D",
+    "sourcePages": [
+      5
+    ]
+  },
+  {
+    "id": "ch4_q104",
+    "question": "When Levi woke and saw a newcomer, what did he sometimes do?",
+    "options": {
+      "A": "Hide under the bed for hours",
+      "B": "Swim away",
+      "C": "Run into the street",
+      "D": "Leap and land on the newcomer’s shoulders"
+    },
+    "answer": "D",
+    "sourcePages": [
+      5
+    ]
+  },
+  {
+    "id": "ch4_q105",
+    "question": "What animal did Jane next acquire after Levi (as stated)?",
+    "options": {
+      "A": "A rhino named Tana",
+      "B": "A dolphin named Hobo",
+      "C": "A velvet monkey named Kobi",
+      "D": "A giraffe named Clo"
+    },
+    "answer": "C",
+    "sourcePages": [
+      6
+    ]
+  },
+  {
+    "id": "ch4_q106",
+    "question": "What other animal did Jane acquire along with Kobi (as stated)?",
+    "options": {
+      "A": "A crocodile",
+      "B": "A dwarf mongoose named Kip",
+      "C": "A lion cub",
+      "D": "An elephant calf"
+    },
+    "answer": "B",
+    "sourcePages": [
+      6
+    ]
+  },
+  {
+    "id": "ch4_q107",
+    "question": "Where were Kobi and Kip being sold when Jane got them (as stated)?",
+    "options": {
+      "A": "At a school classroom",
+      "B": "In a museum exhibit",
+      "C": "Tied onto stalls at a local market",
+      "D": "On a passenger liner"
+    },
+    "answer": "C",
+    "sourcePages": [
+      6
+    ]
+  },
+  {
+    "id": "ch4_q108",
+    "question": "How did Kobi often sit with Kip (as described)?",
+    "options": {
+      "A": "Hiding from Kip",
+      "B": "Ignoring Kip completely",
+      "C": "Chasing Kip away",
+      "D": "Holding Kip in his arms"
+    },
+    "answer": "D",
+    "sourcePages": [
+      6
+    ]
+  },
+  {
+    "id": "ch4_q109",
+    "question": "What name is given as a wife for Kobi?",
+    "options": {
+      "A": "Nanky-Poo",
+      "B": "Levi",
+      "C": "Lettuce",
+      "D": "Beira"
+    },
+    "answer": "C",
+    "sourcePages": [
+      6
+    ]
+  },
+  {
+    "id": "ch4_q110",
+    "question": "What name is given as a wife for Kip?",
+    "options": {
+      "A": "Mrs. Clo",
+      "B": "Mrs. Gillian",
+      "C": "Mrs. Kip",
+      "D": "Mrs. Mary"
+    },
+    "answer": "C",
+    "sourcePages": [
+      6
+    ]
+  },
+  {
+    "id": "ch4_q111",
+    "question": "Which additional small animal did they ‘somehow’ get (as stated)?",
+    "options": {
+      "A": "A rhinoceros",
+      "B": "A giraffe",
+      "C": "A hedgehog",
+      "D": "A shark"
+    },
+    "answer": "C",
+    "sourcePages": [
+      6
+    ]
+  },
+  {
+    "id": "ch4_q112",
+    "question": "What did Sally contribute (as stated)?",
+    "options": {
+      "A": "A white and black rat rescued from the school lab",
+      "B": "A fossil skull",
+      "C": "A Land Rover",
+      "D": "A leopard trap"
+    },
+    "answer": "A",
+    "sourcePages": [
+      6
+    ]
+  },
+  {
+    "id": "ch4_q113",
+    "question": "Which dog is described as a beautiful white-and-lemon cocker spaniel?",
+    "options": {
+      "A": "Tana",
+      "B": "Kip",
+      "C": "Hobo",
+      "D": "Kobi"
+    },
+    "answer": "A",
+    "sourcePages": [
+      6
+    ]
+  },
+  {
+    "id": "ch4_q114",
+    "question": "Which dog is described as a springer spaniel looked after for a friend?",
+    "options": {
+      "A": "Nanky-Poo",
+      "B": "Tana",
+      "C": "Hobo",
+      "D": "Levi"
+    },
+    "answer": "C",
+    "sourcePages": [
+      6
+    ]
+  },
+  {
+    "id": "ch4_q115",
+    "question": "What kind of cat is mentioned as another pet?",
+    "options": {
+      "A": "A Siamese cat named Nanky-Poo",
+      "B": "A black cat named George",
+      "C": "A Persian cat named Rusty",
+      "D": "A tabby cat named Clo"
+    },
+    "answer": "A",
+    "sourcePages": [
+      6
+    ]
+  },
+  {
+    "id": "ch4_q116",
+    "question": "Where would Jane and Sally sometimes drive with their animals (as stated)?",
+    "options": {
+      "A": "Ngorongoro Crater",
+      "B": "Cape Horn",
+      "C": "Langata Forest",
+      "D": "The Canary Isles"
+    },
+    "answer": "C",
+    "sourcePages": [
+      6
+    ]
+  },
+  {
+    "id": "ch4_q117",
+    "question": "Langata Forest is described as being near where who lived?",
+    "options": {
+      "A": "Karl von Frisch",
+      "B": "Louis Leakey and his family",
+      "C": "Konrad Lorenz",
+      "D": "Doctor Dolittle"
+    },
+    "answer": "B",
+    "sourcePages": [
+      6
+    ]
+  },
+  {
+    "id": "ch4_q118",
+    "question": "When Jane opened the car door in the forest, what happened?",
+    "options": {
+      "A": "None of the animals moved",
+      "B": "All the animals tumbled out (except some that stayed in the car/home)",
+      "C": "Only the cat left",
+      "D": "Only the rat left"
+    },
+    "answer": "B",
+    "sourcePages": [
+      6
+    ]
+  },
+  {
+    "id": "ch4_q119",
+    "question": "Which animal is said to have stayed in the car when others tumbled out?",
+    "options": {
+      "A": "Tana",
+      "B": "Nanky-Poo",
+      "C": "Levi",
+      "D": "Hobo"
+    },
+    "answer": "B",
+    "sourcePages": [
+      6
+    ]
+  },
+  {
+    "id": "ch4_q120",
+    "question": "Which two animals are said to have stayed at home in that scene?",
+    "options": {
+      "A": "The lion and the rhino",
+      "B": "The giraffe and the leopard",
+      "C": "The rat and the hedgehog",
+      "D": "The dolphins and the sharks"
+    },
+    "answer": "C",
+    "sourcePages": [
+      6
+    ]
+  },
+  {
+    "id": "ch4_q121",
+    "question": "What happened the moment Jane started the engine (as described)?",
+    "options": {
+      "A": "They all came running back",
+      "B": "They all fell asleep",
+      "C": "They all climbed trees",
+      "D": "They all wandered away"
+    },
+    "answer": "A",
+    "sourcePages": [
+      6
+    ]
+  },
+  {
+    "id": "ch4_q122",
+    "question": "Why did Jane say it was hard for tamed wild animals to go back to the wild?",
+    "options": {
+      "A": "Because people forbid it",
+      "B": "Once caught and tamed, they can’t cope well with the wild again",
+      "C": "Because wild animals never learn",
+      "D": "Because forests were too small"
+    },
+    "answer": "B",
+    "sourcePages": [
+      6
+    ]
+  },
+  {
+    "id": "ch4_q123",
+    "question": "Which two animals did manage to leave (as stated)?",
+    "options": {
+      "A": "Levi and Nanky-Poo",
+      "B": "Kobi and Kip",
+      "C": "The hedgehog (when grown) and Mrs. Kip",
+      "D": "Tana and Hobo"
+    },
+    "answer": "C",
+    "sourcePages": [
+      6
+    ]
+  },
+  {
+    "id": "ch4_q124",
+    "question": "What did Kip do when given the chance to leave (as stated)?",
+    "options": {
+      "A": "He ran away immediately",
+      "B": "He flew away",
+      "C": "He hid in a gourd",
+      "D": "He refused to leave"
+    },
+    "answer": "D",
+    "sourcePages": [
+      6
+    ]
+  },
+  {
+    "id": "ch4_q125",
+    "question": "Where did Kip eventually live for many years (as stated)?",
+    "options": {
+      "A": "Cape Town in South Africa",
+      "B": "Bournemouth in England",
+      "C": "Mombasa in Kenya",
+      "D": "Cologne in Germany"
+    },
+    "answer": "B",
+    "sourcePages": [
+      6
+    ]
+  },
+  {
+    "id": "ch4_q126",
+    "question": "According to the chapter, wild animals kept as pets are adapted to live where?",
+    "options": {
+      "A": "Only on ships",
+      "B": "In the wild",
+      "C": "Only in cages",
+      "D": "In city apartments"
+    },
+    "answer": "B",
+    "sourcePages": [
+      7
+    ]
+  },
+  {
+    "id": "ch4_q127",
+    "question": "Why can’t most wild animals cope with human ways as well as dogs and cats?",
+    "options": {
+      "A": "They are adapted for the wild and often come to sad ends",
+      "B": "They dislike food",
+      "C": "They prefer cinemas",
+      "D": "They can’t see at all"
+    },
+    "answer": "A",
+    "sourcePages": [
+      7
+    ]
+  },
+  {
+    "id": "ch4_q128",
+    "question": "What happened to Kip one cold November night (as highlighted)?",
+    "options": {
+      "A": "He got into the street and vanished",
+      "B": "He became a teacher",
+      "C": "He dug up fossils",
+      "D": "He sailed to Beira"
+    },
+    "answer": "A",
+    "sourcePages": [
+      7
+    ]
+  },
+  {
+    "id": "ch4_q129",
+    "question": "What kind of dog did Leakey and Jane search for the body of (as stated)?",
+    "options": {
+      "A": "A springer spaniel",
+      "B": "An Irish wolfhound",
+      "C": "A cocker spaniel",
+      "D": "A Siamese cat"
+    },
+    "answer": "B",
+    "sourcePages": [
+      7
+    ]
+  },
+  {
+    "id": "ch4_q130",
+    "question": "What animal had taken the Irish wolfhound the night before?",
+    "options": {
+      "A": "A hyena",
+      "B": "A leopard",
+      "C": "A lion",
+      "D": "A rhino"
+    },
+    "answer": "B",
+    "sourcePages": [
+      7
+    ]
+  },
+  {
+    "id": "ch4_q131",
+    "question": "How did Louis track the leopard’s path (as described)?",
+    "options": {
+      "A": "By listening for roars",
+      "B": "By using a compass only",
+      "C": "By watching birds fly",
+      "D": "By following tracks and a trail of dried blood"
+    },
+    "answer": "D",
+    "sourcePages": [
+      7
+    ]
+  },
+  {
+    "id": "ch4_q132",
+    "question": "Where did they find the wolfhound’s body had been dragged?",
+    "options": {
+      "A": "Back to the museum",
+      "B": "Inside a cave",
+      "C": "Into the ocean",
+      "D": "Some way up a tree"
+    },
+    "answer": "D",
+    "sourcePages": [
+      7
+    ]
+  },
+  {
+    "id": "ch4_q133",
+    "question": "How did Jane feel while looking among branches and undergrowth for the leopard?",
+    "options": {
+      "A": "She laughed loudly",
+      "B": "The hair stood up on the back of her neck",
+      "C": "She felt nothing",
+      "D": "She felt sleepy"
+    },
+    "answer": "B",
+    "sourcePages": [
+      7
+    ]
+  },
+  {
+    "id": "ch4_q134",
+    "question": "What plan had Louis organized for troublesome leopards near homes and parks?",
+    "options": {
+      "A": "Move them into the museum office",
+      "B": "Train them as pets",
+      "C": "Ignore them completely",
+      "D": "Capture them and release them in a national park"
+    },
+    "answer": "D",
+    "sourcePages": [
+      7
+    ]
+  },
+  {
+    "id": "ch4_q135",
+    "question": "How close was the live trap placed to the dead hound (as described)?",
+    "options": {
+      "A": "Within about three hundred feet",
+      "B": "Within three feet",
+      "C": "Within three miles",
+      "D": "On another continent"
+    },
+    "answer": "A",
+    "sourcePages": [
+      7
+    ]
+  },
+  {
+    "id": "ch4_q136",
+    "question": "How did Louis hope the leopard would be captured?",
+    "options": {
+      "A": "Fall asleep in the sun",
+      "B": "Chase a rhino away",
+      "C": "Jump into the ocean",
+      "D": "Follow the trail, enter the trap, and be captured"
+    },
+    "answer": "D",
+    "sourcePages": [
+      7
+    ]
+  },
+  {
+    "id": "ch4_q137",
+    "question": "What did Jane watch the next morning (as described)?",
+    "options": {
+      "A": "Hyenas building a nest",
+      "B": "A rhino learning to punt",
+      "C": "A giraffe boarding a ship",
+      "D": "The leopard in the trap being loaded into a truck"
+    },
+    "answer": "D",
+    "sourcePages": [
+      7
+    ]
+  },
+  {
+    "id": "ch4_q138",
+    "question": "Where was the leopard being taken (as described)?",
+    "options": {
+      "A": "To a city zoo",
+      "B": "To a school laboratory",
+      "C": "To new hunting grounds",
+      "D": "To a ship back to England"
+    },
+    "answer": "C",
+    "sourcePages": [
+      7
+    ]
+  },
+  {
+    "id": "ch4_q139",
+    "question": "In the trap, how did the leopard behave toward people (as described)?",
+    "options": {
+      "A": "He sang",
+      "B": "He purred happily",
+      "C": "He wagged his tail",
+      "D": "He spat and snarled through the bars"
+    },
+    "answer": "D",
+    "sourcePages": [
+      7
+    ]
+  },
+  {
+    "id": "ch4_q140",
+    "question": "Why did Jane worry even after the leopard was released?",
+    "options": {
+      "A": "Leopards never survive in forests",
+      "B": "Leopards cannot hunt",
+      "C": "Leopards are territorial and may have to battle other males",
+      "D": "Leopards only eat plants"
+    },
+    "answer": "C",
+    "sourcePages": [
+      7
+    ]
+  },
+  {
+    "id": "ch4_q141",
+    "question": "After working at the museum for how long had Jane saved enough money to surprise her mother?",
+    "options": {
+      "A": "Nine days",
+      "B": "Nine years",
+      "C": "One week",
+      "D": "Nine months"
+    },
+    "answer": "D",
+    "sourcePages": [
+      7
+    ]
+  },
+  {
+    "id": "ch4_q142",
+    "question": "How did Jane’s mother travel to visit her in Africa (as stated)?",
+    "options": {
+      "A": "By plane",
+      "B": "By train from Mombasa",
+      "C": "By canoe",
+      "D": "By bicycle"
+    },
+    "answer": "A",
+    "sourcePages": [
+      7
+    ]
+  },
+  {
+    "id": "ch4_q143",
+    "question": "What did Jane send to pay for her mother’s visit?",
+    "options": {
+      "A": "A Land Rover",
+      "B": "A check",
+      "C": "A fossil skull",
+      "D": "A leopard trap"
+    },
+    "answer": "B",
+    "sourcePages": [
+      7
+    ]
+  },
+  {
+    "id": "ch4_q144",
+    "question": "What did Louis Leakey value most in his staff (as stated)?",
+    "options": {
+      "A": "Movie star fame",
+      "B": "Fancy clothes",
+      "C": "Knowledge, hard work, and dedication",
+      "D": "Royal titles"
+    },
+    "answer": "C",
+    "sourcePages": [
+      7
+    ]
+  },
+  {
+    "id": "ch4_q145",
+    "question": "What career could Jane have pursued if she stayed on at the museum?",
+    "options": {
+      "A": "Become a fashion designer",
+      "B": "Become a restaurant owner",
+      "C": "Become a paleontologist",
+      "D": "Become a ship captain"
+    },
+    "answer": "C",
+    "sourcePages": [
+      8
+    ]
+  },
+  {
+    "id": "ch4_q146",
+    "question": "Jane still wanted to work with what kind of animals?",
+    "options": {
+      "A": "Only sea animals",
+      "B": "Living animals",
+      "C": "Only dead animals",
+      "D": "Only domestic cats"
+    },
+    "answer": "B",
+    "sourcePages": [
+      8
+    ]
+  },
+  {
+    "id": "ch4_q147",
+    "question": "What did Jane want to uncover through patient observation?",
+    "options": {
+      "A": "Secrets of wild animals’ lives",
+      "B": "New kinds of ships",
+      "C": "Gold coins",
+      "D": "A hidden city"
+    },
+    "answer": "A",
+    "sourcePages": [
+      8
+    ]
+  },
+  {
+    "id": "ch4_q148",
+    "question": "Jane wanted to come as close as possible to talking to animals like whom?",
+    "options": {
+      "A": "Sherlock Holmes",
+      "B": "King Arthur",
+      "C": "Doctor Dolittle",
+      "D": "Robin Hood"
+    },
+    "answer": "C",
+    "sourcePages": [
+      8
+    ]
+  },
+  {
+    "id": "ch4_q149",
+    "question": "Jane wanted to move among animals without fear like whom?",
+    "options": {
+      "A": "Tarzan",
+      "B": "Mowgli",
+      "C": "Peter Pan",
+      "D": "Hercules"
+    },
+    "answer": "A",
+    "sourcePages": [
+      8
+    ]
+  },
+  {
+    "id": "ch4_q150",
+    "question": "Louis Leakey often talked about chimpanzees living where (as stated)?",
+    "options": {
+      "A": "On the shores of a far-off lake in Tanganyika",
+      "B": "In the Canary Isles",
+      "C": "In Bournemouth gardens",
+      "D": "In Cape Town harbors"
+    },
+    "answer": "A",
+    "sourcePages": [
+      8
+    ]
+  },
+  {
+    "id": "ch4_q151",
+    "question": "How did Louis describe those chimpanzees compared with men (as stated)?",
+    "options": {
+      "A": "They were much weaker than men",
+      "B": "They were smaller than mice",
+      "C": "They could not move",
+      "D": "They were much stronger than men"
+    },
+    "answer": "D",
+    "sourcePages": [
+      8
+    ]
+  },
+  {
+    "id": "ch4_q152",
+    "question": "Why was Louis eager to study chimpanzees (as stated)?",
+    "options": {
+      "A": "To use them for racing",
+      "B": "To learn about our own Stone Age ancestors, since chimps and humans are closely related",
+      "C": "To train them for films",
+      "D": "To replace museum staff"
+    },
+    "answer": "B",
+    "sourcePages": [
+      8
+    ]
+  },
+  {
+    "id": "ch4_q153",
+    "question": "When Jane told Louis she wanted to try, what did he say first (as quoted)?",
+    "options": {
+      "A": "‘You need a ship ticket.’",
+      "B": "‘You must leave immediately.’",
+      "C": "‘I’ve been waiting for you to tell me that.’",
+      "D": "‘Never mention chimpanzees again.’"
+    },
+    "answer": "C",
+    "sourcePages": [
+      9
+    ]
+  },
+  {
+    "id": "ch4_q154",
+    "question": "What kind of mind did Louis say he wanted for the chimp study?",
+    "options": {
+      "A": "A mind ‘uncluttered by theories’",
+      "B": "A mind that never observes",
+      "C": "A mind trained only in accounting",
+      "D": "A mind full of theories only"
+    },
+    "answer": "A",
+    "sourcePages": [
+      9
+    ]
+  },
+  {
+    "id": "ch4_q155",
+    "question": "What did Louis want the chosen person to do carefully?",
+    "options": {
+      "A": "Build roads",
+      "B": "Paint pictures of animals",
+      "C": "Sell fossils",
+      "D": "Watch carefully and record accurately"
+    },
+    "answer": "D",
+    "sourcePages": [
+      9
+    ]
+  },
+  {
+    "id": "ch4_q156",
+    "question": "Louis preferred someone who truly wanted to do what?",
+    "options": {
+      "A": "Work only in an office",
+      "B": "Become a ship engineer",
+      "C": "Avoid animals entirely",
+      "D": "Live among the apes and learn their behavior"
+    },
+    "answer": "D",
+    "sourcePages": [
+      9
+    ]
+  },
+  {
+    "id": "ch4_q157",
+    "question": "Above all, what quality did Louis say he needed?",
+    "options": {
+      "A": "Fluency in many languages",
+      "B": "Endless patience",
+      "C": "Great wealth",
+      "D": "Perfect singing voice"
+    },
+    "answer": "B",
+    "sourcePages": [
+      9
+    ]
+  },
+  {
+    "id": "ch4_q158",
+    "question": "What did Louis warn Jane about the chimpanzee task?",
+    "options": {
+      "A": "It would take only one day",
+      "B": "It would happen in London only",
+      "C": "It would be easy and safe",
+      "D": "It would be long and difficult"
+    },
+    "answer": "D",
+    "sourcePages": [
+      9
+    ]
+  },
+  {
+    "id": "ch4_q159",
+    "question": "If Jane succeeded, what did Louis say she would have to do?",
+    "options": {
+      "A": "Buy a passenger liner",
+      "B": "Move to Cape Town permanently",
+      "C": "Stop observing animals",
+      "D": "Go to a university and get a degree"
+    },
+    "answer": "D",
+    "sourcePages": [
+      9
+    ]
+  },
+  {
+    "id": "ch4_q160",
+    "question": "Before Jane could begin, what did Louis need to do (as stated)?",
+    "options": {
+      "A": "Capture another leopard",
+      "B": "Find or raise the money needed",
+      "C": "Train a rhino",
+      "D": "Build a new museum"
+    },
+    "answer": "B",
+    "sourcePages": [
+      9
+    ]
+  },
+  {
+    "id": "ch4_q161",
+    "question": "What did Jane and Louis decide was best for her to do next?",
+    "options": {
+      "A": "Return to the Canary Isles",
+      "B": "Go back to England to learn all she could about chimpanzees",
+      "C": "Stay at Olduvai for another year",
+      "D": "Open a restaurant in Nairobi"
+    },
+    "answer": "B",
+    "sourcePages": [
+      9
+    ]
+  },
+  {
+    "id": "ch4_q162",
+    "question": "How did Jane and her mother travel back together?",
+    "options": {
+      "A": "By bus",
+      "B": "By boat",
+      "C": "By airplane",
+      "D": "By canoe"
+    },
+    "answer": "B",
+    "sourcePages": [
+      9
+    ]
+  },
+  {
+    "id": "ch4_q163",
+    "question": "On the way back, they traveled through which canal (as highlighted)?",
+    "options": {
+      "A": "Corinth Canal",
+      "B": "The Suez Canal",
+      "C": "Erie Canal",
+      "D": "Panama Canal"
+    },
+    "answer": "B",
+    "sourcePages": [
+      9
+    ]
+  },
+  {
+    "id": "ch4_q164",
+    "question": "Which two places are mentioned as ports of call on the return trip?",
+    "options": {
+      "A": "Beira and Durban",
+      "B": "Mombasa and Nairobi",
+      "C": "Seronera and Ngorongoro",
+      "D": "Aden and Barcelona"
+    },
+    "answer": "D",
+    "sourcePages": [
+      9
+    ]
+  },
+  {
+    "id": "ch4_q165",
+    "question": "When Jane got back to London, how long had it been since she set out (as stated)?",
+    "options": {
+      "A": "One year",
+      "B": "Five years",
+      "C": "One month",
+      "D": "Ten years"
+    },
+    "answer": "A",
+    "sourcePages": [
+      9
+    ]
+  },
+  {
+    "id": "ch4_q166",
+    "question": "By the time she returned to London, Jane says she had been all around what?",
+    "options": {
+      "A": "The African continent",
+      "B": "Only South Africa",
+      "C": "Only Kenya",
+      "D": "Only the Canary Isles"
+    },
+    "answer": "A",
+    "sourcePages": [
+      9
+    ]
+  }
+]

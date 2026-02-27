@@ -13,7 +13,7 @@ export default function Home() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 w-full">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 w-full">
           <Link
             href="/chapter-1"
             className="group relative overflow-hidden rounded-xl bg-white p-8 shadow-lg transition-all hover:shadow-2xl hover:-translate-y-1"
@@ -60,6 +60,134 @@ export default function Home() {
                 90 questions covering all topics from Chapter 2
               </p>
               <div className="flex items-center text-green-600 font-medium">
+                Start Quiz
+                <svg
+                  className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth={2}
+                    d="M9 5l7 7-7 7"
+                  />
+                </svg>
+              </div>
+            </div>
+          </Link>
+
+          <Link
+            href="/chapter-3"
+            className="group relative overflow-hidden rounded-xl bg-white p-8 shadow-lg transition-all hover:shadow-2xl hover:-translate-y-1"
+          >
+            <div className="absolute top-0 right-0 w-32 h-32 bg-purple-500 rounded-full -mr-16 -mt-16 opacity-10 group-hover:opacity-20 transition-opacity" />
+            <div className="relative">
+              <div className="text-4xl font-bold text-purple-600 mb-2">03</div>
+              <h2 className="text-2xl font-semibold text-gray-900 mb-3">
+                Chapter 3 Quiz
+              </h2>
+              <p className="text-gray-600 mb-4">
+                100 questions covering all topics from Chapter 3
+              </p>
+              <div className="flex items-center text-purple-600 font-medium">
+                Start Quiz
+                <svg
+                  className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth={2}
+                    d="M9 5l7 7-7 7"
+                  />
+                </svg>
+              </div>
+            </div>
+          </Link>
+
+          <Link
+            href="/chapter-4"
+            className="group relative overflow-hidden rounded-xl bg-white p-8 shadow-lg transition-all hover:shadow-2xl hover:-translate-y-1"
+          >
+            <div className="absolute top-0 right-0 w-32 h-32 bg-orange-500 rounded-full -mr-16 -mt-16 opacity-10 group-hover:opacity-20 transition-opacity" />
+            <div className="relative">
+              <div className="text-4xl font-bold text-orange-600 mb-2">04</div>
+              <h2 className="text-2xl font-semibold text-gray-900 mb-3">
+                Chapter 4 Quiz
+              </h2>
+              <p className="text-gray-600 mb-4">
+                166 questions covering all topics from Chapter 4
+              </p>
+              <div className="flex items-center text-orange-600 font-medium">
+                Start Quiz
+                <svg
+                  className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth={2}
+                    d="M9 5l7 7-7 7"
+                  />
+                </svg>
+              </div>
+            </div>
+          </Link>
+
+          <Link
+            href="/chapter-5"
+            className="group relative overflow-hidden rounded-xl bg-white p-8 shadow-lg transition-all hover:shadow-2xl hover:-translate-y-1"
+          >
+            <div className="absolute top-0 right-0 w-32 h-32 bg-pink-500 rounded-full -mr-16 -mt-16 opacity-10 group-hover:opacity-20 transition-opacity" />
+            <div className="relative">
+              <div className="text-4xl font-bold text-pink-600 mb-2">05</div>
+              <h2 className="text-2xl font-semibold text-gray-900 mb-3">
+                Chapter 5 Quiz
+              </h2>
+              <p className="text-gray-600 mb-4">
+                120 questions covering all topics from Chapter 5
+              </p>
+              <div className="flex items-center text-pink-600 font-medium">
+                Start Quiz
+                <svg
+                  className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth={2}
+                    d="M9 5l7 7-7 7"
+                  />
+                </svg>
+              </div>
+            </div>
+          </Link>
+
+          <Link
+            href="/chapter-6"
+            className="group relative overflow-hidden rounded-xl bg-white p-8 shadow-lg transition-all hover:shadow-2xl hover:-translate-y-1"
+          >
+            <div className="absolute top-0 right-0 w-32 h-32 bg-teal-500 rounded-full -mr-16 -mt-16 opacity-10 group-hover:opacity-20 transition-opacity" />
+            <div className="relative">
+              <div className="text-4xl font-bold text-teal-600 mb-2">06</div>
+              <h2 className="text-2xl font-semibold text-gray-900 mb-3">
+                Chapter 6 Quiz
+              </h2>
+              <p className="text-gray-600 mb-4">
+                150 questions covering all topics from Chapter 6
+              </p>
+              <div className="flex items-center text-teal-600 font-medium">
                 Start Quiz
                 <svg
                   className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform"

@@ -1,0 +1,2102 @@
+[
+  {
+    "id": "ch6_q001",
+    "question": "Who greeted Jane and her mother when they arrived at the park?",
+    "options": {
+      "A": "A zoo keeper",
+      "B": "A museum botanist",
+      "C": "Two British soldiers",
+      "D": "Two African game scouts"
+    },
+    "answer": "D",
+    "sourcePages": [
+      1
+    ]
+  },
+  {
+    "id": "ch6_q002",
+    "question": "How large an area were the scouts responsible for protecting (as stated)?",
+    "options": {
+      "A": "Thirty square miles",
+      "B": "Three hundred square miles",
+      "C": "Thirteen square miles",
+      "D": "Three square miles"
+    },
+    "answer": "A",
+    "sourcePages": [
+      1
+    ]
+  },
+  {
+    "id": "ch6_q003",
+    "question": "What kind of tent did Jane and her mother put up?",
+    "options": {
+      "A": "A bamboo hut",
+      "B": "An old ex-army tent",
+      "C": "A stone shelter",
+      "D": "A modern camper trailer"
+    },
+    "answer": "B",
+    "sourcePages": [
+      1
+    ]
+  },
+  {
+    "id": "ch6_q004",
+    "question": "Near which stream did they choose their campsite?",
+    "options": {
+      "A": "The Seronera River",
+      "B": "The Congo Stream",
+      "C": "The Kakombe Stream",
+      "D": "The Victoria Creek"
+    },
+    "answer": "C",
+    "sourcePages": [
+      1
+    ]
+  },
+  {
+    "id": "ch6_q005",
+    "question": "Where had they found their cook Dominic before setting out?",
+    "options": {
+      "A": "London",
+      "B": "Kigoma",
+      "C": "Mombasa",
+      "D": "Nairobi"
+    },
+    "answer": "B",
+    "sourcePages": [
+      1
+    ]
+  },
+  {
+    "id": "ch6_q006",
+    "question": "Who was Dominic in the camp setup?",
+    "options": {
+      "A": "A game scout",
+      "B": "The cook",
+      "C": "A botanist",
+      "D": "A photographer"
+    },
+    "answer": "B",
+    "sourcePages": [
+      1
+    ]
+  },
+  {
+    "id": "ch6_q007",
+    "question": "Where did Dominic put up his tent relative to theirs?",
+    "options": {
+      "A": "Some distance from theirs, near the lake",
+      "B": "Inside their tent",
+      "C": "On top of a ridge far from water",
+      "D": "In a city hotel"
+    },
+    "answer": "A",
+    "sourcePages": [
+      1
+    ]
+  },
+  {
+    "id": "ch6_q008",
+    "question": "What had happened not long before that affected the open ridges and peaks?",
+    "options": {
+      "A": "A flood washed away the trees",
+      "B": "An earthquake split the ridge",
+      "C": "A snowstorm covered the ground",
+      "D": "A grass fire had burned away the vegetation"
+    },
+    "answer": "D",
+    "sourcePages": [
+      1
+    ]
+  },
+  {
+    "id": "ch6_q009",
+    "question": "What animal did Jane get very close to in the bushes?",
+    "options": {
+      "A": "A crocodile",
+      "B": "A zebra",
+      "C": "A red-gold bushbuck",
+      "D": "A lion"
+    },
+    "answer": "C",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch6_q010",
+    "question": "How did Jane know the bushbuck was female?",
+    "options": {
+      "A": "It was smaller than a goat",
+      "B": "It had stripes",
+      "C": "It lived in water",
+      "D": "It had no horns"
+    },
+    "answer": "D",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch6_q011",
+    "question": "What did the bushbuck do after staring at Jane?",
+    "options": {
+      "A": "It walked calmly toward camp",
+      "B": "It gave a loud barking call and bounded away",
+      "C": "It climbed a tree",
+      "D": "It fell asleep"
+    },
+    "answer": "B",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch6_q012",
+    "question": "From a high ridge, what did Jane look down into?",
+    "options": {
+      "A": "A valley with dark, thick forest",
+      "B": "A city street",
+      "C": "An ocean bay",
+      "D": "A sandy desert"
+    },
+    "answer": "A",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch6_q013",
+    "question": "What did Jane plan to do the next day after viewing the valley?",
+    "options": {
+      "A": "Ride horses",
+      "B": "Dig for fossils",
+      "C": "Look for chimpanzees",
+      "D": "Go to a concert"
+    },
+    "answer": "C",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch6_q014",
+    "question": "Who made a fire and cooked supper at dusk?",
+    "options": {
+      "A": "Louis Leakey",
+      "B": "Hassan",
+      "C": "Hugo van Lawick",
+      "D": "Dominic"
+    },
+    "answer": "D",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch6_q015",
+    "question": "Why were their possessions 'few and simple'?",
+    "options": {
+      "A": "The store was closed",
+      "B": "Louis had not managed to find very much money for the expedition",
+      "C": "They lost their luggage at sea",
+      "D": "They disliked cooking"
+    },
+    "answer": "B",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch6_q016",
+    "question": "What did Jane say they ate out of after supper preparations?",
+    "options": {
+      "A": "Fresh restaurant plates",
+      "B": "Silver bowls",
+      "C": "Cans",
+      "D": "Clay pots"
+    },
+    "answer": "C",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch6_q017",
+    "question": "What sound did baboons make as an alarm call (as written)?",
+    "options": {
+      "A": "\"Jambo!\"",
+      "B": "\"Chirp-chirp!\"",
+      "C": "\"Waa-hoo! Waa-shoo!\"",
+      "D": "\"Coo-coo!\""
+    },
+    "answer": "C",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch6_q018",
+    "question": "Who warned Jane not to travel about the mountains by herself (except near camp)?",
+    "options": {
+      "A": "The British game ranger in charge of Gombe",
+      "B": "A ship captain",
+      "C": "A London zookeeper",
+      "D": "A German family friend"
+    },
+    "answer": "A",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch6_q019",
+    "question": "How did the chimpanzees react when Jane and her guide(s) got too close at first?",
+    "options": {
+      "A": "They stayed asleep",
+      "B": "They walked up to greet her",
+      "C": "They threw food at her",
+      "D": "They ran off silently"
+    },
+    "answer": "D",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch6_q020",
+    "question": "What tool did Jane use to watch chimps from far away?",
+    "options": {
+      "A": "A tape recorder",
+      "B": "A microscope",
+      "C": "A telescope for stars",
+      "D": "Binoculars"
+    },
+    "answer": "D",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch6_q021",
+    "question": "Why was it hard to see chimps well at first?",
+    "options": {
+      "A": "They were too far away and the foliage was too thick",
+      "B": "She had no food",
+      "C": "It was always nighttime",
+      "D": "There were no trees"
+    },
+    "answer": "A",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch6_q022",
+    "question": "What problem did Jane have with her first guide Adolf?",
+    "options": {
+      "A": "He spoke no English",
+      "B": "He was very lazy and late in the morning",
+      "C": "He refused to walk",
+      "D": "He was afraid of water"
+    },
+    "answer": "B",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch6_q023",
+    "question": "Who replaced Adolf as a better helper (as stated)?",
+    "options": {
+      "A": "Hassan",
+      "B": "Hugo",
+      "C": "Rashidi",
+      "D": "Dominic"
+    },
+    "answer": "C",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch6_q024",
+    "question": "How did Jane describe typical chimp group size?",
+    "options": {
+      "A": "Only in pairs",
+      "B": "Hundreds in one troop",
+      "C": "Small groups of about six or less",
+      "D": "Always alone"
+    },
+    "answer": "C",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch6_q025",
+    "question": "When were chimps 'easy to find' according to Jane?",
+    "options": {
+      "A": "When many groups gathered at one big tree with delicious ripe fruit",
+      "B": "Only near towns",
+      "C": "Only during storms",
+      "D": "Only at night"
+    },
+    "answer": "A",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch6_q026",
+    "question": "How many different kinds of poisonous snakes did Jane mention?",
+    "options": {
+      "A": "Two",
+      "B": "Twelve",
+      "C": "Seven",
+      "D": "Five"
+    },
+    "answer": "C",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch6_q027",
+    "question": "Which large animal did Jane nearly encounter on the Peak early one morning?",
+    "options": {
+      "A": "A leopard",
+      "B": "A buffalo",
+      "C": "A giraffe",
+      "D": "A rhinoceros"
+    },
+    "answer": "B",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch6_q028",
+    "question": "What did Jane do when she realized the dark shape was a buffalo?",
+    "options": {
+      "A": "She threw stones",
+      "B": "She ran downhill",
+      "C": "She stood quite still",
+      "D": "She shouted loudly"
+    },
+    "answer": "C",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch6_q029",
+    "question": "According to Jane, many hunters fear buffalo more than what?",
+    "options": {
+      "A": "Zebras or gazelles",
+      "B": "Baboons or monkeys",
+      "C": "Birds or fish",
+      "D": "Lions or elephants"
+    },
+    "answer": "D",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch6_q030",
+    "question": "Why could the buffalo not smell Jane during that encounter?",
+    "options": {
+      "A": "The buffalo had a cold",
+      "B": "Jane was underwater",
+      "C": "There were flowers masking the scent",
+      "D": "The wind was blowing from him to her (toward her)"
+    },
+    "answer": "D",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch6_q031",
+    "question": "About how far away was Jane from the buffalo at one point (as stated)?",
+    "options": {
+      "A": "Ten feet",
+      "B": "Only ten yards",
+      "C": "One mile",
+      "D": "One hundred yards"
+    },
+    "answer": "B",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch6_q032",
+    "question": "How did Jane retreat from the buffalo?",
+    "options": {
+      "A": "By sprinting",
+      "B": "By climbing a tree",
+      "C": "Very slowly",
+      "D": "By crawling into water"
+    },
+    "answer": "C",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch6_q033",
+    "question": "Which nocturnal animals did Jane mention along with porcupines?",
+    "options": {
+      "A": "Civets",
+      "B": "Penguins",
+      "C": "Camels",
+      "D": "Dolphins"
+    },
+    "answer": "A",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch6_q034",
+    "question": "What did Jane say most often disturbed her vigils on the Peak?",
+    "options": {
+      "A": "Tourists",
+      "B": "Thunderstorms",
+      "C": "Insects",
+      "D": "Lions"
+    },
+    "answer": "C",
+    "sourcePages": [
+      5
+    ]
+  },
+  {
+    "id": "ch6_q035",
+    "question": "What did Jane say about leopards being dangerous?",
+    "options": {
+      "A": "They are always friendly",
+      "B": "They are not usually dangerous unless they have been wounded",
+      "C": "They never come near people",
+      "D": "They only eat plants"
+    },
+    "answer": "B",
+    "sourcePages": [
+      5
+    ]
+  },
+  {
+    "id": "ch6_q036",
+    "question": "Why was Jane frightened of leopards in those days?",
+    "options": {
+      "A": "Because of her earlier experience with the leopard and the wolfhound",
+      "B": "Because they lived in cities",
+      "C": "Because she had never heard of them",
+      "D": "Because leopards are noisy"
+    },
+    "answer": "A",
+    "sourcePages": [
+      5
+    ]
+  },
+  {
+    "id": "ch6_q037",
+    "question": "What sign did Jane find that a curious leopard had been sitting in a place?",
+    "options": {
+      "A": "Its pawprints in cement",
+      "B": "A pile of bananas",
+      "C": "Its droppings",
+      "D": "A scratched note"
+    },
+    "answer": "C",
+    "sourcePages": [
+      5
+    ]
+  },
+  {
+    "id": "ch6_q038",
+    "question": "What container did Jane keep on the Peak with kettle, sugar, coffee, and a mug?",
+    "options": {
+      "A": "A glass jar",
+      "B": "A little tin trunk",
+      "C": "A wooden chest",
+      "D": "A leather backpack"
+    },
+    "answer": "B",
+    "sourcePages": [
+      5
+    ]
+  },
+  {
+    "id": "ch6_q039",
+    "question": "What did Jane use the Peak supplies for after a long trek?",
+    "options": {
+      "A": "To feed hyenas",
+      "B": "To make a drink in the middle of the day",
+      "C": "To build a fireproof wall",
+      "D": "To signal ships"
+    },
+    "answer": "B",
+    "sourcePages": [
+      5
+    ]
+  },
+  {
+    "id": "ch6_q040",
+    "question": "What else did Jane keep on the Peak so she could sleep there?",
+    "options": {
+      "A": "A mattress",
+      "B": "A hammock",
+      "C": "A blanket",
+      "D": "A sleeping bag filled with feathers"
+    },
+    "answer": "C",
+    "sourcePages": [
+      5
+    ]
+  },
+  {
+    "id": "ch6_q041",
+    "question": "What did Jane do if she heard the coughing grunt of a leopard at night?",
+    "options": {
+      "A": "Played music loudly",
+      "B": "Prayed and pulled the blanket over her head",
+      "C": "Threw food at it",
+      "D": "Chased it away"
+    },
+    "answer": "B",
+    "sourcePages": [
+      5
+    ]
+  },
+  {
+    "id": "ch6_q042",
+    "question": "Where did Jane often watch chimpanzees make their nests?",
+    "options": {
+      "A": "From a train",
+      "B": "From the Peak",
+      "C": "From London Zoo",
+      "D": "From a boat on Lake Victoria"
+    },
+    "answer": "B",
+    "sourcePages": [
+      5
+    ]
+  },
+  {
+    "id": "ch6_q043",
+    "question": "How did chimps begin making a nest, as described?",
+    "options": {
+      "A": "By digging a hole in the ground",
+      "B": "By weaving grass into a rope bridge",
+      "C": "By piling stones",
+      "D": "By bending a branch down over a solid foundation"
+    },
+    "answer": "D",
+    "sourcePages": [
+      5
+    ]
+  },
+  {
+    "id": "ch6_q044",
+    "question": "Who came from Lake Victoria to help with the boat and engine (as stated)?",
+    "options": {
+      "A": "Rashidi",
+      "B": "Dominic",
+      "C": "Hassan",
+      "D": "Hugo"
+    },
+    "answer": "C",
+    "sourcePages": [
+      6
+    ]
+  },
+  {
+    "id": "ch6_q045",
+    "question": "Hassan’s arrival helped relieve whose mind?",
+    "options": {
+      "A": "Jane’s mother’s",
+      "B": "Louis Leakey’s",
+      "C": "Rashidi’s",
+      "D": "Dominic’s"
+    },
+    "answer": "A",
+    "sourcePages": [
+      6
+    ]
+  },
+  {
+    "id": "ch6_q046",
+    "question": "After Jane’s mother left, how did Jane feel about loneliness?",
+    "options": {
+      "A": "She quit and went home",
+      "B": "She stayed in bed all day",
+      "C": "She was too busy to be lonely",
+      "D": "She stopped working"
+    },
+    "answer": "C",
+    "sourcePages": [
+      6
+    ]
+  },
+  {
+    "id": "ch6_q047",
+    "question": "What news did an excited Dominic bring Jane one evening?",
+    "options": {
+      "A": "A big male chimp had fed in the camp clearing and taken bananas from her tent",
+      "B": "A storm destroyed the camp",
+      "C": "A lion had moved into the tent",
+      "D": "A ship had arrived"
+    },
+    "answer": "A",
+    "sourcePages": [
+      6
+    ]
+  },
+  {
+    "id": "ch6_q048",
+    "question": "What kind of tree fruit did Dominic say the chimp fed on for an hour?",
+    "options": {
+      "A": "Coconut milk",
+      "B": "Oil-nut palm fruit",
+      "C": "Banana leaves",
+      "D": "Acacia pods"
+    },
+    "answer": "B",
+    "sourcePages": [
+      6
+    ]
+  },
+  {
+    "id": "ch6_q049",
+    "question": "What food did the chimp take from near Jane’s tent?",
+    "options": {
+      "A": "A blanket",
+      "B": "Coffee beans",
+      "C": "Tin plates",
+      "D": "Bananas put there for her supper"
+    },
+    "answer": "D",
+    "sourcePages": [
+      6
+    ]
+  },
+  {
+    "id": "ch6_q050",
+    "question": "Which chimp is named as providing Jane’s most exciting observation?",
+    "options": {
+      "A": "Duke",
+      "B": "David Greybeard",
+      "C": "Kip",
+      "D": "Flint"
+    },
+    "answer": "B",
+    "sourcePages": [
+      7
+    ]
+  },
+  {
+    "id": "ch6_q051",
+    "question": "Where did Jane see David Greybeard during the tool-use observation?",
+    "options": {
+      "A": "In the Kakombe Stream",
+      "B": "In London Zoo",
+      "C": "Near the Peak, at a termite mound",
+      "D": "On a ship’s deck"
+    },
+    "answer": "C",
+    "sourcePages": [
+      7
+    ]
+  },
+  {
+    "id": "ch6_q052",
+    "question": "What tool did David Greybeard use to get termites?",
+    "options": {
+      "A": "A blade of grass",
+      "B": "A stone hammer",
+      "C": "A stick he sharpened with teeth",
+      "D": "A leaf spoon"
+    },
+    "answer": "A",
+    "sourcePages": [
+      7
+    ]
+  },
+  {
+    "id": "ch6_q053",
+    "question": "What happened when David Greybeard withdrew the grass from the mound?",
+    "options": {
+      "A": "It came out clean",
+      "B": "It was covered with termites clinging on with their jaws",
+      "C": "It was covered with mud only",
+      "D": "It broke in half immediately"
+    },
+    "answer": "B",
+    "sourcePages": [
+      7
+    ]
+  },
+  {
+    "id": "ch6_q054",
+    "question": "How did chimps often look in the rain, according to Jane?",
+    "options": {
+      "A": "Sleepy and laughing",
+      "B": "Angry and roaring",
+      "C": "Cold and shivering",
+      "D": "Completely unaffected"
+    },
+    "answer": "C",
+    "sourcePages": [
+      7
+    ]
+  },
+  {
+    "id": "ch6_q055",
+    "question": "What made the inside of Jane’s tent cozy on cool evenings?",
+    "options": {
+      "A": "A heater",
+      "B": "A fireplace",
+      "C": "A storm lantern",
+      "D": "A camp stove"
+    },
+    "answer": "C",
+    "sourcePages": [
+      7
+    ]
+  },
+  {
+    "id": "ch6_q056",
+    "question": "What was the downside of constant damp in the tent?",
+    "options": {
+      "A": "It made coffee taste better",
+      "B": "Things got damp and grew mold",
+      "C": "It stopped all insects",
+      "D": "It made the tent larger"
+    },
+    "answer": "B",
+    "sourcePages": [
+      7
+    ]
+  },
+  {
+    "id": "ch6_q057",
+    "question": "What did Jane do when a male chimp’s hair bristled with rage and he charged?",
+    "options": {
+      "A": "She threw a stone",
+      "B": "She stayed still",
+      "C": "She climbed a tree instantly",
+      "D": "She ran directly at him"
+    },
+    "answer": "B",
+    "sourcePages": [
+      8
+    ]
+  },
+  {
+    "id": "ch6_q058",
+    "question": "How did Jane feel after the charging incident when she stood up?",
+    "options": {
+      "A": "She felt nothing",
+      "B": "Her legs were trembling",
+      "C": "She fell asleep",
+      "D": "She laughed"
+    },
+    "answer": "B",
+    "sourcePages": [
+      8
+    ]
+  },
+  {
+    "id": "ch6_q059",
+    "question": "About how tall are male chimps when upright (as stated)?",
+    "options": {
+      "A": "About eight feet tall",
+      "B": "About six feet tall",
+      "C": "About four feet tall",
+      "D": "About two feet tall"
+    },
+    "answer": "C",
+    "sourcePages": [
+      8
+    ]
+  },
+  {
+    "id": "ch6_q060",
+    "question": "Compared to a grown man, male chimps were said to be how strong?",
+    "options": {
+      "A": "Ten times stronger",
+      "B": "About the same strength",
+      "C": "At least three times stronger",
+      "D": "Half as strong"
+    },
+    "answer": "C",
+    "sourcePages": [
+      8
+    ]
+  },
+  {
+    "id": "ch6_q061",
+    "question": "When did Jane say it was very important to write her journal?",
+    "options": {
+      "A": "Each evening while it was fresh in her mind",
+      "B": "Only after storms",
+      "C": "Only once a month",
+      "D": "Only before sunrise"
+    },
+    "answer": "A",
+    "sourcePages": [
+      8
+    ]
+  },
+  {
+    "id": "ch6_q062",
+    "question": "Who funded Louis’s research by giving money through the National Geographic Society (as described)?",
+    "options": {
+      "A": "The National Geographic Society",
+      "B": "A horse racing club",
+      "C": "London Zoo",
+      "D": "A ship company"
+    },
+    "answer": "A",
+    "sourcePages": [
+      9
+    ]
+  },
+  {
+    "id": "ch6_q063",
+    "question": "What did the National Geographic Society send to Gombe?",
+    "options": {
+      "A": "A new ex-army tent",
+      "B": "A fossil dig team",
+      "C": "A train",
+      "D": "A photographer to make a film"
+    },
+    "answer": "D",
+    "sourcePages": [
+      9
+    ]
+  },
+  {
+    "id": "ch6_q064",
+    "question": "What was the photographer’s name?",
+    "options": {
+      "A": "Hugo van Lawick",
+      "B": "Karl von Frisch",
+      "C": "Konrad Lorenz",
+      "D": "Bernard Verdcourt"
+    },
+    "answer": "A",
+    "sourcePages": [
+      9
+    ]
+  },
+  {
+    "id": "ch6_q065",
+    "question": "How is Hugo described in the chapter?",
+    "options": {
+      "A": "A British game scout",
+      "B": "A Kenyan cook",
+      "C": "A German teacher",
+      "D": "A Dutch baron who loved and respected animals"
+    },
+    "answer": "D",
+    "sourcePages": [
+      9
+    ]
+  },
+  {
+    "id": "ch6_q066",
+    "question": "What did Hugo make that Jane praised?",
+    "options": {
+      "A": "Wonderful movies/films",
+      "B": "Chimp nests",
+      "C": "Poison antidotes",
+      "D": "Stone tools"
+    },
+    "answer": "A",
+    "sourcePages": [
+      9
+    ]
+  },
+  {
+    "id": "ch6_q067",
+    "question": "Where did Jane go to start her own studies after leaving Gombe for a while?",
+    "options": {
+      "A": "Cologne Cathedral",
+      "B": "Cambridge University",
+      "C": "Oxford University",
+      "D": "London Zoo"
+    },
+    "answer": "B",
+    "sourcePages": [
+      9
+    ]
+  },
+  {
+    "id": "ch6_q068",
+    "question": "How did Jane feel about leaving Gombe for her studies?",
+    "options": {
+      "A": "She forgot about it",
+      "B": "She hated to leave but knew she would soon be back",
+      "C": "She was glad and never returned",
+      "D": "She stayed away for decades"
+    },
+    "answer": "B",
+    "sourcePages": [
+      9
+    ]
+  },
+  {
+    "id": "ch6_q069",
+    "question": "What did Jane promise Louis Leakey she would do?",
+    "options": {
+      "A": "Stop studying chimps",
+      "B": "Become a zookeeper",
+      "C": "Work hard and get a degree",
+      "D": "Start a ship company"
+    },
+    "answer": "C",
+    "sourcePages": [
+      9
+    ]
+  },
+  {
+    "id": "ch6_q070",
+    "question": "After she got the degree, what did Jane do with Hugo?",
+    "options": {
+      "A": "Went back to Gombe together",
+      "B": "Returned to Germany",
+      "C": "Moved to London permanently",
+      "D": "Started a film library"
+    },
+    "answer": "A",
+    "sourcePages": [
+      9
+    ]
+  },
+  {
+    "id": "ch6_q071",
+    "question": "Which chimpanzee mother is mentioned as coming often to camp for bananas?",
+    "options": {
+      "A": "Fifi",
+      "B": "Kip",
+      "C": "Dominic",
+      "D": "Flo"
+    },
+    "answer": "D",
+    "sourcePages": [
+      9
+    ]
+  },
+  {
+    "id": "ch6_q072",
+    "question": "What major event about Flo is mentioned as they returned to Gombe?",
+    "options": {
+      "A": "Flo left the community forever",
+      "B": "Flo built a nest in a cave",
+      "C": "Flo moved to another lake",
+      "D": "Flo had just had a baby"
+    },
+    "answer": "D",
+    "sourcePages": [
+      9
+    ]
+  },
+  {
+    "id": "ch6_q073",
+    "question": "About how long after Jane began research did she see her first wild chimp infant close up (as stated)?",
+    "options": {
+      "A": "Nearly four days",
+      "B": "Nearly four years",
+      "C": "Nearly four weeks",
+      "D": "Nearly four months"
+    },
+    "answer": "B",
+    "sourcePages": [
+      9
+    ]
+  },
+  {
+    "id": "ch6_q074",
+    "question": "How old was Fifi, as stated, when Flo was coming often to camp?",
+    "options": {
+      "A": "Ten years old",
+      "B": "Four years old",
+      "C": "Two years old",
+      "D": "Six years old"
+    },
+    "answer": "D",
+    "sourcePages": [
+      9
+    ]
+  },
+  {
+    "id": "ch6_q075",
+    "question": "How old was Figan, as stated?",
+    "options": {
+      "A": "Five years old",
+      "B": "One year old",
+      "C": "Seven years old",
+      "D": "Three years old"
+    },
+    "answer": "A",
+    "sourcePages": [
+      9
+    ]
+  },
+  {
+    "id": "ch6_q076",
+    "question": "What did Fifi love about the new baby (as described)?",
+    "options": {
+      "A": "Her new baby brother",
+      "B": "The tin mug",
+      "C": "The termite mound",
+      "D": "The storm lantern"
+    },
+    "answer": "A",
+    "sourcePages": [
+      9
+    ]
+  },
+  {
+    "id": "ch6_q077",
+    "question": "When the baby was four months old, what was Fifi allowed to do?",
+    "options": {
+      "A": "Teach him to write",
+      "B": "Build him a nest alone",
+      "C": "Play with and groom him",
+      "D": "Carry him to the lake"
+    },
+    "answer": "C",
+    "sourcePages": [
+      9
+    ]
+  },
+  {
+    "id": "ch6_q078",
+    "question": "Which young chimp is described as gradually learning more calls and gestures?",
+    "options": {
+      "A": "Flint",
+      "B": "David Greybeard",
+      "C": "Rashidi",
+      "D": "Duke"
+    },
+    "answer": "A",
+    "sourcePages": [
+      10
+    ]
+  },
+  {
+    "id": "ch6_q079",
+    "question": "What did Jane watch Flint learn to use?",
+    "options": {
+      "A": "Human words",
+      "B": "Different calls and gestures used to communicate",
+      "C": "Fishing nets",
+      "D": "Stone knives"
+    },
+    "answer": "B",
+    "sourcePages": [
+      10
+    ]
+  },
+  {
+    "id": "ch6_q080",
+    "question": "Which gestures are said to be just like ours?",
+    "options": {
+      "A": "Singing in harmony",
+      "B": "Drawing pictures",
+      "C": "Holding hands, embracing, kissing, patting on the back",
+      "D": "Waggle dancing"
+    },
+    "answer": "C",
+    "sourcePages": [
+      10
+    ]
+  },
+  {
+    "id": "ch6_q081",
+    "question": "Do chimp calls and gestures form a language like human words, according to Jane?",
+    "options": {
+      "A": "Yes, they use grammar books",
+      "B": "No, they do not make up a language the way words do",
+      "C": "Yes, they write sentences",
+      "D": "Yes, exactly like English"
+    },
+    "answer": "B",
+    "sourcePages": [
+      10
+    ]
+  },
+  {
+    "id": "ch6_q082",
+    "question": "What do adult males often do in relation to their territory?",
+    "options": {
+      "A": "Swim across the lake daily",
+      "B": "Live alone in caves",
+      "C": "Patrol the boundaries of their territory",
+      "D": "Build houses"
+    },
+    "answer": "C",
+    "sourcePages": [
+      11
+    ]
+  },
+  {
+    "id": "ch6_q083",
+    "question": "What may happen if chimpanzees from different communities meet?",
+    "options": {
+      "A": "They always share food peacefully",
+      "B": "They may attack, and conflicts can be brutal and deadly",
+      "C": "They ignore each other completely",
+      "D": "They exchange gifts and leave"
+    },
+    "answer": "B",
+    "sourcePages": [
+      11
+    ]
+  },
+  {
+    "id": "ch6_q084",
+    "question": "Who can usually move from one community to another without being hurt (as stated)?",
+    "options": {
+      "A": "Only young females",
+      "B": "Only infants",
+      "C": "Only old females",
+      "D": "Only adult males"
+    },
+    "answer": "A",
+    "sourcePages": [
+      11
+    ]
+  },
+  {
+    "id": "ch6_q085",
+    "question": "What do big males sometimes do regarding young females?",
+    "options": {
+      "A": "Send them to London Zoo",
+      "B": "Teach them to fish for termites",
+      "C": "Hide them in tents",
+      "D": "Go looking for them and try to take them back into their territory"
+    },
+    "answer": "D",
+    "sourcePages": [
+      11
+    ]
+  },
+  {
+    "id": "ch6_q086",
+    "question": "What method did Jane begin using instead of writing information in notebooks?",
+    "options": {
+      "A": "A typewriter in the field only",
+      "B": "A camera-only method",
+      "C": "A small tape recorder",
+      "D": "A telescope"
+    },
+    "answer": "C",
+    "sourcePages": [
+      11
+    ]
+  },
+  {
+    "id": "ch6_q087",
+    "question": "Why did Jane need an assistant by the end of each day?",
+    "options": {
+      "A": "She had no paper",
+      "B": "She lost her binoculars",
+      "C": "She refused to write",
+      "D": "There was so much typing she couldn't do it all herself"
+    },
+    "answer": "D",
+    "sourcePages": [
+      11
+    ]
+  },
+  {
+    "id": "ch6_q088",
+    "question": "Why did Jane need other people to help with observations later?",
+    "options": {
+      "A": "More chimps were coming to camp, and there was more to watch and record",
+      "B": "She stopped caring",
+      "C": "The forest disappeared",
+      "D": "The camp closed"
+    },
+    "answer": "A",
+    "sourcePages": [
+      11
+    ]
+  },
+  {
+    "id": "ch6_q089",
+    "question": "What year is mentioned as when something special happened for Jane?",
+    "options": {
+      "A": "1960",
+      "B": "1967",
+      "C": "1957",
+      "D": "1975"
+    },
+    "answer": "B",
+    "sourcePages": [
+      11
+    ]
+  },
+  {
+    "id": "ch6_q090",
+    "question": "What does Jane say was the most important event of her life (as stated)?",
+    "options": {
+      "A": "She built a new tent",
+      "B": "She became a ship captain",
+      "C": "She won a race",
+      "D": "She had a baby of her own"
+    },
+    "answer": "D",
+    "sourcePages": [
+      11
+    ]
+  },
+  {
+    "id": "ch6_q091",
+    "question": "What type of stream is Kakombe Stream described as?",
+    "options": {
+      "A": "Small and fast-flowing",
+      "B": "Saltwater tidal",
+      "C": "Frozen and icy",
+      "D": "Wide and slow-moving"
+    },
+    "answer": "A",
+    "sourcePages": [
+      1
+    ]
+  },
+  {
+    "id": "ch6_q092",
+    "question": "Where did Jane and her mother choose to put their tent?",
+    "options": {
+      "A": "Under some shady trees",
+      "B": "Inside a stone building",
+      "C": "On a ship’s deck",
+      "D": "On a crowded road"
+    },
+    "answer": "A",
+    "sourcePages": [
+      1
+    ]
+  },
+  {
+    "id": "ch6_q093",
+    "question": "What did Jane do when camp was ready on the first day?",
+    "options": {
+      "A": "She started digging for fossils",
+      "B": "She stayed in bed",
+      "C": "She set off to explore",
+      "D": "She went back to London"
+    },
+    "answer": "C",
+    "sourcePages": [
+      1
+    ]
+  },
+  {
+    "id": "ch6_q094",
+    "question": "Why could Jane not go far on her first exploration?",
+    "options": {
+      "A": "She was told to stay indoors",
+      "B": "It was already late afternoon",
+      "C": "The forest was underwater",
+      "D": "She had no shoes"
+    },
+    "answer": "B",
+    "sourcePages": [
+      1
+    ]
+  },
+  {
+    "id": "ch6_q095",
+    "question": "What kind of antelope is the bushbuck described as?",
+    "options": {
+      "A": "A mountain goat",
+      "B": "A sea antelope",
+      "C": "A desert antelope",
+      "D": "A forest antelope"
+    },
+    "answer": "D",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch6_q096",
+    "question": "The bushbuck is compared in size to what?",
+    "options": {
+      "A": "A horse",
+      "B": "A house cat",
+      "C": "A rabbit",
+      "D": "A long-legged goat"
+    },
+    "answer": "D",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch6_q097",
+    "question": "What did Jane notice about the bushbuck’s eyes?",
+    "options": {
+      "A": "They were tiny and pale",
+      "B": "They were blue",
+      "C": "They were big and dark",
+      "D": "They were covered by fur"
+    },
+    "answer": "C",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch6_q098",
+    "question": "What time of day was it when Jane returned to camp and Dominic was cooking?",
+    "options": {
+      "A": "Early morning",
+      "B": "Midnight",
+      "C": "Noon",
+      "D": "Dusk"
+    },
+    "answer": "D",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch6_q099",
+    "question": "How did Jane describe their possessions for the expedition?",
+    "options": {
+      "A": "Expensive and luxurious",
+      "B": "Completely missing",
+      "C": "Huge and heavy",
+      "D": "Few and simple"
+    },
+    "answer": "D",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch6_q100",
+    "question": "After supper, what did Jane and her mother do before sleeping?",
+    "options": {
+      "A": "Went to a concert",
+      "B": "Went to a restaurant",
+      "C": "Went to a city market",
+      "D": "Talked around the campfire"
+    },
+    "answer": "D",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch6_q101",
+    "question": "Where did Jane and her mother sleep in the tent?",
+    "options": {
+      "A": "In hammocks",
+      "B": "On a wooden table",
+      "C": "On two cots",
+      "D": "Standing up"
+    },
+    "answer": "C",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch6_q102",
+    "question": "What kind of creature did the baboons think Jane was (as implied by the text)?",
+    "options": {
+      "A": "A leopard",
+      "B": "A crocodile",
+      "C": "A strange white-skinned creature",
+      "D": "A buffalo"
+    },
+    "answer": "C",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch6_q103",
+    "question": "How did Jane hope the baboons would respond over time?",
+    "options": {
+      "A": "Bring her food daily",
+      "B": "Follow her to camp",
+      "C": "Become used to her",
+      "D": "Leave the forest forever"
+    },
+    "answer": "C",
+    "sourcePages": [
+      2
+    ]
+  },
+  {
+    "id": "ch6_q104",
+    "question": "From where did Jane often watch chimps arriving at a feeding tree?",
+    "options": {
+      "A": "From the other side of the valley",
+      "B": "From underwater",
+      "C": "From inside the tent",
+      "D": "From a city rooftop"
+    },
+    "answer": "A",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch6_q105",
+    "question": "What did Jane do to see chimps first thing in the morning?",
+    "options": {
+      "A": "Stayed in town",
+      "B": "Traveled only at night",
+      "C": "Camped at the best viewing site",
+      "D": "Waited by the lake"
+    },
+    "answer": "C",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch6_q106",
+    "question": "How many days did Jane say she spent in that valley while camping to watch chimps?",
+    "options": {
+      "A": "One day",
+      "B": "Ten days",
+      "C": "Three hours",
+      "D": "Three days"
+    },
+    "answer": "D",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch6_q107",
+    "question": "What made it risky to try to get close to chimps at first?",
+    "options": {
+      "A": "They would fall asleep",
+      "B": "They would invite her to camp",
+      "C": "They would run silently away",
+      "D": "They would build nests around her"
+    },
+    "answer": "C",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch6_q108",
+    "question": "Why did Jane say Rashidi helped her more than Adolf?",
+    "options": {
+      "A": "He was better and showed trails and how to move between valleys",
+      "B": "He brought a camera crew",
+      "C": "He cooked every meal",
+      "D": "He fixed the engine"
+    },
+    "answer": "A",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch6_q109",
+    "question": "Chimpanzee groups were contrasted with baboons in what way?",
+    "options": {
+      "A": "Chimps lived underwater",
+      "B": "Chimps always stayed on beaches",
+      "C": "Baboons never traveled in groups",
+      "D": "Chimps were usually in smaller groups, not a big troop"
+    },
+    "answer": "D",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch6_q110",
+    "question": "How did chimps behave when they gathered at a fruit tree?",
+    "options": {
+      "A": "They built tents",
+      "B": "They were excited and noisy",
+      "C": "They swam in the lake",
+      "D": "They were silent and invisible"
+    },
+    "answer": "B",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch6_q111",
+    "question": "What did Jane beg the game ranger to allow her to do?",
+    "options": {
+      "A": "Move about the forests by herself",
+      "B": "Leave Africa permanently",
+      "C": "Stop writing notes",
+      "D": "Feed chimps every hour"
+    },
+    "answer": "A",
+    "sourcePages": [
+      3
+    ]
+  },
+  {
+    "id": "ch6_q112",
+    "question": "Which animals did Jane list among nocturnal forest creatures?",
+    "options": {
+      "A": "Camels and llamas",
+      "B": "Horses and cows",
+      "C": "Porcupines and civets",
+      "D": "Penguins and seals"
+    },
+    "answer": "C",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch6_q113",
+    "question": "In addition to larger animals, Jane mentions many what in the forest at night?",
+    "options": {
+      "A": "Frogs and toads",
+      "B": "Whales and dolphins",
+      "C": "Rats and mice",
+      "D": "Eagles and hawks"
+    },
+    "answer": "C",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch6_q114",
+    "question": "What time was it when Jane saw the buffalo on the Peak?",
+    "options": {
+      "A": "Early morning before it was properly light",
+      "B": "Late afternoon",
+      "C": "Noon",
+      "D": "Midnight"
+    },
+    "answer": "A",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch6_q115",
+    "question": "What was the buffalo doing when Jane saw it?",
+    "options": {
+      "A": "Chasing chimps",
+      "B": "Sleeping in a nest",
+      "C": "Gazing and chewing",
+      "D": "Swimming in the stream"
+    },
+    "answer": "C",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch6_q116",
+    "question": "What was Jane’s strategy in the bush to avoid being noticed?",
+    "options": {
+      "A": "Move as quietly as she could",
+      "B": "Throw stones",
+      "C": "Sing loudly",
+      "D": "Run through bushes"
+    },
+    "answer": "A",
+    "sourcePages": [
+      4
+    ]
+  },
+  {
+    "id": "ch6_q117",
+    "question": "What did Jane say leopards are like unless wounded (in terms of danger)?",
+    "options": {
+      "A": "Not usually dangerous",
+      "B": "Always deadly",
+      "C": "Always tame",
+      "D": "Unable to hunt"
+    },
+    "answer": "A",
+    "sourcePages": [
+      5
+    ]
+  },
+  {
+    "id": "ch6_q118",
+    "question": "What did the Peak begin to feel like for Jane over time?",
+    "options": {
+      "A": "Home",
+      "B": "A museum lab",
+      "C": "A ship cabin",
+      "D": "A city office"
+    },
+    "answer": "A",
+    "sourcePages": [
+      5
+    ]
+  },
+  {
+    "id": "ch6_q119",
+    "question": "What did Jane keep to make a drink on the Peak?",
+    "options": {
+      "A": "A teapot set and china cups",
+      "B": "Kettle, sugar, coffee, and a tin mug",
+      "C": "A juice machine",
+      "D": "A blender and ice"
+    },
+    "answer": "B",
+    "sourcePages": [
+      5
+    ]
+  },
+  {
+    "id": "ch6_q120",
+    "question": "Why did Jane sometimes sleep on the Peak?",
+    "options": {
+      "A": "So she could be close by when chimps were near and see them in the morning",
+      "B": "To stay out of the forest",
+      "C": "To be nearer to towns",
+      "D": "To avoid ever seeing chimps"
+    },
+    "answer": "A",
+    "sourcePages": [
+      5
+    ]
+  },
+  {
+    "id": "ch6_q121",
+    "question": "What did Jane do when she heard a leopard at night?",
+    "options": {
+      "A": "Threw bananas",
+      "B": "Chased it with a stick",
+      "C": "Played a radio",
+      "D": "Pulled the blanket over her head"
+    },
+    "answer": "D",
+    "sourcePages": [
+      5
+    ]
+  },
+  {
+    "id": "ch6_q122",
+    "question": "Chimp nests are compared to what in the chapter?",
+    "options": {
+      "A": "Burrows",
+      "B": "Caves",
+      "C": "Boats",
+      "D": "Beds"
+    },
+    "answer": "D",
+    "sourcePages": [
+      5
+    ]
+  },
+  {
+    "id": "ch6_q123",
+    "question": "What did chimps do at night, like humans?",
+    "options": {
+      "A": "Migrate long distances",
+      "B": "Sleep all night",
+      "C": "Build fires",
+      "D": "Fish for termites"
+    },
+    "answer": "B",
+    "sourcePages": [
+      5
+    ]
+  },
+  {
+    "id": "ch6_q124",
+    "question": "Why did Hassan’s arrival matter to Jane’s mother?",
+    "options": {
+      "A": "It brought a new tent",
+      "B": "It relieved her worries about the boat and engine",
+      "C": "It ended the rains",
+      "D": "It supplied binoculars"
+    },
+    "answer": "B",
+    "sourcePages": [
+      6
+    ]
+  },
+  {
+    "id": "ch6_q125",
+    "question": "Who was excited when Jane returned one evening after her mother left?",
+    "options": {
+      "A": "Hugo",
+      "B": "Dominic",
+      "C": "Bernard",
+      "D": "Rashidi"
+    },
+    "answer": "B",
+    "sourcePages": [
+      6
+    ]
+  },
+  {
+    "id": "ch6_q126",
+    "question": "What did the big male chimp do after feeding in the camp clearing?",
+    "options": {
+      "A": "Went to Jane’s tent and took bananas",
+      "B": "Attacked Dominic",
+      "C": "Built a nest in the tent",
+      "D": "Swam across the lake"
+    },
+    "answer": "A",
+    "sourcePages": [
+      6
+    ]
+  },
+  {
+    "id": "ch6_q127",
+    "question": "How did Jane describe this news about the chimp visiting camp?",
+    "options": {
+      "A": "Terrible news",
+      "B": "Fantastic news",
+      "C": "Boring news",
+      "D": "Unimportant news"
+    },
+    "answer": "B",
+    "sourcePages": [
+      6
+    ]
+  },
+  {
+    "id": "ch6_q128",
+    "question": "What was a major challenge in the tent during rainy times?",
+    "options": {
+      "A": "The tent vanished",
+      "B": "The tent became too hot to enter",
+      "C": "The tent filled with snow",
+      "D": "Everything got damp and grew mold"
+    },
+    "answer": "D",
+    "sourcePages": [
+      7
+    ]
+  },
+  {
+    "id": "ch6_q129",
+    "question": "What did Jane carry in her pocket during approaches (as described)?",
+    "options": {
+      "A": "A compass",
+      "B": "A banana",
+      "C": "A fossil",
+      "D": "A spear"
+    },
+    "answer": "B",
+    "sourcePages": [
+      7
+    ]
+  },
+  {
+    "id": "ch6_q130",
+    "question": "What did the chimps gradually do as they became less afraid?",
+    "options": {
+      "A": "Allowed Jane closer and closer",
+      "B": "Moved to London Zoo",
+      "C": "Stopped eating fruit",
+      "D": "Built fences"
+    },
+    "answer": "A",
+    "sourcePages": [
+      7
+    ]
+  },
+  {
+    "id": "ch6_q131",
+    "question": "David Greybeard’s termite fishing is an example of what?",
+    "options": {
+      "A": "Nest building",
+      "B": "Tool use",
+      "C": "Flying behavior",
+      "D": "Swimming"
+    },
+    "answer": "B",
+    "sourcePages": [
+      7
+    ]
+  },
+  {
+    "id": "ch6_q132",
+    "question": "What happened to the termites on the blade of grass?",
+    "options": {
+      "A": "They dissolved instantly",
+      "B": "They clung on with their jaws",
+      "C": "They fell asleep",
+      "D": "They flew away"
+    },
+    "answer": "B",
+    "sourcePages": [
+      7
+    ]
+  },
+  {
+    "id": "ch6_q133",
+    "question": "After the charging incident, what did Jane realize?",
+    "options": {
+      "A": "That chimps were harmless pets",
+      "B": "That she wanted to quit immediately",
+      "C": "That she was lost at sea",
+      "D": "How frightened she had been"
+    },
+    "answer": "D",
+    "sourcePages": [
+      8
+    ]
+  },
+  {
+    "id": "ch6_q134",
+    "question": "What does the chapter say about male chimps compared to humans?",
+    "options": {
+      "A": "They are much stronger than a grown man",
+      "B": "They cannot walk upright",
+      "C": "They are weaker than humans",
+      "D": "They never show aggression"
+    },
+    "answer": "A",
+    "sourcePages": [
+      8
+    ]
+  },
+  {
+    "id": "ch6_q135",
+    "question": "What did Jane start to do over time as she learned more?",
+    "options": {
+      "A": "Recognize more chimpanzees as individuals",
+      "B": "Stop taking notes",
+      "C": "Avoid the forest",
+      "D": "Forget their behaviors"
+    },
+    "answer": "A",
+    "sourcePages": [
+      8
+    ]
+  },
+  {
+    "id": "ch6_q136",
+    "question": "Which organization helped fund Jane’s research at Gombe (as stated)?",
+    "options": {
+      "A": "Oxford University",
+      "B": "London Zoo",
+      "C": "National Geographic Society",
+      "D": "UNESCO"
+    },
+    "answer": "C",
+    "sourcePages": [
+      9
+    ]
+  },
+  {
+    "id": "ch6_q137",
+    "question": "What was one outcome of Hugo’s visit to Gombe (as stated)?",
+    "options": {
+      "A": "A ship was purchased",
+      "B": "A zoo was opened",
+      "C": "A new museum was built",
+      "D": "A film/movies were made"
+    },
+    "answer": "D",
+    "sourcePages": [
+      9
+    ]
+  },
+  {
+    "id": "ch6_q138",
+    "question": "Where were Jane and Hugo married (as stated)?",
+    "options": {
+      "A": "England",
+      "B": "South Africa",
+      "C": "Germany",
+      "D": "Kenya"
+    },
+    "answer": "A",
+    "sourcePages": [
+      9
+    ]
+  },
+  {
+    "id": "ch6_q139",
+    "question": "Why did Jane go to Cambridge University?",
+    "options": {
+      "A": "To escape chimps",
+      "B": "To work in a film library",
+      "C": "To become a chef",
+      "D": "To start her own studies and get a degree"
+    },
+    "answer": "D",
+    "sourcePages": [
+      9
+    ]
+  },
+  {
+    "id": "ch6_q140",
+    "question": "What was special about seeing Flo’s baby?",
+    "options": {
+      "A": "It was the first wild chimpanzee infant Jane saw close up",
+      "B": "It was a new species of snake",
+      "C": "It was a zoo chimp named Duke",
+      "D": "It was the first buffalo Jane saw"
+    },
+    "answer": "A",
+    "sourcePages": [
+      9
+    ]
+  },
+  {
+    "id": "ch6_q141",
+    "question": "Why did Flo often come to camp (as stated)?",
+    "options": {
+      "A": "Looking for coffee",
+      "B": "Looking for cots",
+      "C": "Looking for bananas",
+      "D": "Looking for blankets"
+    },
+    "answer": "C",
+    "sourcePages": [
+      9
+    ]
+  },
+  {
+    "id": "ch6_q142",
+    "question": "In the description, who remained with Flo (as stated)?",
+    "options": {
+      "A": "Fifi and Figan",
+      "B": "David and Duke",
+      "C": "Louis and Mary",
+      "D": "Dominic and Hassan"
+    },
+    "answer": "A",
+    "sourcePages": [
+      9
+    ]
+  },
+  {
+    "id": "ch6_q143",
+    "question": "How did Fifi behave toward the baby (as described)?",
+    "options": {
+      "A": "She avoided him completely",
+      "B": "She loved him and helped groom him",
+      "C": "She tried to take him away from Flo",
+      "D": "She left the community"
+    },
+    "answer": "B",
+    "sourcePages": [
+      9
+    ]
+  },
+  {
+    "id": "ch6_q144",
+    "question": "What did Jane observe about chimp gestures and human gestures?",
+    "options": {
+      "A": "Only humans embrace",
+      "B": "Some are very similar and mean about the same",
+      "C": "They are totally unrelated",
+      "D": "Chimp gestures are random"
+    },
+    "answer": "B",
+    "sourcePages": [
+      10
+    ]
+  },
+  {
+    "id": "ch6_q145",
+    "question": "Which of the following is NOT listed as a chimp gesture in the chapter?",
+    "options": {
+      "A": "Embracing",
+      "B": "Holding hands",
+      "C": "Kissing",
+      "D": "Waggle dance"
+    },
+    "answer": "D",
+    "sourcePages": [
+      10
+    ]
+  },
+  {
+    "id": "ch6_q146",
+    "question": "What does the chapter say about chimpanzee communities?",
+    "options": {
+      "A": "All communities merge peacefully",
+      "B": "Different communities may fight over territory",
+      "C": "Chimp communities never meet",
+      "D": "Only infants patrol boundaries"
+    },
+    "answer": "B",
+    "sourcePages": [
+      11
+    ]
+  },
+  {
+    "id": "ch6_q147",
+    "question": "What device helped Jane keep her eyes on the chimps while recording?",
+    "options": {
+      "A": "A microscope",
+      "B": "A compass",
+      "C": "A tape recorder",
+      "D": "A radio"
+    },
+    "answer": "C",
+    "sourcePages": [
+      11
+    ]
+  },
+  {
+    "id": "ch6_q148",
+    "question": "Why did Jane find she could not do all the work alone?",
+    "options": {
+      "A": "There were no chimps",
+      "B": "She refused to take notes",
+      "C": "The camp had no supplies",
+      "D": "Too much typing and too many observations"
+    },
+    "answer": "D",
+    "sourcePages": [
+      11
+    ]
+  },
+  {
+    "id": "ch6_q149",
+    "question": "What did Jane need as more chimps came to camp?",
+    "options": {
+      "A": "An assistant and other people to help observe",
+      "B": "A racehorse",
+      "C": "A new zoo",
+      "D": "A bigger ship"
+    },
+    "answer": "A",
+    "sourcePages": [
+      11
+    ]
+  },
+  {
+    "id": "ch6_q150",
+    "question": "What personal milestone is mentioned at the end of the chapter?",
+    "options": {
+      "A": "Finding a skull at Olduvai",
+      "B": "Buying a passenger liner",
+      "C": "Winning an award at Oxford",
+      "D": "Having a baby of her own"
+    },
+    "answer": "D",
+    "sourcePages": [
+      11
+    ]
+  }
+]
